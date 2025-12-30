@@ -1,0 +1,310 @@
+ARM GAS  /tmp/cch963jm.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 4
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"exp2_2025.c"
+  14              		.text
+  15              		.section	.text.SCTimerL_init,"ax",%progbits
+  16              		.align	1
+  17              		.global	SCTimerL_init
+  18              		.syntax unified
+  19              		.code	16
+  20              		.thumb_func
+  22              	SCTimerL_init:
+  23              		@ args = 0, pretend = 0, frame = 16
+  24              		@ frame_needed = 0, uses_anonymous_args = 0
+  25 0000 8023     		movs	r3, #128
+  26 0002 F0B5     		push	{r4, r5, r6, r7, lr}
+  27 0004 234A     		ldr	r2, .L7
+  28 0006 0D00     		movs	r5, r1
+  29 0008 D16F     		ldr	r1, [r2, #124]
+  30 000a 5B00     		lsls	r3, r3, #1
+  31 000c 87B0     		sub	sp, sp, #28
+  32 000e 0B43     		orrs	r3, r1
+  33 0010 D367     		str	r3, [r2, #124]
+  34 0012 0600     		movs	r6, r0
+  35 0014 03A8     		add	r0, sp, #12
+  36 0016 FFF7FEFF 		bl	SCTIMER_GetDefaultConfig
+  37 001a 6A46     		mov	r2, sp
+  38 001c 0023     		movs	r3, #0
+  39 001e 9381     		strh	r3, [r2, #12]
+  40 0020 D373     		strb	r3, [r2, #15]
+  41 0022 1D4B     		ldr	r3, .L7+4
+  42 0024 1D4C     		ldr	r4, .L7+8
+  43 0026 1382     		strh	r3, [r2, #16]
+  44 0028 FF23     		movs	r3, #255
+  45 002a 2000     		movs	r0, r4
+  46 002c 03A9     		add	r1, sp, #12
+  47 002e 9374     		strb	r3, [r2, #18]
+  48 0030 FFF7FEFF 		bl	SCTIMER_Init
+  49 0034 1A4B     		ldr	r3, .L7+12
+  50 0036 1A78     		ldrb	r2, [r3]
+  51 0038 0423     		movs	r3, #4
+  52 003a 002A     		cmp	r2, #0
+  53 003c 23D1     		bne	.L2
+  54 003e 226D     		ldr	r2, [r4, #80]
+  55 0040 1343     		orrs	r3, r2
+  56 0042 2365     		str	r3, [r4, #80]
+  57              	.L3:
+  58 0044 0127     		movs	r7, #1
+ARM GAS  /tmp/cch963jm.s 			page 2
+
+
+  59 0046 8021     		movs	r1, #128
+  60 0048 02AB     		add	r3, sp, #8
+  61 004a 0193     		str	r3, [sp, #4]
+  62 004c 0097     		str	r7, [sp]
+  63 004e 0023     		movs	r3, #0
+  64 0050 3200     		movs	r2, r6
+  65 0052 1248     		ldr	r0, .L7+8
+  66 0054 4901     		lsls	r1, r1, #5
+  67 0056 FFF7FEFF 		bl	SCTIMER_CreateAndScheduleEvent
+  68 005a 029B     		ldr	r3, [sp, #8]
+  69 005c 9F40     		lsls	r7, r7, r3
+  70 005e 002D     		cmp	r5, #0
+  71 0060 15D1     		bne	.L4
+  72 0062 A221     		movs	r1, #162
+  73 0064 C900     		lsls	r1, r1, #3
+  74              	.L6:
+  75 0066 6258     		ldr	r2, [r4, r1]
+  76 0068 BBB2     		uxth	r3, r7
+  77 006a 3A43     		orrs	r2, r7
+  78 006c 6250     		str	r2, [r4, r1]
+  79 006e 228A     		ldrh	r2, [r4, #16]
+  80 0070 1A43     		orrs	r2, r3
+  81 0072 2282     		strh	r2, [r4, #16]
+  82 0074 2289     		ldrh	r2, [r4, #8]
+  83 0076 1343     		orrs	r3, r2
+  84 0078 0422     		movs	r2, #4
+  85 007a 2381     		strh	r3, [r4, #8]
+  86 007c A388     		ldrh	r3, [r4, #4]
+  87 007e 9343     		bics	r3, r2
+  88 0080 A380     		strh	r3, [r4, #4]
+  89 0082 07B0     		add	sp, sp, #28
+  90              		@ sp needed
+  91 0084 F0BD     		pop	{r4, r5, r6, r7, pc}
+  92              	.L2:
+  93 0086 226D     		ldr	r2, [r4, #80]
+  94 0088 9A43     		bics	r2, r3
+  95 008a 2265     		str	r2, [r4, #80]
+  96 008c DAE7     		b	.L3
+  97              	.L4:
+  98 008e 0549     		ldr	r1, .L7+16
+  99 0090 E9E7     		b	.L6
+ 100              	.L8:
+ 101 0092 C046     		.align	2
+ 102              	.L7:
+ 103 0094 04800440 		.word	1074036740
+ 104 0098 00FFFFFF 		.word	-256
+ 105 009c 00400050 		.word	1342193664
+ 106 00a0 00000000 		.word	led_current
+ 107 00a4 14050000 		.word	1300
+ 109              		.section	.text.clock_init,"ax",%progbits
+ 110              		.align	1
+ 111              		.global	clock_init
+ 112              		.syntax unified
+ 113              		.code	16
+ 114              		.thumb_func
+ 116              	clock_init:
+ 117              		@ args = 0, pretend = 0, frame = 0
+ARM GAS  /tmp/cch963jm.s 			page 3
+
+
+ 118              		@ frame_needed = 0, uses_anonymous_args = 0
+ 119 0000 8E23     		movs	r3, #142
+ 120 0002 0121     		movs	r1, #1
+ 121 0004 70B5     		push	{r4, r5, r6, lr}
+ 122 0006 0225     		movs	r5, #2
+ 123              		@ sp needed
+ 124 0008 0020     		movs	r0, #0
+ 125 000a 0A4C     		ldr	r4, .L10
+ 126 000c 9B00     		lsls	r3, r3, #2
+ 127 000e E258     		ldr	r2, [r4, r3]
+ 128 0010 8A43     		bics	r2, r1
+ 129 0012 E250     		str	r2, [r4, r3]
+ 130 0014 E258     		ldr	r2, [r4, r3]
+ 131 0016 AA43     		bics	r2, r5
+ 132 0018 E250     		str	r2, [r4, r3]
+ 133 001a 074B     		ldr	r3, .L10+4
+ 134 001c 1860     		str	r0, [r3]
+ 135 001e FFF7FEFF 		bl	CLOCK_SetMainClkSrc
+ 136 0022 FF22     		movs	r2, #255
+ 137 0024 A36F     		ldr	r3, [r4, #120]
+ 138 0026 9343     		bics	r3, r2
+ 139 0028 1D43     		orrs	r5, r3
+ 140 002a A567     		str	r5, [r4, #120]
+ 141 002c FFF7FEFF 		bl	SystemCoreClockUpdate
+ 142 0030 70BD     		pop	{r4, r5, r6, pc}
+ 143              	.L11:
+ 144 0032 C046     		.align	2
+ 145              	.L10:
+ 146 0034 00800440 		.word	1074036736
+ 147 0038 40800440 		.word	1074036800
+ 149              		.section	.text.startup.main,"ax",%progbits
+ 150              		.align	1
+ 151              		.global	main
+ 152              		.syntax unified
+ 153              		.code	16
+ 154              		.thumb_func
+ 156              	main:
+ 157              		@ args = 0, pretend = 0, frame = 24
+ 158              		@ frame_needed = 0, uses_anonymous_args = 0
+ 159 0000 F0B5     		push	{r4, r5, r6, r7, lr}
+ 160 0002 0024     		movs	r4, #0
+ 161 0004 87B0     		sub	sp, sp, #28
+ 162 0006 02AB     		add	r3, sp, #8
+ 163 0008 9C80     		strh	r4, [r3, #4]
+ 164 000a FFF7FEFF 		bl	InitPins
+ 165 000e FFF7FEFF 		bl	clock_init
+ 166 0012 FFF7FEFF 		bl	CLOCK_GetMainClkFreq
+ 167 0016 254B     		ldr	r3, .L21
+ 168 0018 A027     		movs	r7, #160
+ 169 001a 996F     		ldr	r1, [r3, #120]
+ 170 001c 3F06     		lsls	r7, r7, #24
+ 171 001e C9B2     		uxtb	r1, r1
+ 172 0020 FFF7FEFF 		bl	__aeabi_uidiv
+ 173 0024 224E     		ldr	r6, .L21+4
+ 174 0026 234D     		ldr	r5, .L21+8
+ 175 0028 000A     		lsrs	r0, r0, #8
+ 176 002a 2100     		movs	r1, r4
+ARM GAS  /tmp/cch963jm.s 			page 4
+
+
+ 177 002c 3060     		str	r0, [r6]
+ 178 002e 80B2     		uxth	r0, r0
+ 179 0030 2C70     		strb	r4, [r5]
+ 180 0032 FFF7FEFF 		bl	SCTimerL_init
+ 181 0036 0423     		movs	r3, #4
+ 182 0038 A020     		movs	r0, #160
+ 183 003a 1F4A     		ldr	r2, .L21+12
+ 184 003c 0006     		lsls	r0, r0, #24
+ 185 003e 9188     		ldrh	r1, [r2, #4]
+ 186 0040 0B43     		orrs	r3, r1
+ 187 0042 9380     		strh	r3, [r2, #4]
+ 188 0044 2100     		movs	r1, r4
+ 189 0046 FFF7FEFF 		bl	GPIO_PortInit
+ 190 004a A020     		movs	r0, #160
+ 191 004c 03AB     		add	r3, sp, #12
+ 192 004e 1522     		movs	r2, #21
+ 193 0050 2100     		movs	r1, r4
+ 194 0052 0006     		lsls	r0, r0, #24
+ 195 0054 FFF7FEFF 		bl	GPIO_PinInit
+ 196 0058 0123     		movs	r3, #1
+ 197              	.L13:
+ 198 005a 7C7D     		ldrb	r4, [r7, #21]
+ 199 005c E4B2     		uxtb	r4, r4
+ 200 005e 012B     		cmp	r3, #1
+ 201 0060 1ED1     		bne	.L14
+ 202 0062 002C     		cmp	r4, #0
+ 203 0064 1CD1     		bne	.L14
+ 204 0066 154B     		ldr	r3, .L21+16
+ 205 0068 0493     		str	r3, [sp, #16]
+ 206              	.L15:
+ 207 006a 049B     		ldr	r3, [sp, #16]
+ 208 006c 5A1E     		subs	r2, r3, #1
+ 209 006e 0492     		str	r2, [sp, #16]
+ 210 0070 002B     		cmp	r3, #0
+ 211 0072 17D1     		bne	.L16
+ 212 0074 7B7D     		ldrb	r3, [r7, #21]
+ 213 0076 002B     		cmp	r3, #0
+ 214 0078 12D1     		bne	.L14
+ 215 007a 2B78     		ldrb	r3, [r5]
+ 216 007c 3068     		ldr	r0, [r6]
+ 217 007e 5A42     		rsbs	r2, r3, #0
+ 218 0080 5341     		adcs	r3, r3, r2
+ 219 0082 DBB2     		uxtb	r3, r3
+ 220 0084 1900     		movs	r1, r3
+ 221 0086 80B2     		uxth	r0, r0
+ 222 0088 0193     		str	r3, [sp, #4]
+ 223 008a FFF7FEFF 		bl	SCTimerL_init
+ 224 008e 0C4B     		ldr	r3, .L21+20
+ 225 0090 0593     		str	r3, [sp, #20]
+ 226              	.L18:
+ 227 0092 059B     		ldr	r3, [sp, #20]
+ 228 0094 5A1E     		subs	r2, r3, #1
+ 229 0096 0592     		str	r2, [sp, #20]
+ 230 0098 002B     		cmp	r3, #0
+ 231 009a 05D1     		bne	.L19
+ 232 009c 019B     		ldr	r3, [sp, #4]
+ 233 009e 2B70     		strb	r3, [r5]
+ARM GAS  /tmp/cch963jm.s 			page 5
+
+
+ 234              	.L14:
+ 235 00a0 2300     		movs	r3, r4
+ 236 00a2 DAE7     		b	.L13
+ 237              	.L16:
+ 238              		.syntax divided
+ 239              	@ 20 "exp2_2025.c" 1
+ 240 00a4 C046     		nop
+ 241              	@ 0 "" 2
+ 242              		.thumb
+ 243              		.syntax unified
+ 244 00a6 E0E7     		b	.L15
+ 245              	.L19:
+ 246              		.syntax divided
+ 247              	@ 20 "exp2_2025.c" 1
+ 248 00a8 C046     		nop
+ 249              	@ 0 "" 2
+ 250              		.thumb
+ 251              		.syntax unified
+ 252 00aa F2E7     		b	.L18
+ 253              	.L22:
+ 254              		.align	2
+ 255              	.L21:
+ 256 00ac 00800440 		.word	1074036736
+ 257 00b0 00000000 		.word	g_one_sec_ticks
+ 258 00b4 00000000 		.word	led_current
+ 259 00b8 00400050 		.word	1342193664
+ 260 00bc 983A0000 		.word	15000
+ 261 00c0 FC8E0B00 		.word	757500
+ 263              		.section	.bss.g_one_sec_ticks,"aw",%nobits
+ 264              		.align	2
+ 267              	g_one_sec_ticks:
+ 268 0000 00000000 		.space	4
+ 269              		.section	.bss.led_current,"aw",%nobits
+ 272              	led_current:
+ 273 0000 00       		.space	1
+ 274              		.global	__aeabi_uidiv
+ 275              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  /tmp/cch963jm.s 			page 6
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 exp2_2025.c
+     /tmp/cch963jm.s:16     .text.SCTimerL_init:00000000 $t
+     /tmp/cch963jm.s:22     .text.SCTimerL_init:00000000 SCTimerL_init
+     /tmp/cch963jm.s:103    .text.SCTimerL_init:00000094 $d
+     /tmp/cch963jm.s:272    .bss.led_current:00000000 led_current
+     /tmp/cch963jm.s:110    .text.clock_init:00000000 $t
+     /tmp/cch963jm.s:116    .text.clock_init:00000000 clock_init
+     /tmp/cch963jm.s:146    .text.clock_init:00000034 $d
+     /tmp/cch963jm.s:150    .text.startup.main:00000000 $t
+     /tmp/cch963jm.s:156    .text.startup.main:00000000 main
+     /tmp/cch963jm.s:256    .text.startup.main:000000ac $d
+     /tmp/cch963jm.s:267    .bss.g_one_sec_ticks:00000000 g_one_sec_ticks
+     /tmp/cch963jm.s:264    .bss.g_one_sec_ticks:00000000 $d
+     /tmp/cch963jm.s:273    .bss.led_current:00000000 $d
+
+UNDEFINED SYMBOLS
+SCTIMER_GetDefaultConfig
+SCTIMER_Init
+SCTIMER_CreateAndScheduleEvent
+CLOCK_SetMainClkSrc
+SystemCoreClockUpdate
+InitPins
+CLOCK_GetMainClkFreq
+__aeabi_uidiv
+GPIO_PortInit
+GPIO_PinInit

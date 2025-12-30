@@ -1,0 +1,376 @@
+ARM GAS  /tmp/cc83C8RP.s 			page 1
+
+
+   1              		.cpu cortex-m0
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"blink.c"
+  14              		.text
+  15              	.Ltext0:
+  16              		.cfi_sections	.debug_frame
+  17              		.file 1 "blink.c"
+  18              		.align	1
+  19              		.global	main
+  20              		.syntax unified
+  21              		.code	16
+  22              		.thumb_func
+  24              	main:
+  25              	.LFB0:
+   1:blink.c       **** // Bu C programı, bir LED'in parlaklığını
+   2:blink.c       **** // sürekli olarak artırıp azaltır (fading/breathing efekti).
+   3:blink.c       **** // Gecikme, yazılımsal PWM ve sönümleme hızı
+   4:blink.c       **** // için yoğun bir bekleme (busy wait) döngüsü kullanır.
+   5:blink.c       **** 
+   6:blink.c       **** // (C) Ahmet Onat 2023
+   7:blink.c       **** // (Software PWM modu Gem)
+   8:blink.c       **** 
+   9:blink.c       **** #include <stdint.h> // uint32_t vb. tanımlamalar.
+  10:blink.c       **** #include "lpc824.h" // LPC824 register isimleri.
+  11:blink.c       **** 
+  12:blink.c       **** 
+  13:blink.c       **** void delay(uint32_t counts); // Yoğun bekleme gecikme rutini.
+  14:blink.c       **** 
+  15:blink.c       **** 
+  16:blink.c       **** 
+  17:blink.c       **** int main(void) {
+  26              		.loc 1 17 16
+  27              		.cfi_startproc
+  28              		@ args = 0, pretend = 0, frame = 24
+  29              		@ frame_needed = 1, uses_anonymous_args = 0
+  30 0000 80B5     		push	{r7, lr}
+  31              		.cfi_def_cfa_offset 8
+  32              		.cfi_offset 7, -8
+  33              		.cfi_offset 14, -4
+  34 0002 86B0     		sub	sp, sp, #24
+  35              		.cfi_def_cfa_offset 32
+  36 0004 00AF     		add	r7, sp, #0
+  37              		.cfi_def_cfa_register 7
+  18:blink.c       ****   
+  19:blink.c       ****   SYSCON_SYSAHBCLKCTRL |= 0x400C0; // IOCON, SWM & GPIO saatlerini etkinleştir.
+  38              		.loc 1 19 3
+  39 0006 324B     		ldr	r3, .L10
+ARM GAS  /tmp/cc83C8RP.s 			page 2
+
+
+  40 0008 1A68     		ldr	r2, [r3]
+  41 000a 314B     		ldr	r3, .L10
+  42              		.loc 1 19 24
+  43 000c 3149     		ldr	r1, .L10+4
+  44 000e 0A43     		orrs	r2, r1
+  45 0010 1A60     		str	r2, [r3]
+  20:blink.c       ****  
+  21:blink.c       ****   SYSCON_PRESETCTRL &= ~(0x400);  // GPIO/GPIO int için çevresel birim sıfırlama
+  46              		.loc 1 21 3
+  47 0012 314B     		ldr	r3, .L10+8
+  48 0014 1A68     		ldr	r2, [r3]
+  49 0016 304B     		ldr	r3, .L10+8
+  50              		.loc 1 21 21
+  51 0018 3049     		ldr	r1, .L10+12
+  52 001a 0A40     		ands	r2, r1
+  53 001c 1A60     		str	r2, [r3]
+  22:blink.c       ****   SYSCON_PRESETCTRL |=   0x400;
+  54              		.loc 1 22 3
+  55 001e 2E4B     		ldr	r3, .L10+8
+  56 0020 1A68     		ldr	r2, [r3]
+  57 0022 2D4B     		ldr	r3, .L10+8
+  58              		.loc 1 22 21
+  59 0024 8021     		movs	r1, #128
+  60 0026 C900     		lsls	r1, r1, #3
+  61 0028 0A43     		orrs	r2, r1
+  62 002a 1A60     		str	r2, [r3]
+  23:blink.c       ****   
+  24:blink.c       ****   
+  25:blink.c       ****   //Pin 16'yı çıkış yap. Alakart'ta 16 numaralı pin mavi LED'dir:
+  26:blink.c       ****   GPIO_DIR0 |= (1<<27);
+  63              		.loc 1 26 3
+  64 002c 2C4B     		ldr	r3, .L10+16
+  65 002e 1A68     		ldr	r2, [r3]
+  66 0030 2B4B     		ldr	r3, .L10+16
+  67              		.loc 1 26 13
+  68 0032 8021     		movs	r1, #128
+  69 0034 0905     		lsls	r1, r1, #20
+  70 0036 0A43     		orrs	r2, r1
+  71 0038 1A60     		str	r2, [r3]
+  27:blink.c       **** 
+  28:blink.c       ****   // Değişkenlerimizi tanımlayalım:
+  29:blink.c       ****   uint32_t brightness = 0;     // 0'dan 'pwm_period'a kadar parlaklık seviyesi
+  72              		.loc 1 29 12
+  73 003a 0023     		movs	r3, #0
+  74 003c 7B61     		str	r3, [r7, #20]
+  30:blink.c       ****   int direction = 1;           // 1 = parlaklık artıyor, -1 = parlaklık azalıyor
+  75              		.loc 1 30 7
+  76 003e 0123     		movs	r3, #1
+  77 0040 3B61     		str	r3, [r7, #16]
+  31:blink.c       ****   
+  32:blink.c       ****   // --- Ayarlanabilir Değerler ---
+  33:blink.c       ****   // Bu değerleri değiştirerek sönümleme hızını ve çözünürlüğünü ayarlayabilirsiniz
+  34:blink.c       ****   
+  35:blink.c       ****   // Toplam PWM periyodu. Bu değer, bir "açık" ve bir "kapalı"
+  36:blink.c       ****   // döngüsünün toplam süresidir. Gözün algılayamayacağı kadar hızlı olmalıdır.
+  37:blink.c       ****   const uint32_t pwm_period = 5000;
+  78              		.loc 1 37 18
+ARM GAS  /tmp/cc83C8RP.s 			page 3
+
+
+  79 0042 284B     		ldr	r3, .L10+20
+  80 0044 BB60     		str	r3, [r7, #8]
+  38:blink.c       ****   
+  39:blink.c       ****   // Parlaklık adımı. Her döngüde parlaklığın ne kadar değişeceği.
+  40:blink.c       ****   // 'pwm_period'u tam bölen bir sayı olması iyi olur.
+  41:blink.c       ****   const uint32_t ramp_step = 50;
+  81              		.loc 1 41 18
+  82 0046 3223     		movs	r3, #50
+  83 0048 7B60     		str	r3, [r7, #4]
+  42:blink.c       ****   
+  43:blink.c       ****   // Adım döngüsü. Her bir parlaklık seviyesinde kaç PWM döngüsü bekleneceği.
+  44:blink.c       ****   // Bu değeri artırmak, sönümleme (fading) efektini yavaşlatır.
+  45:blink.c       ****   const uint32_t step_cycles = 5;
+  84              		.loc 1 45 18
+  85 004a 0523     		movs	r3, #5
+  86 004c 3B60     		str	r3, [r7]
+  87              	.L9:
+  46:blink.c       ****   // --- Ayarlar Sonu ---
+  47:blink.c       **** 
+  48:blink.c       ****   uint32_t i; // Döngü sayacı için
+  49:blink.c       **** 
+  50:blink.c       ****   while (1) { // Sonsuz döngü
+  51:blink.c       **** 
+  52:blink.c       ****     // 1. Parlaklığı güncelle:
+  53:blink.c       ****     // Parlaklık artıyorsa (direction = 1)
+  54:blink.c       ****     if (direction == 1) {
+  88              		.loc 1 54 8
+  89 004e 3B69     		ldr	r3, [r7, #16]
+  90 0050 012B     		cmp	r3, #1
+  91 0052 0DD1     		bne	.L2
+  55:blink.c       ****       brightness += ramp_step; // Parlaklığı artır
+  92              		.loc 1 55 18
+  93 0054 7A69     		ldr	r2, [r7, #20]
+  94 0056 7B68     		ldr	r3, [r7, #4]
+  95 0058 D318     		adds	r3, r2, r3
+  96 005a 7B61     		str	r3, [r7, #20]
+  56:blink.c       ****       if (brightness >= pwm_period) {
+  97              		.loc 1 56 10
+  98 005c 7A69     		ldr	r2, [r7, #20]
+  99 005e BB68     		ldr	r3, [r7, #8]
+ 100 0060 9A42     		cmp	r2, r3
+ 101 0062 12D3     		bcc	.L3
+  57:blink.c       ****         brightness = pwm_period; // Maksimumda sınırla
+ 102              		.loc 1 57 20
+ 103 0064 BB68     		ldr	r3, [r7, #8]
+ 104 0066 7B61     		str	r3, [r7, #20]
+  58:blink.c       ****         direction = -1; // Yönü ters çevir (azalmaya başla)
+ 105              		.loc 1 58 19
+ 106 0068 0123     		movs	r3, #1
+ 107 006a 5B42     		rsbs	r3, r3, #0
+ 108 006c 3B61     		str	r3, [r7, #16]
+ 109 006e 0CE0     		b	.L3
+ 110              	.L2:
+  59:blink.c       ****       }
+  60:blink.c       ****     } 
+  61:blink.c       ****     // Parlaklık azalıyorsa (direction = -1)
+  62:blink.c       ****     else {
+ARM GAS  /tmp/cc83C8RP.s 			page 4
+
+
+  63:blink.c       ****       // 'brightness' işaretsiz (unsigned) olduğu için 0'ın altına inemez.
+  64:blink.c       ****       // Bu yüzden 'ramp_step' ten küçük veya eşit mi diye kontrol ediyoruz.
+  65:blink.c       ****       if (brightness <= ramp_step) {
+ 111              		.loc 1 65 10
+ 112 0070 7A69     		ldr	r2, [r7, #20]
+ 113 0072 7B68     		ldr	r3, [r7, #4]
+ 114 0074 9A42     		cmp	r2, r3
+ 115 0076 04D8     		bhi	.L4
+  66:blink.c       ****         brightness = 0; // Minimumda sınırla
+ 116              		.loc 1 66 20
+ 117 0078 0023     		movs	r3, #0
+ 118 007a 7B61     		str	r3, [r7, #20]
+  67:blink.c       ****         direction = 1; // Yönü ters çevir (artmaya başla)
+ 119              		.loc 1 67 19
+ 120 007c 0123     		movs	r3, #1
+ 121 007e 3B61     		str	r3, [r7, #16]
+ 122 0080 03E0     		b	.L3
+ 123              	.L4:
+  68:blink.c       ****       } else {
+  69:blink.c       ****         brightness -= ramp_step; // Parlaklığı azalt
+ 124              		.loc 1 69 20
+ 125 0082 7A69     		ldr	r2, [r7, #20]
+ 126 0084 7B68     		ldr	r3, [r7, #4]
+ 127 0086 D31A     		subs	r3, r2, r3
+ 128 0088 7B61     		str	r3, [r7, #20]
+ 129              	.L3:
+  70:blink.c       ****       }
+  71:blink.c       ****     }
+  72:blink.c       **** 
+  73:blink.c       ****     // 2. Güncel parlaklık seviyesinde PWM sinyali üret:
+  74:blink.c       ****     // 'step_cycles' kadar döngü çalıştırarak, parlaklığın gözle görülür
+  75:blink.c       ****     // bir süre o seviyede kalmasını sağlarız.
+  76:blink.c       ****     for (i = 0; i < step_cycles; ++i) {
+ 130              		.loc 1 76 12
+ 131 008a 0023     		movs	r3, #0
+ 132 008c FB60     		str	r3, [r7, #12]
+ 133              		.loc 1 76 5
+ 134 008e 19E0     		b	.L5
+ 135              	.L8:
+  77:blink.c       ****       
+  78:blink.c       ****       // LED'i 'brightness' süresi kadar AÇIK tut
+  79:blink.c       ****       // (Parlaklık 0 değilse)
+  80:blink.c       ****       if (brightness > 0) {
+ 136              		.loc 1 80 10
+ 137 0090 7B69     		ldr	r3, [r7, #20]
+ 138 0092 002B     		cmp	r3, #0
+ 139 0094 06D0     		beq	.L6
+  81:blink.c       ****         GPIO_B27 = 0;  // Pini LOW yap (LED AÇIK)
+ 140              		.loc 1 81 9
+ 141 0096 144B     		ldr	r3, .L10+24
+ 142              		.loc 1 81 18
+ 143 0098 0022     		movs	r2, #0
+ 144 009a 1A70     		strb	r2, [r3]
+  82:blink.c       ****         delay(brightness);
+ 145              		.loc 1 82 9
+ 146 009c 7B69     		ldr	r3, [r7, #20]
+ 147 009e 1800     		movs	r0, r3
+ARM GAS  /tmp/cc83C8RP.s 			page 5
+
+
+ 148 00a0 FFF7FEFF 		bl	delay
+ 149              	.L6:
+  83:blink.c       ****       }
+  84:blink.c       ****       
+  85:blink.c       ****       // LED'i 'pwm_period - brightness' süresi kadar KAPALI tut
+  86:blink.c       ****       // (Parlaklık maksimum değilse)
+  87:blink.c       ****       if (brightness < pwm_period) {
+ 150              		.loc 1 87 10
+ 151 00a4 7A69     		ldr	r2, [r7, #20]
+ 152 00a6 BB68     		ldr	r3, [r7, #8]
+ 153 00a8 9A42     		cmp	r2, r3
+ 154 00aa 08D2     		bcs	.L7
+  88:blink.c       ****         GPIO_B27 = 1;  // Pini HIGH yap (LED KAPALI)
+ 155              		.loc 1 88 9
+ 156 00ac 0E4B     		ldr	r3, .L10+24
+ 157              		.loc 1 88 18
+ 158 00ae 0122     		movs	r2, #1
+ 159 00b0 1A70     		strb	r2, [r3]
+  89:blink.c       ****         delay(pwm_period - brightness);
+ 160              		.loc 1 89 9
+ 161 00b2 BA68     		ldr	r2, [r7, #8]
+ 162 00b4 7B69     		ldr	r3, [r7, #20]
+ 163 00b6 D31A     		subs	r3, r2, r3
+ 164 00b8 1800     		movs	r0, r3
+ 165 00ba FFF7FEFF 		bl	delay
+ 166              	.L7:
+  76:blink.c       ****       
+ 167              		.loc 1 76 34 discriminator 2
+ 168 00be FB68     		ldr	r3, [r7, #12]
+ 169 00c0 0133     		adds	r3, r3, #1
+ 170 00c2 FB60     		str	r3, [r7, #12]
+ 171              	.L5:
+  76:blink.c       ****       
+ 172              		.loc 1 76 19 discriminator 1
+ 173 00c4 FA68     		ldr	r2, [r7, #12]
+ 174 00c6 3B68     		ldr	r3, [r7]
+ 175 00c8 9A42     		cmp	r2, r3
+ 176 00ca E1D3     		bcc	.L8
+  54:blink.c       ****       brightness += ramp_step; // Parlaklığı artır
+ 177              		.loc 1 54 8
+ 178 00cc BFE7     		b	.L9
+ 179              	.L11:
+ 180 00ce C046     		.align	2
+ 181              	.L10:
+ 182 00d0 80800440 		.word	1074036864
+ 183 00d4 C0000400 		.word	262336
+ 184 00d8 04800440 		.word	1074036740
+ 185 00dc FFFBFFFF 		.word	-1025
+ 186 00e0 002000A0 		.word	-1610604544
+ 187 00e4 88130000 		.word	5000
+ 188 00e8 1B0000A0 		.word	-1610612709
+ 189              		.cfi_endproc
+ 190              	.LFE0:
+ 192              		.align	1
+ 193              		.global	delay
+ 194              		.syntax unified
+ 195              		.code	16
+ARM GAS  /tmp/cc83C8RP.s 			page 6
+
+
+ 196              		.thumb_func
+ 198              	delay:
+ 199              	.LFB1:
+  90:blink.c       ****       }
+  91:blink.c       ****     }
+  92:blink.c       ****   }
+  93:blink.c       **** 
+  94:blink.c       **** }
+  95:blink.c       **** 
+  96:blink.c       **** // Gecikme, yoğun bir bekleme ile sağlanır:
+  97:blink.c       **** void delay(uint32_t counts) {
+ 200              		.loc 1 97 29
+ 201              		.cfi_startproc
+ 202              		@ args = 0, pretend = 0, frame = 16
+ 203              		@ frame_needed = 1, uses_anonymous_args = 0
+ 204 00ec 80B5     		push	{r7, lr}
+ 205              		.cfi_def_cfa_offset 8
+ 206              		.cfi_offset 7, -8
+ 207              		.cfi_offset 14, -4
+ 208 00ee 84B0     		sub	sp, sp, #16
+ 209              		.cfi_def_cfa_offset 24
+ 210 00f0 00AF     		add	r7, sp, #0
+ 211              		.cfi_def_cfa_register 7
+ 212 00f2 7860     		str	r0, [r7, #4]
+  98:blink.c       **** 
+  99:blink.c       ****   uint32_t wait;
+ 100:blink.c       ****   for (wait=counts; wait>0; --wait){
+ 213              		.loc 1 100 12
+ 214 00f4 7B68     		ldr	r3, [r7, #4]
+ 215 00f6 FB60     		str	r3, [r7, #12]
+ 216              		.loc 1 100 3
+ 217 00f8 02E0     		b	.L13
+ 218              	.L14:
+ 219              		.loc 1 100 29 discriminator 3
+ 220 00fa FB68     		ldr	r3, [r7, #12]
+ 221 00fc 013B     		subs	r3, r3, #1
+ 222 00fe FB60     		str	r3, [r7, #12]
+ 223              	.L13:
+ 224              		.loc 1 100 25 discriminator 1
+ 225 0100 FB68     		ldr	r3, [r7, #12]
+ 226 0102 002B     		cmp	r3, #0
+ 227 0104 F9D1     		bne	.L14
+ 101:blink.c       ****     // Bu döngü, işlemciyi 'counts' kadar meşgul eder.
+ 102:blink.c       ****   }
+ 103:blink.c       **** 
+ 104:blink.c       **** }
+ 228              		.loc 1 104 1
+ 229 0106 C046     		nop
+ 230 0108 C046     		nop
+ 231 010a BD46     		mov	sp, r7
+ 232 010c 04B0     		add	sp, sp, #16
+ 233              		@ sp needed
+ 234 010e 80BD     		pop	{r7, pc}
+ 235              		.cfi_endproc
+ 236              	.LFE1:
+ 238              	.Letext0:
+ 239              		.file 2 "/home/hasantahabagci/microcontrol/compiler/arm-gnu-toolchain-14.3.rel1-aarch64-arm-none-e
+ARM GAS  /tmp/cc83C8RP.s 			page 7
+
+
+ 240              		.file 3 "/home/hasantahabagci/microcontrol/compiler/arm-gnu-toolchain-14.3.rel1-aarch64-arm-none-e
+ARM GAS  /tmp/cc83C8RP.s 			page 8
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 blink.c
+     /tmp/cc83C8RP.s:18     .text:00000000 $t
+     /tmp/cc83C8RP.s:24     .text:00000000 main
+     /tmp/cc83C8RP.s:198    .text:000000ec delay
+     /tmp/cc83C8RP.s:182    .text:000000d0 $d
+     /tmp/cc83C8RP.s:192    .text:000000ec $t
+
+NO UNDEFINED SYMBOLS

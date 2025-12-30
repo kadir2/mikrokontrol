@@ -1,0 +1,221 @@
+ARM GAS  /tmp/cctSYh5q.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.fpu softvfp
+   3              		.eabi_attribute 20, 1
+   4              		.eabi_attribute 21, 1
+   5              		.eabi_attribute 23, 3
+   6              		.eabi_attribute 24, 1
+   7              		.eabi_attribute 25, 1
+   8              		.eabi_attribute 26, 1
+   9              		.eabi_attribute 30, 4
+  10              		.eabi_attribute 34, 0
+  11              		.eabi_attribute 18, 4
+  12              		.code	16
+  13              		.file	"sctimer_16bit_counter.c"
+  14              		.section	.text.clock_init,"ax",%progbits
+  15              		.align	1
+  16              		.global	clock_init
+  17              		.code	16
+  18              		.thumb_func
+  20              	clock_init:
+  21 0000 8E23     		mov	r3, #142
+  22 0002 F7B5     		push	{r0, r1, r2, r4, r5, r6, r7, lr}
+  23 0004 0126     		mov	r6, #1
+  24 0006 0221     		mov	r1, #2
+  25 0008 0025     		mov	r5, #0
+  26 000a 1A4C     		ldr	r4, .L2
+  27 000c 9B00     		lsl	r3, r3, #2
+  28 000e E258     		ldr	r2, [r4, r3]
+  29 0010 6846     		mov	r0, sp
+  30 0012 B243     		bic	r2, r6
+  31 0014 E250     		str	r2, [r4, r3]
+  32 0016 E258     		ldr	r2, [r4, r3]
+  33 0018 174F     		ldr	r7, .L2+4
+  34 001a 8A43     		bic	r2, r1
+  35 001c E250     		str	r2, [r4, r3]
+  36 001e 174B     		ldr	r3, .L2+8
+  37              		@ sp needed
+  38 0020 1D60     		str	r5, [r3]
+  39 0022 6B46     		mov	r3, sp
+  40 0024 1D71     		strb	r5, [r3, #4]
+  41 0026 164B     		ldr	r3, .L2+12
+  42 0028 0093     		str	r3, [sp]
+  43 002a FFF7FEFF 		bl	CLOCK_InitSystemPll
+  44 002e C020     		mov	r0, #192
+  45 0030 8000     		lsl	r0, r0, #2
+  46 0032 FFF7FEFF 		bl	CLOCK_SetMainClkSrc
+  47 0036 FF22     		mov	r2, #255
+  48 0038 3D60     		str	r5, [r7]
+  49 003a A36F     		ldr	r3, [r4, #120]
+  50 003c 9343     		bic	r3, r2
+  51 003e 3343     		orr	r3, r6
+  52 0040 A367     		str	r3, [r4, #120]
+  53 0042 FFF7FEFF 		bl	SystemCoreClockUpdate
+  54 0046 0323     		mov	r3, #3
+  55 0048 3B60     		str	r3, [r7]
+  56 004a 231C     		mov	r3, r4
+  57 004c 6422     		mov	r2, #100
+  58 004e E433     		add	r3, r3, #228
+ARM GAS  /tmp/cctSYh5q.s 			page 2
+
+
+  59 0050 1D60     		str	r5, [r3]
+  60 0052 0434     		add	r4, r4, #4
+  61 0054 1E60     		str	r6, [r3]
+  62 0056 5A60     		str	r2, [r3, #4]
+  63 0058 E36F     		ldr	r3, [r4, #124]
+  64 005a 8035     		add	r5, r5, #128
+  65 005c 2B43     		orr	r3, r5
+  66 005e E367     		str	r3, [r4, #124]
+  67 0060 0848     		ldr	r0, .L2+16
+  68 0062 2E21     		mov	r1, #46
+  69 0064 4A3A     		sub	r2, r2, #74
+  70 0066 FFF7FEFF 		bl	SWM_SetMovablePinSelect
+  71 006a E36F     		ldr	r3, [r4, #124]
+  72 006c AB43     		bic	r3, r5
+  73 006e E367     		str	r3, [r4, #124]
+  74 0070 F7BD     		pop	{r0, r1, r2, r4, r5, r6, r7, pc}
+  75              	.L3:
+  76 0072 C046     		.align	2
+  77              	.L2:
+  78 0074 00800440 		.word	1074036736
+  79 0078 E0800440 		.word	1074036960
+  80 007c 40800440 		.word	1074036800
+  81 0080 00879303 		.word	60000000
+  82 0084 00C00040 		.word	1073790976
+  84              		.section	.text.startup.main,"ax",%progbits
+  85              		.align	1
+  86              		.global	main
+  87              		.code	16
+  88              		.thumb_func
+  90              	main:
+  91 0000 F0B5     		push	{r4, r5, r6, r7, lr}
+  92 0002 89B0     		sub	sp, sp, #36
+  93 0004 FFF7FEFF 		bl	InitPins
+  94 0008 FFF7FEFF 		bl	clock_init
+  95 000c 8021     		mov	r1, #128
+  96 000e 2D4A     		ldr	r2, .L7
+  97 0010 4900     		lsl	r1, r1, #1
+  98 0012 D36F     		ldr	r3, [r2, #124]
+  99 0014 05AD     		add	r5, sp, #20
+ 100 0016 0B43     		orr	r3, r1
+ 101 0018 D367     		str	r3, [r2, #124]
+ 102 001a 281C     		mov	r0, r5
+ 103 001c FFF7FEFF 		bl	SCTIMER_GetDefaultConfig
+ 104 0020 0026     		mov	r6, #0
+ 105 0022 F923     		mov	r3, #249
+ 106 0024 284C     		ldr	r4, .L7+4
+ 107 0026 291C     		mov	r1, r5
+ 108 0028 201C     		mov	r0, r4
+ 109 002a 6B71     		strb	r3, [r5, #5]
+ 110 002c AB71     		strb	r3, [r5, #6]
+ 111 002e 2E70     		strb	r6, [r5]
+ 112 0030 6E70     		strb	r6, [r5, #1]
+ 113 0032 EE70     		strb	r6, [r5, #3]
+ 114 0034 2E71     		strb	r6, [r5, #4]
+ 115 0036 FFF7FEFF 		bl	SCTIMER_Init
+ 116 003a 0125     		mov	r5, #1
+ 117 003c 8021     		mov	r1, #128
+ARM GAS  /tmp/cctSYh5q.s 			page 3
+
+
+ 118 003e 03AB     		add	r3, sp, #12
+ 119 0040 0095     		str	r5, [sp]
+ 120 0042 0193     		str	r3, [sp, #4]
+ 121 0044 4901     		lsl	r1, r1, #5
+ 122 0046 331C     		mov	r3, r6
+ 123 0048 204A     		ldr	r2, .L7+8
+ 124 004a 201C     		mov	r0, r4
+ 125 004c FFF7FEFF 		bl	SCTIMER_CreateAndScheduleEvent
+ 126 0050 201C     		mov	r0, r4
+ 127 0052 0221     		mov	r1, #2
+ 128 0054 039A     		ldr	r2, [sp, #12]
+ 129 0056 FFF7FEFF 		bl	SCTIMER_SetupOutputToggleAction
+ 130 005a 2A1C     		mov	r2, r5
+ 131 005c 039B     		ldr	r3, [sp, #12]
+ 132 005e C127     		mov	r7, #193
+ 133 0060 9A40     		lsl	r2, r2, r3
+ 134 0062 2189     		ldrh	r1, [r4, #8]
+ 135 0064 DB00     		lsl	r3, r3, #3
+ 136 0066 0A43     		orr	r2, r1
+ 137 0068 92B2     		uxth	r2, r2
+ 138 006a 2281     		strh	r2, [r4, #8]
+ 139 006c BF00     		lsl	r7, r7, #2
+ 140 006e 1B19     		add	r3, r3, r4
+ 141 0070 DA59     		ldr	r2, [r3, r7]
+ 142 0072 1749     		ldr	r1, .L7+12
+ 143 0074 201C     		mov	r0, r4
+ 144 0076 0A40     		and	r2, r1
+ 145 0078 DA51     		str	r2, [r3, r7]
+ 146 007a 0223     		mov	r3, #2
+ 147 007c 8021     		mov	r1, #128
+ 148 007e 0093     		str	r3, [sp]
+ 149 0080 04AB     		add	r3, sp, #16
+ 150 0082 0193     		str	r3, [sp, #4]
+ 151 0084 4901     		lsl	r1, r1, #5
+ 152 0086 134A     		ldr	r2, .L7+16
+ 153 0088 331C     		mov	r3, r6
+ 154 008a FFF7FEFF 		bl	SCTIMER_CreateAndScheduleEvent
+ 155 008e 049B     		ldr	r3, [sp, #16]
+ 156 0090 0F49     		ldr	r1, .L7+12
+ 157 0092 DB00     		lsl	r3, r3, #3
+ 158 0094 1B19     		add	r3, r3, r4
+ 159 0096 DA59     		ldr	r2, [r3, r7]
+ 160 0098 201C     		mov	r0, r4
+ 161 009a 0A40     		and	r2, r1
+ 162 009c DA51     		str	r2, [r3, r7]
+ 163 009e 0421     		mov	r1, #4
+ 164 00a0 049A     		ldr	r2, [sp, #16]
+ 165 00a2 FFF7FEFF 		bl	SCTIMER_SetupOutputToggleAction
+ 166 00a6 049A     		ldr	r2, [sp, #16]
+ 167 00a8 A368     		ldr	r3, [r4, #8]
+ 168 00aa 9540     		lsl	r5, r5, r2
+ 169 00ac FF22     		mov	r2, #255
+ 170 00ae 2D04     		lsl	r5, r5, #16
+ 171 00b0 1204     		lsl	r2, r2, #16
+ 172 00b2 1540     		and	r5, r2
+ 173 00b4 1D43     		orr	r5, r3
+ 174 00b6 A560     		str	r5, [r4, #8]
+ARM GAS  /tmp/cctSYh5q.s 			page 4
+
+
+ 175 00b8 6268     		ldr	r2, [r4, #4]
+ 176 00ba 074B     		ldr	r3, .L7+20
+ 177 00bc 1340     		and	r3, r2
+ 178 00be 6360     		str	r3, [r4, #4]
+ 179              	.L5:
+ 180 00c0 FEE7     		b	.L5
+ 181              	.L8:
+ 182 00c2 C046     		.align	2
+ 183              	.L7:
+ 184 00c4 04800440 		.word	1074036740
+ 185 00c8 00400050 		.word	1342193664
+ 186 00cc 60EA0000 		.word	60000
+ 187 00d0 FFFF9FFF 		.word	-6291457
+ 188 00d4 30750000 		.word	30000
+ 189 00d8 FBFFFBFF 		.word	-262149
+ 191              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 4.9.3 20150529 (release) [ARM/embedded-4_9-br
+ARM GAS  /tmp/cctSYh5q.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 sctimer_16bit_counter.c
+     /tmp/cctSYh5q.s:15     .text.clock_init:00000000 $t
+     /tmp/cctSYh5q.s:20     .text.clock_init:00000000 clock_init
+     /tmp/cctSYh5q.s:78     .text.clock_init:00000074 $d
+     /tmp/cctSYh5q.s:85     .text.startup.main:00000000 $t
+     /tmp/cctSYh5q.s:90     .text.startup.main:00000000 main
+     /tmp/cctSYh5q.s:184    .text.startup.main:000000c4 $d
+
+UNDEFINED SYMBOLS
+CLOCK_InitSystemPll
+CLOCK_SetMainClkSrc
+SystemCoreClockUpdate
+SWM_SetMovablePinSelect
+InitPins
+SCTIMER_GetDefaultConfig
+SCTIMER_Init
+SCTIMER_CreateAndScheduleEvent
+SCTIMER_SetupOutputToggleAction

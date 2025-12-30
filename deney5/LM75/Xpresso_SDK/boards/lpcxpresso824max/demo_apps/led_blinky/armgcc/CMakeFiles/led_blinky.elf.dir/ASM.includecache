@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/gcc/startup_LPC824.S
+

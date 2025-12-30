@@ -1,0 +1,1379 @@
+Archive member included because of file (symbol)
+
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_thumb1_case_uqi.o)
+                              build/fsl_clock.o (__gnu_thumb1_case_uqi)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+                              build/i2c_dma_b2b_master.o (__aeabi_uidiv)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+                              build/i2c_dma_b2b_master.o (__aeabi_idiv)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_dvmd_tls.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o)
+                              build/fsl_common_arm.o (__aeabi_uldivmod)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+                              build/fsl_common_arm.o (__aeabi_lmul)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o) (__gnu_uldivmod_helper)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o) (__divdi3)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o) (__udivdi3)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o) (__clzdi2)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzsi2.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o) (__clzsi2)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+                              build/fsl_sbrk.o (__errno)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o (exit)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o) (_global_impure_ptr)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o (__libc_init_array)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+                              build/fsl_common.o (malloc)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+                              build/fsl_str.o (memcpy)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o (memset)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o) (_free_r)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o) (_malloc_r)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o) (_sbrk_r)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+                              build/i2c_dma_b2b_master.o (strlen)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+                              build/fsl_str.o (strtoul)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o) (__ctype_ptr__)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o) (errno)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+m_interrupts     0x00000000         0x00000200         xr
+m_crp            0x000002fc         0x00000004         xr
+m_text           0x00000300         0x00007d00         xr
+m_data           0x10000000         0x00001fe0         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+LOAD build/i2c_dma_b2b_master.o
+LOAD build/board.o
+LOAD build/clock_config.o
+LOAD build/pin_mux.o
+LOAD build/LiquidCrystal_I2C.o
+LOAD build/system_LPC824.o
+LOAD build/fsl_dma.o
+LOAD build/fsl_common.o
+LOAD build/fsl_common_arm.o
+LOAD build/fsl_gpio.o
+LOAD build/fsl_power.o
+LOAD build/fsl_clock.o
+LOAD build/fsl_reset.o
+LOAD build/fsl_swm.o
+LOAD build/fsl_syscon.o
+LOAD build/fsl_usart.o
+LOAD build/fsl_adapter_miniusart.o
+LOAD build/fsl_assert.o
+LOAD build/fsl_debug_console.o
+LOAD build/fsl_sbrk.o
+LOAD build/fsl_str.o
+LOAD build/fsl_i2c.o
+LOAD build/startup_LPC824.o
+START GROUP
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a
+END GROUP
+START GROUP
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a
+END GROUP
+START GROUP
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a
+END GROUP
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+                0x00000400                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x400
+                0x00000800                STACK_SIZE = DEFINED (__stack_size__)?__stack_size__:0x800
+
+.interrupts     0x00000000       0xc0
+                0x00000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 build/startup_LPC824.o
+                0x00000000                __Vectors
+                0x000000c0                . = ALIGN (0x4)
+
+.crp            0x000002fc        0x4
+                0x000002fc                . = ALIGN (0x4)
+ *(.crp)
+ .crp           0x000002fc        0x4 build/startup_LPC824.o
+                0x00000300                . = ALIGN (0x4)
+
+.text           0x00000300     0x4088
+                0x00000300                . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000300        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+ .text          0x00000300       0x60 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+ .text          0x00000360       0x78 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+                0x00000360                _mainCRTStartup
+                0x00000360                _start
+ .text          0x000003d8        0x0 build/i2c_dma_b2b_master.o
+ .text          0x000003d8        0x0 build/board.o
+ .text          0x000003d8        0x0 build/clock_config.o
+ .text          0x000003d8        0x0 build/pin_mux.o
+ .text          0x000003d8        0x0 build/LiquidCrystal_I2C.o
+ .text          0x000003d8        0x0 build/system_LPC824.o
+ .text          0x000003d8        0x0 build/fsl_dma.o
+ .text          0x000003d8        0x0 build/fsl_common.o
+ .text          0x000003d8        0x0 build/fsl_common_arm.o
+ .text          0x000003d8        0x0 build/fsl_gpio.o
+ .text          0x000003d8        0x0 build/fsl_power.o
+ .text          0x000003d8        0x0 build/fsl_clock.o
+ .text          0x000003d8        0x0 build/fsl_reset.o
+ .text          0x000003d8        0x0 build/fsl_swm.o
+ .text          0x000003d8        0x0 build/fsl_syscon.o
+ .text          0x000003d8        0x0 build/fsl_usart.o
+ .text          0x000003d8        0x0 build/fsl_adapter_miniusart.o
+ .text          0x000003d8        0x0 build/fsl_assert.o
+ .text          0x000003d8        0x0 build/fsl_debug_console.o
+ .text          0x000003d8        0x0 build/fsl_sbrk.o
+ .text          0x000003d8        0x0 build/fsl_str.o
+ .text          0x000003d8        0x0 build/fsl_i2c.o
+ .text          0x000003d8      0x164 build/startup_LPC824.o
+                0x000003d8                Reset_Handler
+                0x0000040c                Reserved39_DriverIRQHandler
+                0x0000040c                ADC0_OVR_DriverIRQHandler
+                0x0000040c                SPI1_DriverIRQHandler
+                0x0000040c                I2C3_DriverIRQHandler
+                0x0000040c                PIN_INT3_DriverIRQHandler
+                0x0000040c                PIN_INT2_DriverIRQHandler
+                0x0000040c                PIN_INT0_DriverIRQHandler
+                0x0000040c                DefaultISR
+                0x0000040c                WKT_DriverIRQHandler
+                0x0000040c                MRT0_DriverIRQHandler
+                0x0000040c                PIN_INT4_DriverIRQHandler
+                0x0000040c                PIN_INT5_DriverIRQHandler
+                0x0000040c                ADC0_THCMP_DriverIRQHandler
+                0x0000040c                PIN_INT7_DriverIRQHandler
+                0x0000040c                Reserved22_DriverIRQHandler
+                0x0000040c                FLASH_DriverIRQHandler
+                0x0000040c                ADC0_SEQB_DriverIRQHandler
+                0x0000040c                PIN_INT6_DriverIRQHandler
+                0x0000040c                Reserved18_DriverIRQHandler
+                0x0000040c                WDT_DriverIRQHandler
+                0x0000040c                PIN_INT1_DriverIRQHandler
+                0x0000040c                BOD_DriverIRQHandler
+                0x0000040c                CMP_DriverIRQHandler
+                0x0000040c                ADC0_SEQA_DriverIRQHandler
+                0x0000040c                SPI0_DriverIRQHandler
+                0x0000040c                SCT0_DriverIRQHandler
+                0x00000410                NMI_Handler
+                0x00000414                HardFault_Handler
+                0x00000418                SVC_Handler
+                0x0000041c                PendSV_Handler
+                0x00000424                SPI0_IRQHandler
+                0x00000428                SPI1_IRQHandler
+                0x0000042c                Reserved18_IRQHandler
+                0x00000430                USART0_IRQHandler
+                0x00000434                USART1_IRQHandler
+                0x00000438                USART2_IRQHandler
+                0x0000043c                Reserved22_IRQHandler
+                0x00000440                I2C1_IRQHandler
+                0x00000444                I2C0_IRQHandler
+                0x00000448                SCT0_IRQHandler
+                0x0000044c                MRT0_IRQHandler
+                0x00000450                CMP_IRQHandler
+                0x00000454                WDT_IRQHandler
+                0x00000458                BOD_IRQHandler
+                0x0000045c                FLASH_IRQHandler
+                0x00000460                WKT_IRQHandler
+                0x00000464                ADC0_SEQA_IRQHandler
+                0x00000468                ADC0_SEQB_IRQHandler
+                0x0000046c                ADC0_THCMP_IRQHandler
+                0x00000470                ADC0_OVR_IRQHandler
+                0x00000474                DMA0_IRQHandler
+                0x00000478                I2C2_IRQHandler
+                0x0000047c                I2C3_IRQHandler
+                0x00000480                Reserved39_IRQHandler
+                0x00000484                PIN_INT0_IRQHandler
+                0x00000488                PIN_INT1_IRQHandler
+                0x0000048c                PIN_INT2_IRQHandler
+                0x00000490                PIN_INT3_IRQHandler
+                0x00000494                PIN_INT4_IRQHandler
+                0x00000498                PIN_INT5_IRQHandler
+                0x0000049c                PIN_INT6_IRQHandler
+                0x000004a0                PIN_INT7_IRQHandler
+ .text          0x0000053c       0x14 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_thumb1_case_uqi.o)
+                0x0000053c                __gnu_thumb1_case_uqi
+ .text          0x00000550      0x120 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+                0x00000550                __udivsi3
+                0x00000550                __aeabi_uidiv
+                0x0000065c                __aeabi_uidivmod
+ .text          0x00000670      0x1e0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+                0x00000670                __aeabi_idiv
+                0x00000670                __divsi3
+                0x0000083c                __aeabi_idivmod
+ .text          0x00000850        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_dvmd_tls.o)
+                0x00000850                __aeabi_ldiv0
+                0x00000850                __aeabi_idiv0
+ .text          0x00000854       0x40 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o)
+                0x00000854                __aeabi_uldivmod
+ .text          0x00000894       0x54 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+                0x00000894                __aeabi_lmul
+                0x00000894                __muldi3
+ .text          0x000008e8       0x6c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+                0x000008e8                __gnu_ldivmod_helper
+                0x00000920                __gnu_uldivmod_helper
+ .text          0x00000954      0x1f0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+                0x00000954                __divdi3
+ .text          0x00000b44      0x158 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+                0x00000b44                __udivdi3
+ .text          0x00000c9c       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o)
+                0x00000c9c                __clzdi2
+ .text          0x00000cb4       0x3c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzsi2.o)
+                0x00000cb4                __clzsi2
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+ .text          0x00000cf0        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+ *(.text*)
+ .text.I2C_DmaCallback
+                0x00000cf0       0x10 build/i2c_dma_b2b_master.o
+ .text.i2c_master_callback
+                0x00000d00       0x10 build/i2c_dma_b2b_master.o
+ .text.I2C_MasterReadLastByte
+                0x00000d10       0x10 build/i2c_dma_b2b_master.o
+                0x00000d10                I2C_MasterReadLastByte
+ .text.SysTick_Handler
+                0x00000d20       0x14 build/i2c_dma_b2b_master.o
+                0x00000d20                SysTick_Handler
+ .text.SysTick_DelayTicks
+                0x00000d34       0x10 build/i2c_dma_b2b_master.o
+                0x00000d34                SysTick_DelayTicks
+ .text.strrev   0x00000d44       0x38 build/i2c_dma_b2b_master.o
+                0x00000d44                strrev
+ .text.itoa     0x00000d7c       0x58 build/i2c_dma_b2b_master.o
+                0x00000d7c                itoa
+ .text.startup.main
+                0x00000dd4      0x12c build/i2c_dma_b2b_master.o
+                0x00000dd4                main
+ .text.BOARD_InitDebugConsole
+                0x00000f00       0x38 build/board.o
+                0x00000f00                BOARD_InitDebugConsole
+ .text.BOARD_BootClockIRC12M
+                0x00000f38       0x64 build/clock_config.o
+                0x00000f38                BOARD_BootClockIRC12M
+ .text.BOARD_InitBootClocks
+                0x00000f9c        0x8 build/clock_config.o
+                0x00000f9c                BOARD_InitBootClocks
+ .text.BOARD_BootClockPll24M
+                0x00000fa4       0x64 build/clock_config.o
+                0x00000fa4                BOARD_BootClockPll24M
+ .text.BOARD_InitPins
+                0x00001008       0x68 build/pin_mux.o
+                0x00001008                BOARD_InitPins
+ .text.BOARD_InitBootPins
+                0x00001070        0x8 build/pin_mux.o
+                0x00001070                BOARD_InitBootPins
+ .text.LCDI2C_expanderWrite
+                0x00001078       0x64 build/LiquidCrystal_I2C.o
+                0x00001078                LCDI2C_expanderWrite
+ .text.LCDI2C_noBacklight
+                0x000010dc       0x14 build/LiquidCrystal_I2C.o
+                0x000010dc                LCDI2C_noBacklight
+ .text.LCDI2C_backlight
+                0x000010f0       0x14 build/LiquidCrystal_I2C.o
+                0x000010f0                LCDI2C_backlight
+ .text.LCDI2C_pulseEnable
+                0x00001104       0x24 build/LiquidCrystal_I2C.o
+                0x00001104                LCDI2C_pulseEnable
+ .text.LCDI2C_write4bits
+                0x00001128       0x10 build/LiquidCrystal_I2C.o
+                0x00001128                LCDI2C_write4bits
+ .text.LCDI2C_send
+                0x00001138       0x1e build/LiquidCrystal_I2C.o
+                0x00001138                LCDI2C_send
+ .text.LCDI2C_write
+                0x00001156        0xa build/LiquidCrystal_I2C.o
+                0x00001156                LCDI2C_write
+ .text.LCDI2C_command
+                0x00001160        0xa build/LiquidCrystal_I2C.o
+                0x00001160                LCDI2C_command
+ .text.LCDI2C_clear
+                0x0000116a       0x10 build/LiquidCrystal_I2C.o
+                0x0000116a                LCDI2C_clear
+ .text.LCDI2C_home
+                0x0000117a       0x10 build/LiquidCrystal_I2C.o
+                0x0000117a                LCDI2C_home
+ *fill*         0x0000118a        0x2 
+ .text.LCDI2C_setCursor
+                0x0000118c       0x3c build/LiquidCrystal_I2C.o
+                0x0000118c                LCDI2C_setCursor
+ .text.LCDI2C_noDisplay
+                0x000011c8       0x1c build/LiquidCrystal_I2C.o
+                0x000011c8                LCDI2C_noDisplay
+ .text.LCDI2C_display
+                0x000011e4       0x1c build/LiquidCrystal_I2C.o
+                0x000011e4                LCDI2C_display
+ .text.LCDI2C_noCursor
+                0x00001200       0x1c build/LiquidCrystal_I2C.o
+                0x00001200                LCDI2C_noCursor
+ .text.LCDI2C_cursor
+                0x0000121c       0x1c build/LiquidCrystal_I2C.o
+                0x0000121c                LCDI2C_cursor
+ .text.LCDI2C_noBlink
+                0x00001238       0x1c build/LiquidCrystal_I2C.o
+                0x00001238                LCDI2C_noBlink
+ .text.LCDI2C_blink
+                0x00001254       0x1c build/LiquidCrystal_I2C.o
+                0x00001254                LCDI2C_blink
+ .text.LCDI2C_scrollDisplayLeft
+                0x00001270        0xa build/LiquidCrystal_I2C.o
+                0x00001270                LCDI2C_scrollDisplayLeft
+ .text.LCDI2C_scrollDisplayRight
+                0x0000127a        0xa build/LiquidCrystal_I2C.o
+                0x0000127a                LCDI2C_scrollDisplayRight
+ .text.LCDI2C_leftToRight
+                0x00001284       0x1c build/LiquidCrystal_I2C.o
+                0x00001284                LCDI2C_leftToRight
+ .text.LCDI2C_rightToLeft
+                0x000012a0       0x1c build/LiquidCrystal_I2C.o
+                0x000012a0                LCDI2C_rightToLeft
+ .text.LCDI2C_autoscroll
+                0x000012bc       0x1c build/LiquidCrystal_I2C.o
+                0x000012bc                LCDI2C_autoscroll
+ .text.LCDI2C_noAutoscroll
+                0x000012d8       0x1c build/LiquidCrystal_I2C.o
+                0x000012d8                LCDI2C_noAutoscroll
+ .text.LCDI2C_createChar
+                0x000012f4       0x24 build/LiquidCrystal_I2C.o
+                0x000012f4                LCDI2C_createChar
+ .text.LCDI2C_begin
+                0x00001318       0x78 build/LiquidCrystal_I2C.o
+                0x00001318                LCDI2C_begin
+ .text.LCDI2C_init
+                0x00001390       0x28 build/LiquidCrystal_I2C.o
+                0x00001390                LCDI2C_init
+ .text.LCDI2C_cursor_on
+                0x000013b8        0x8 build/LiquidCrystal_I2C.o
+                0x000013b8                LCDI2C_cursor_on
+ .text.LCDI2C_cursor_off
+                0x000013c0        0x8 build/LiquidCrystal_I2C.o
+                0x000013c0                LCDI2C_cursor_off
+ .text.LCDI2C_blink_on
+                0x000013c8        0x8 build/LiquidCrystal_I2C.o
+                0x000013c8                LCDI2C_blink_on
+ .text.LCDI2C_blink_off
+                0x000013d0        0x8 build/LiquidCrystal_I2C.o
+                0x000013d0                LCDI2C_blink_off
+ .text.LCDI2C_load_custom_character
+                0x000013d8        0x8 build/LiquidCrystal_I2C.o
+                0x000013d8                LCDI2C_load_custom_character
+ .text.LCDI2C_setBacklight
+                0x000013e0       0x12 build/LiquidCrystal_I2C.o
+                0x000013e0                LCDI2C_setBacklight
+ .text.LCDI2C_write_String
+                0x000013f2       0x18 build/LiquidCrystal_I2C.o
+                0x000013f2                LCDI2C_write_String
+ *fill*         0x0000140a        0x2 
+ .text.SystemCoreClockUpdate
+                0x0000140c       0x90 build/system_LPC824.o
+                0x0000140c                SystemCoreClockUpdate
+ .text.SystemInitHook
+                0x0000149c        0x2 build/system_LPC824.o
+                0x0000149c                SystemInitHook
+ *fill*         0x0000149e        0x2 
+ .text.SystemInit
+                0x000014a0       0x24 build/system_LPC824.o
+                0x000014a0                SystemInit
+ .text.DMA_ChannelIsActive
+                0x000014c4       0x1c build/fsl_dma.o
+ .text.DMA_GetInstance
+                0x000014e0       0x10 build/fsl_dma.o
+ .text.DMA_Init
+                0x000014f0       0x2c build/fsl_dma.o
+                0x000014f0                DMA_Init
+ .text.DMA_Deinit
+                0x0000151c       0x1c build/fsl_dma.o
+                0x0000151c                DMA_Deinit
+ .text.DMA_ConfigureChannelTrigger
+                0x00001538       0x24 build/fsl_dma.o
+                0x00001538                DMA_ConfigureChannelTrigger
+ .text.DMA_GetRemainingBytes
+                0x0000155c       0x40 build/fsl_dma.o
+                0x0000155c                DMA_GetRemainingBytes
+ .text.DMA_SetupDescriptor
+                0x0000159c       0x7e build/fsl_dma.o
+                0x0000159c                DMA_SetupDescriptor
+ .text.DMA_SetupChannelDescriptor
+                0x0000161a       0xf8 build/fsl_dma.o
+                0x0000161a                DMA_SetupChannelDescriptor
+ *fill*         0x00001712        0x2 
+ .text.DMA_CreateDescriptor
+                0x00001714       0xa4 build/fsl_dma.o
+                0x00001714                DMA_CreateDescriptor
+ .text.DMA_AbortTransfer
+                0x000017b8       0x62 build/fsl_dma.o
+                0x000017b8                DMA_AbortTransfer
+ *fill*         0x0000181a        0x2 
+ .text.DMA_CreateHandle
+                0x0000181c       0x58 build/fsl_dma.o
+                0x0000181c                DMA_CreateHandle
+ .text.DMA_SetCallback
+                0x00001874        0x4 build/fsl_dma.o
+                0x00001874                DMA_SetCallback
+ .text.DMA_PrepareTransfer
+                0x00001878       0x6c build/fsl_dma.o
+                0x00001878                DMA_PrepareTransfer
+ .text.DMA_SetChannelConfig
+                0x000018e4       0x34 build/fsl_dma.o
+                0x000018e4                DMA_SetChannelConfig
+ .text.DMA_PrepareChannelTransfer
+                0x00001918       0x34 build/fsl_dma.o
+                0x00001918                DMA_PrepareChannelTransfer
+ .text.DMA_LoadChannelDescriptor
+                0x0000194c       0x2c build/fsl_dma.o
+                0x0000194c                DMA_LoadChannelDescriptor
+ .text.DMA_InstallDescriptorMemory
+                0x00001978        0x4 build/fsl_dma.o
+                0x00001978                DMA_InstallDescriptorMemory
+ .text.DMA_SubmitChannelTransferParameter
+                0x0000197c       0x30 build/fsl_dma.o
+                0x0000197c                DMA_SubmitChannelTransferParameter
+ .text.DMA_SubmitChannelDescriptor
+                0x000019ac        0xe build/fsl_dma.o
+                0x000019ac                DMA_SubmitChannelDescriptor
+ *fill*         0x000019ba        0x2 
+ .text.DMA_SubmitChannelTransfer
+                0x000019bc       0x7c build/fsl_dma.o
+                0x000019bc                DMA_SubmitChannelTransfer
+ .text.DMA_SubmitTransfer
+                0x00001a38       0x6c build/fsl_dma.o
+                0x00001a38                DMA_SubmitTransfer
+ .text.DMA_StartTransfer
+                0x00001aa4       0x40 build/fsl_dma.o
+                0x00001aa4                DMA_StartTransfer
+ .text.DMA_IRQHandle
+                0x00001ae4       0xbc build/fsl_dma.o
+                0x00001ae4                DMA_IRQHandle
+ .text.DMA0_DriverIRQHandler
+                0x00001ba0       0x10 build/fsl_dma.o
+                0x00001ba0                DMA0_DriverIRQHandler
+ .text.SDK_Malloc
+                0x00001bb0       0x44 build/fsl_common.o
+                0x00001bb0                SDK_Malloc
+ .text.SDK_Free
+                0x00001bf4       0x1c build/fsl_common.o
+                0x00001bf4                SDK_Free
+ .text.SDK_DelayAtLeastUs
+                0x00001c10       0x2c build/fsl_common_arm.o
+                0x00001c10                SDK_DelayAtLeastUs
+ .text.GPIO_PortInit
+                0x00001c3c       0x18 build/fsl_gpio.o
+                0x00001c3c                GPIO_PortInit
+ .text.GPIO_PinInit
+                0x00001c54       0x58 build/fsl_gpio.o
+                0x00001c54                GPIO_PinInit
+ .text.POWER_EnterSleep
+                0x00001cac       0x2c build/fsl_power.o
+                0x00001cac                POWER_EnterSleep
+ .text.POWER_EnterDeepSleep
+                0x00001cd8       0x48 build/fsl_power.o
+                0x00001cd8                POWER_EnterDeepSleep
+ .text.POWER_EnterPowerDown
+                0x00001d20       0x48 build/fsl_power.o
+                0x00001d20                POWER_EnterPowerDown
+ .text.POWER_EnterDeepPowerDownMode
+                0x00001d68       0x34 build/fsl_power.o
+                0x00001d68                POWER_EnterDeepPowerDownMode
+ .text.EnableDeepSleepIRQ
+                0x00001d9c       0x44 build/fsl_power.o
+                0x00001d9c                EnableDeepSleepIRQ
+ .text.DisableDeepSleepIRQ
+                0x00001de0       0x44 build/fsl_power.o
+                0x00001de0                DisableDeepSleepIRQ
+ .text.CLOCK_UpdateClkSrc
+                0x00001e24       0x14 build/fsl_clock.o
+ .text.CLOCK_GetIrcFreq
+                0x00001e38        0x8 build/fsl_clock.o
+                0x00001e38                CLOCK_GetIrcFreq
+ .text.CLOCK_GetSysOscFreq
+                0x00001e40       0x1c build/fsl_clock.o
+                0x00001e40                CLOCK_GetSysOscFreq
+ .text.CLOCK_GetSystemPLLInClockRate
+                0x00001e5c       0x38 build/fsl_clock.o
+                0x00001e5c                CLOCK_GetSystemPLLInClockRate
+ .text.CLOCK_GetMainClkFreq
+                0x00001e94       0x44 build/fsl_clock.o
+                0x00001e94                CLOCK_GetMainClkFreq
+ .text.CLOCK_GetClockOutClkFreq
+                0x00001ed8       0x50 build/fsl_clock.o
+                0x00001ed8                CLOCK_GetClockOutClkFreq
+ .text.CLOCK_GetUartClkFreq
+                0x00001f28       0x38 build/fsl_clock.o
+                0x00001f28                CLOCK_GetUartClkFreq
+ .text.CLOCK_GetUart0ClkFreq
+                0x00001f60        0x8 build/fsl_clock.o
+                0x00001f60                CLOCK_GetUart0ClkFreq
+ .text.CLOCK_GetUart1ClkFreq
+                0x00001f68        0x8 build/fsl_clock.o
+                0x00001f68                CLOCK_GetUart1ClkFreq
+ .text.CLOCK_GetUart2ClkFreq
+                0x00001f70        0x8 build/fsl_clock.o
+                0x00001f70                CLOCK_GetUart2ClkFreq
+ .text.CLOCK_GetFreq
+                0x00001f78       0x5c build/fsl_clock.o
+                0x00001f78                CLOCK_GetFreq
+ .text.CLOCK_InitSystemPll
+                0x00001fd4       0xa0 build/fsl_clock.o
+                0x00001fd4                CLOCK_InitSystemPll
+ .text.CLOCK_InitExtClkin
+                0x00002074       0x30 build/fsl_clock.o
+                0x00002074                CLOCK_InitExtClkin
+ .text.CLOCK_InitXtalin
+                0x000020a4       0x58 build/fsl_clock.o
+                0x000020a4                CLOCK_InitXtalin
+ .text.CLOCK_InitSysOsc
+                0x000020fc       0x74 build/fsl_clock.o
+                0x000020fc                CLOCK_InitSysOsc
+ .text.CLOCK_InitWdtOsc
+                0x00002170       0x44 build/fsl_clock.o
+                0x00002170                CLOCK_InitWdtOsc
+ .text.CLOCK_SetMainClkSrc
+                0x000021b4       0x34 build/fsl_clock.o
+                0x000021b4                CLOCK_SetMainClkSrc
+ .text.CLOCK_SetUARTFRGClkFreq
+                0x000021e8       0x5c build/fsl_clock.o
+                0x000021e8                CLOCK_SetUARTFRGClkFreq
+ .text.CLOCK_UpdateClkOUTsrc
+                0x00002244       0x10 build/fsl_clock.o
+                0x00002244                CLOCK_UpdateClkOUTsrc
+ .text.RESET_PeripheralReset
+                0x00002254       0x1c build/fsl_reset.o
+                0x00002254                RESET_PeripheralReset
+ .text.SWM_SetMovablePinSelect
+                0x00002270       0x20 build/fsl_swm.o
+                0x00002270                SWM_SetMovablePinSelect
+ .text.SWM_SetFixedPinSelect
+                0x00002290       0x24 build/fsl_swm.o
+                0x00002290                SWM_SetFixedPinSelect
+ .text.SYSCON_AttachSignal
+                0x000022b4        0xe build/fsl_syscon.o
+                0x000022b4                SYSCON_AttachSignal
+ *fill*         0x000022c2        0x2 
+ .text.USART_GetInstance
+                0x000022c4       0x2c build/fsl_usart.o
+                0x000022c4                USART_GetInstance
+ .text.USART_TransferGetRxRingBufferLength
+                0x000022f0       0x1a build/fsl_usart.o
+                0x000022f0                USART_TransferGetRxRingBufferLength
+ *fill*         0x0000230a        0x2 
+ .text.USART_TransferHandleIRQ
+                0x0000230c      0x140 build/fsl_usart.o
+                0x0000230c                USART_TransferHandleIRQ
+ .text.USART_TransferStartRingBuffer
+                0x0000244c       0x12 build/fsl_usart.o
+                0x0000244c                USART_TransferStartRingBuffer
+ .text.USART_TransferStopRingBuffer
+                0x0000245e       0x1c build/fsl_usart.o
+                0x0000245e                USART_TransferStopRingBuffer
+ *fill*         0x0000247a        0x2 
+ .text.USART_Deinit
+                0x0000247c       0x2c build/fsl_usart.o
+                0x0000247c                USART_Deinit
+ .text.USART_GetDefaultConfig
+                0x000024a8       0x2c build/fsl_usart.o
+                0x000024a8                USART_GetDefaultConfig
+ .text.USART_SetBaudRate
+                0x000024d4       0x9c build/fsl_usart.o
+                0x000024d4                USART_SetBaudRate
+ .text.USART_Init
+                0x00002570      0x110 build/fsl_usart.o
+                0x00002570                USART_Init
+ .text.USART_WriteBlocking
+                0x00002680       0x1e build/fsl_usart.o
+                0x00002680                USART_WriteBlocking
+ *fill*         0x0000269e        0x2 
+ .text.USART_ReadBlocking
+                0x000026a0       0x5c build/fsl_usart.o
+                0x000026a0                USART_ReadBlocking
+ .text.USART_TransferCreateHandle
+                0x000026fc       0x68 build/fsl_usart.o
+                0x000026fc                USART_TransferCreateHandle
+ .text.USART_TransferSendNonBlocking
+                0x00002764       0x34 build/fsl_usart.o
+                0x00002764                USART_TransferSendNonBlocking
+ .text.USART_TransferAbortSend
+                0x00002798       0x16 build/fsl_usart.o
+                0x00002798                USART_TransferAbortSend
+ .text.USART_TransferGetSendCount
+                0x000027ae       0x18 build/fsl_usart.o
+                0x000027ae                USART_TransferGetSendCount
+ *fill*         0x000027c6        0x2 
+ .text.USART_TransferReceiveNonBlocking
+                0x000027c8       0xc4 build/fsl_usart.o
+                0x000027c8                USART_TransferReceiveNonBlocking
+ .text.USART_TransferAbortReceive
+                0x0000288c       0x18 build/fsl_usart.o
+                0x0000288c                USART_TransferAbortReceive
+ .text.USART_TransferGetReceiveCount
+                0x000028a4       0x18 build/fsl_usart.o
+                0x000028a4                USART_TransferGetReceiveCount
+ .text.USART0_DriverIRQHandler
+                0x000028bc       0x1c build/fsl_usart.o
+                0x000028bc                USART0_DriverIRQHandler
+ .text.USART1_DriverIRQHandler
+                0x000028d8       0x1c build/fsl_usart.o
+                0x000028d8                USART1_DriverIRQHandler
+ .text.USART2_DriverIRQHandler
+                0x000028f4       0x1c build/fsl_usart.o
+                0x000028f4                USART2_DriverIRQHandler
+ .text.HAL_UartInit
+                0x00002910       0x6c build/fsl_adapter_miniusart.o
+                0x00002910                HAL_UartInit
+ .text.HAL_UartDeinit
+                0x0000297c       0x18 build/fsl_adapter_miniusart.o
+                0x0000297c                HAL_UartDeinit
+ .text.HAL_UartReceiveBlocking
+                0x00002994       0x20 build/fsl_adapter_miniusart.o
+                0x00002994                HAL_UartReceiveBlocking
+ .text.HAL_UartSendBlocking
+                0x000029b4       0x18 build/fsl_adapter_miniusart.o
+                0x000029b4                HAL_UartSendBlocking
+ .text.HAL_UartEnterLowpower
+                0x000029cc        0x4 build/fsl_adapter_miniusart.o
+                0x000029cc                HAL_UartEnterLowpower
+ .text.HAL_UartExitLowpower
+                0x000029d0        0x4 build/fsl_adapter_miniusart.o
+                0x000029d0                HAL_UartExitLowpower
+ .text.DbgConsole_Putchar
+                0x000029d4       0x24 build/fsl_debug_console.o
+                0x000029d4                DbgConsole_Putchar
+ .text.DbgConsole_ConvertRadixNumToString.isra.0
+                0x000029f8       0x50 build/fsl_debug_console.o
+ .text.DbgConsole_Init
+                0x00002a48       0x4c build/fsl_debug_console.o
+                0x00002a48                DbgConsole_Init
+ .text.DbgConsole_Deinit
+                0x00002a94       0x1c build/fsl_debug_console.o
+                0x00002a94                DbgConsole_Deinit
+ .text.DbgConsole_Vprintf
+                0x00002ab0      0x1fc build/fsl_debug_console.o
+                0x00002ab0                DbgConsole_Vprintf
+ .text.DbgConsole_Printf
+                0x00002cac       0x16 build/fsl_debug_console.o
+                0x00002cac                DbgConsole_Printf
+ *fill*         0x00002cc2        0x2 
+ .text.DbgConsole_Getchar
+                0x00002cc4       0x28 build/fsl_debug_console.o
+                0x00002cc4                DbgConsole_Getchar
+ .text.DbgConsole_Scanf
+                0x00002cec       0x64 build/fsl_debug_console.o
+                0x00002cec                DbgConsole_Scanf
+ .text._sbrk    0x00002d50       0x38 build/fsl_sbrk.o
+                0x00002d50                _sbrk
+ .text.ScanIsWhiteSpace
+                0x00002d88       0x16 build/fsl_str.o
+ .text.ScanIgnoreWhiteSpace
+                0x00002d9e       0x22 build/fsl_str.o
+ .text.PrintOutputdifFobpu.isra.2
+                0x00002dc0       0x22 build/fsl_str.o
+ .text.ConvertRadixNumToString.isra.4
+                0x00002de2       0x50 build/fsl_str.o
+ .text.StrFormatPrintf
+                0x00002e32      0x194 build/fsl_str.o
+                0x00002e32                StrFormatPrintf
+ *fill*         0x00002fc6        0x2 
+ .text.StrFormatScanf
+                0x00002fc8      0x27c build/fsl_str.o
+                0x00002fc8                StrFormatScanf
+ .text.I2C_PendingStatusWait
+                0x00003244        0xe build/fsl_i2c.o
+ *fill*         0x00003252        0x2 
+ .text.I2C_MasterTransferHandleIRQ
+                0x00003254      0x174 build/fsl_i2c.o
+                0x00003254                I2C_MasterTransferHandleIRQ
+ .text.I2C_SlaveInvokeEvent
+                0x000033c8       0x48 build/fsl_i2c.o
+ .text.I2C_SlaveTransferHandleIRQ
+                0x00003410      0x13e build/fsl_i2c.o
+                0x00003410                I2C_SlaveTransferHandleIRQ
+ *fill*         0x0000354e        0x2 
+ .text.I2C_TransferCommonIRQHandler
+                0x00003550       0x1c build/fsl_i2c.o
+ .text.I2C_GetInstance
+                0x0000356c       0x38 build/fsl_i2c.o
+                0x0000356c                I2C_GetInstance
+ .text.I2C_MasterGetDefaultConfig
+                0x000035a4       0x20 build/fsl_i2c.o
+                0x000035a4                I2C_MasterGetDefaultConfig
+ .text.I2C_MasterDeinit
+                0x000035c4       0x28 build/fsl_i2c.o
+                0x000035c4                I2C_MasterDeinit
+ .text.I2C_MasterSetBaudRate
+                0x000035ec       0x84 build/fsl_i2c.o
+                0x000035ec                I2C_MasterSetBaudRate
+ .text.I2C_MasterInit
+                0x00003670       0x5c build/fsl_i2c.o
+                0x00003670                I2C_MasterInit
+ .text.I2C_MasterStart
+                0x000036cc       0x28 build/fsl_i2c.o
+                0x000036cc                I2C_MasterStart
+ .text.I2C_MasterStop
+                0x000036f4       0x1c build/fsl_i2c.o
+                0x000036f4                I2C_MasterStop
+ .text.I2C_MasterWriteBlocking
+                0x00003710       0x84 build/fsl_i2c.o
+                0x00003710                I2C_MasterWriteBlocking
+ .text.I2C_MasterReadBlocking
+                0x00003794       0x7c build/fsl_i2c.o
+                0x00003794                I2C_MasterReadBlocking
+ .text.I2C_MasterTransferBlocking
+                0x00003810       0xa0 build/fsl_i2c.o
+                0x00003810                I2C_MasterTransferBlocking
+ .text.I2C_MasterTransferCreateHandle
+                0x000038b0       0x5c build/fsl_i2c.o
+                0x000038b0                I2C_MasterTransferCreateHandle
+ .text.I2C_MasterTransferNonBlocking
+                0x0000390c       0x8c build/fsl_i2c.o
+                0x0000390c                I2C_MasterTransferNonBlocking
+ .text.I2C_MasterTransferGetCount
+                0x00003998       0x1a build/fsl_i2c.o
+                0x00003998                I2C_MasterTransferGetCount
+ .text.I2C_MasterTransferAbort
+                0x000039b2       0x2c build/fsl_i2c.o
+                0x000039b2                I2C_MasterTransferAbort
+ *fill*         0x000039de        0x2 
+ .text.I2C_SlaveSetSendBuffer
+                0x000039e0       0x44 build/fsl_i2c.o
+                0x000039e0                I2C_SlaveSetSendBuffer
+ .text.I2C_SlaveSetReceiveBuffer
+                0x00003a24       0x44 build/fsl_i2c.o
+                0x00003a24                I2C_SlaveSetReceiveBuffer
+ .text.I2C_SlaveSetAddress
+                0x00003a68       0x12 build/fsl_i2c.o
+                0x00003a68                I2C_SlaveSetAddress
+ .text.I2C_SlaveGetDefaultConfig
+                0x00003a7a       0x30 build/fsl_i2c.o
+                0x00003a7a                I2C_SlaveGetDefaultConfig
+ *fill*         0x00003aaa        0x2 
+ .text.I2C_SlaveInit
+                0x00003aac       0xb0 build/fsl_i2c.o
+                0x00003aac                I2C_SlaveInit
+ .text.I2C_SlaveDeinit
+                0x00003b5c       0x24 build/fsl_i2c.o
+                0x00003b5c                I2C_SlaveDeinit
+ .text.I2C_SlaveWriteBlocking
+                0x00003b80       0x64 build/fsl_i2c.o
+                0x00003b80                I2C_SlaveWriteBlocking
+ .text.I2C_SlaveReadBlocking
+                0x00003be4       0x64 build/fsl_i2c.o
+                0x00003be4                I2C_SlaveReadBlocking
+ .text.I2C_SlaveTransferCreateHandle
+                0x00003c48       0x68 build/fsl_i2c.o
+                0x00003c48                I2C_SlaveTransferCreateHandle
+ .text.I2C_SlaveTransferNonBlocking
+                0x00003cb0       0x40 build/fsl_i2c.o
+                0x00003cb0                I2C_SlaveTransferNonBlocking
+ .text.I2C_SlaveTransferGetCount
+                0x00003cf0       0x1e build/fsl_i2c.o
+                0x00003cf0                I2C_SlaveTransferGetCount
+ .text.I2C_SlaveTransferAbort
+                0x00003d0e       0x14 build/fsl_i2c.o
+                0x00003d0e                I2C_SlaveTransferAbort
+ *fill*         0x00003d22        0x2 
+ .text.I2C0_DriverIRQHandler
+                0x00003d24       0x18 build/fsl_i2c.o
+                0x00003d24                I2C0_DriverIRQHandler
+ .text.I2C1_DriverIRQHandler
+                0x00003d3c       0x18 build/fsl_i2c.o
+                0x00003d3c                I2C1_DriverIRQHandler
+ .text.I2C2_DriverIRQHandler
+                0x00003d54       0x18 build/fsl_i2c.o
+                0x00003d54                I2C2_DriverIRQHandler
+ .text.__errno  0x00003d6c        0xc /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+                0x00003d6c                __errno
+ .text.exit     0x00003d78       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+                0x00003d78                exit
+ .text.__libc_init_array
+                0x00003da4       0x4c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+                0x00003da4                __libc_init_array
+ .text.malloc   0x00003df0       0x14 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+                0x00003df0                malloc
+ .text.free     0x00003e04       0x14 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+                0x00003e04                free
+ .text.memcpy   0x00003e18       0x12 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+                0x00003e18                memcpy
+ .text.memset   0x00003e2a       0x10 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+                0x00003e2a                memset
+ *fill*         0x00003e3a        0x2 
+ .text._free_r  0x00003e3c       0x8c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+                0x00003e3c                _free_r
+ .text._malloc_r
+                0x00003ec8       0xb0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+                0x00003ec8                _malloc_r
+ .text._sbrk_r  0x00003f78       0x24 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+                0x00003f78                _sbrk_r
+ .text.strlen   0x00003f9c        0xe /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+                0x00003f9c                strlen
+ *fill*         0x00003faa        0x2 
+ .text._strtoul_r
+                0x00003fac      0x104 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+                0x00003fac                _strtoul_r
+ .text.strtoul  0x000040b0       0x1c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+                0x000040b0                strtoul
+ .text.cleanup_glue
+                0x000040cc       0x1a /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+                0x000040cc                cleanup_glue
+ *fill*         0x000040e6        0x2 
+ .text._reclaim_reent
+                0x000040e8       0xcc /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+                0x000040e8                _reclaim_reent
+ .text._exit    0x000041b4        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+                0x000041b4                _exit
+ *(.rodata)
+ .rodata        0x000041b8       0x10 build/LiquidCrystal_I2C.o
+ *(.rodata*)
+ .rodata.str1.1
+                0x000041c8        0x8 build/i2c_dma_b2b_master.o
+ .rodata.digits.7588
+                0x000041d0       0x25 build/i2c_dma_b2b_master.o
+ *fill*         0x000041f5        0x3 
+ .rodata.ExtClockIn
+                0x000041f8        0x4 build/board.o
+                0x000041f8                ExtClockIn
+ .rodata.CSWTCH.7
+                0x000041fc       0x3c build/system_LPC824.o
+ .rodata.s_usartRest
+                0x00004238        0x3 build/fsl_usart.o
+ .rodata.s_usartIRQ
+                0x0000423b        0x3 build/fsl_usart.o
+ .rodata.s_usartClock
+                0x0000423e        0x3 build/fsl_usart.o
+ *fill*         0x00004241        0x3 
+ .rodata.s_UsartAdapterBase
+                0x00004244        0xc build/fsl_adapter_miniusart.o
+ .rodata.s_i2cResets
+                0x00004250        0x4 build/fsl_i2c.o
+ .rodata.s_i2cIRQ
+                0x00004254        0x4 build/fsl_i2c.o
+ .rodata.CSWTCH.29
+                0x00004258        0x4 build/fsl_i2c.o
+ .rodata.s_i2cClocks
+                0x0000425c        0x4 build/fsl_i2c.o
+ .rodata.str1.1
+                0x00004260        0x2 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ *fill*         0x00004262        0x2 
+ .rodata._global_impure_ptr
+                0x00004264        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+                0x00004264                _global_impure_ptr
+ .rodata._ctype_
+                0x00004268      0x101 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+                0x00004268                _ctype_
+ *(.glue_7)
+ .glue_7        0x00000000        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x00000000        0x0 linker stubs
+ *(.eh_frame)
+ *fill*         0x00004369        0x3 
+ .eh_frame      0x0000436c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+ .eh_frame      0x0000436c        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+ *(.init)
+ .init          0x00004370        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+                0x00004370                _init
+ .init          0x00004374        0x8 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+ *(.fini)
+ .fini          0x0000437c        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+                0x0000437c                _fini
+ .fini          0x00004380        0x8 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+                0x00004388                . = ALIGN (0x4)
+
+.vfp11_veneer   0x00004388        0x0
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x00004388        0x0
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.iplt           0x00004388        0x0
+ .iplt          0x00000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+
+.ARM.extab      0x00004388        0x0
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ .ARM.extab     0x00004388        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.extab     0x00004388        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+ .ARM.extab     0x00004388        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+
+.ARM            0x00004388        0x8
+                0x00004388                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x00004388        0x8 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.exidx     0x00004390        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx     0x00004390        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+                                  0x8 (size before relaxing)
+                0x00004390                __exidx_end = .
+
+.rel.dyn        0x00004390        0x0
+ .rel.iplt      0x00000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+
+.ctors          0x00004390        0x0
+                0x00004390                __CTOR_LIST__ = .
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+                0x00004390                __CTOR_END__ = .
+
+.dtors          0x00004390        0x0
+                0x00004390                __DTOR_LIST__ = .
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+                0x00004390                __DTOR_END__ = .
+
+.preinit_array  0x00004390        0x0
+                0x00004390                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array*)
+                0x00004390                PROVIDE (__preinit_array_end, .)
+
+.init_array     0x00004390        0x4
+                0x00004390                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*))
+ *(.init_array*)
+ .init_array    0x00004390        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+                0x00004394                PROVIDE (__init_array_end, .)
+
+.fini_array     0x00004394        0x4
+                0x00004394                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x00004394        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+                0x00004398                PROVIDE (__fini_array_end, .)
+                0x00004398                __etext = .
+                0x00004398                __DATA_ROM = .
+
+.data           0x10000000       0x74 load address 0x00004398
+                0x10000000                . = ALIGN (0x4)
+                0x10000000                __DATA_RAM = .
+                0x10000000                __data_start__ = .
+ *(.ramfunc*)
+ *(.data)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+ .data          0x10000000        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+                0x10000000                __dso_handle
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .data          0x10000004        0x0 build/i2c_dma_b2b_master.o
+ .data          0x10000004        0x0 build/board.o
+ .data          0x10000004        0x0 build/clock_config.o
+ .data          0x10000004        0x0 build/pin_mux.o
+ .data          0x10000004        0x0 build/LiquidCrystal_I2C.o
+ .data          0x10000004        0x0 build/system_LPC824.o
+ .data          0x10000004        0x0 build/fsl_dma.o
+ .data          0x10000004        0x0 build/fsl_common.o
+ .data          0x10000004        0x0 build/fsl_common_arm.o
+ .data          0x10000004        0x0 build/fsl_gpio.o
+ .data          0x10000004        0x0 build/fsl_power.o
+ .data          0x10000004        0x0 build/fsl_clock.o
+ .data          0x10000004        0x0 build/fsl_reset.o
+ .data          0x10000004        0x0 build/fsl_swm.o
+ .data          0x10000004        0x0 build/fsl_syscon.o
+ .data          0x10000004        0x0 build/fsl_usart.o
+ .data          0x10000004        0x0 build/fsl_adapter_miniusart.o
+ .data          0x10000004        0x0 build/fsl_assert.o
+ .data          0x10000004        0x0 build/fsl_debug_console.o
+ .data          0x10000004        0x0 build/fsl_sbrk.o
+ .data          0x10000004        0x0 build/fsl_str.o
+ .data          0x10000004        0x0 build/fsl_i2c.o
+ .data          0x10000004        0x0 build/startup_LPC824.o
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_thumb1_case_uqi.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_dvmd_tls.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzsi2.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+ .data          0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+ *(.data*)
+ .data.SystemCoreClock
+                0x10000004        0x4 build/system_LPC824.o
+                0x10000004                SystemCoreClock
+ .data.impure_data
+                0x10000008       0x60 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x10000068        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+                0x10000068                _impure_ptr
+ .data.__ctype_ptr__
+                0x1000006c        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+                0x1000006c                __ctype_ptr__
+ *(.jcr*)
+ .jcr           0x10000070        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+ .jcr           0x10000070        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+                0x10000074                . = ALIGN (0x4)
+                0x10000074                __data_end__ = .
+                0x0000440c                __DATA_END = (__DATA_ROM + (__data_end__ - __data_start__))
+                0x00008000                text_end = (ORIGIN (m_text) + 0x7d00)
+                0x00000001                ASSERT ((__DATA_END <= text_end), region m_text overflowed with text and data)
+
+.igot.plt       0x10000074        0x0 load address 0x0000440c
+ .igot.plt      0x00000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+
+.bss            0x10000200      0x3c0 load address 0x00004600
+                0x10000200                . = ALIGN (0x4)
+                0x10000200                __START_BSS = .
+                0x10000200                __bss_start__ = .
+ *(.bss)
+ .bss           0x10000200        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+ .bss           0x10000200       0x1c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .bss           0x1000021c        0x0 build/i2c_dma_b2b_master.o
+ .bss           0x1000021c        0x0 build/board.o
+ .bss           0x1000021c        0x0 build/clock_config.o
+ .bss           0x1000021c        0x0 build/pin_mux.o
+ .bss           0x1000021c        0x0 build/LiquidCrystal_I2C.o
+ .bss           0x1000021c        0x0 build/system_LPC824.o
+ .bss           0x1000021c        0x0 build/fsl_dma.o
+ .bss           0x1000021c        0x0 build/fsl_common.o
+ .bss           0x1000021c        0x0 build/fsl_common_arm.o
+ .bss           0x1000021c        0x0 build/fsl_gpio.o
+ .bss           0x1000021c        0x0 build/fsl_power.o
+ .bss           0x1000021c        0x0 build/fsl_clock.o
+ .bss           0x1000021c        0x0 build/fsl_reset.o
+ .bss           0x1000021c        0x0 build/fsl_swm.o
+ .bss           0x1000021c        0x0 build/fsl_syscon.o
+ .bss           0x1000021c        0x0 build/fsl_usart.o
+ .bss           0x1000021c        0x0 build/fsl_adapter_miniusart.o
+ .bss           0x1000021c        0x0 build/fsl_assert.o
+ .bss           0x1000021c        0x0 build/fsl_debug_console.o
+ .bss           0x1000021c        0x0 build/fsl_sbrk.o
+ .bss           0x1000021c        0x0 build/fsl_str.o
+ .bss           0x1000021c        0x0 build/fsl_i2c.o
+ .bss           0x1000021c        0x0 build/startup_LPC824.o
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_dvmd_tls.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzsi2.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+ .bss           0x1000021c        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+ *(.bss*)
+ .bss.i2c_TX_complete
+                0x1000021c        0x1 build/i2c_dma_b2b_master.o
+                0x1000021c                i2c_TX_complete
+ .bss.g_master_txBuff
+                0x1000021d       0x20 build/i2c_dma_b2b_master.o
+                0x1000021d                g_master_txBuff
+ .bss.totalBuffer
+                0x1000023d       0xfa build/i2c_dma_b2b_master.o
+                0x1000023d                totalBuffer
+ *fill*         0x10000337        0x1 
+ .bss.SystickCounter
+                0x10000338        0x4 build/i2c_dma_b2b_master.o
+                0x10000338                SystickCounter
+ .bss.g_master_rxBuff
+                0x1000033c       0x20 build/i2c_dma_b2b_master.o
+                0x1000033c                g_master_rxBuff
+ .bss.totalBuffer_cnt
+                0x1000035c        0x2 build/i2c_dma_b2b_master.o
+                0x1000035c                totalBuffer_cnt
+ *fill*         0x1000035e        0x2 
+ .bss.g_dmaHandle
+                0x10000360       0x10 build/i2c_dma_b2b_master.o
+                0x10000360                g_dmaHandle
+ .bss.g_MasterCompletionFlag
+                0x10000370        0x1 build/i2c_dma_b2b_master.o
+                0x10000370                g_MasterCompletionFlag
+ *fill*         0x10000371        0x3 
+ .bss.lcdi2c    0x10000374        0xc build/LiquidCrystal_I2C.o
+                0x10000374                lcdi2c
+ *fill*         0x10000380       0x80 
+ .bss.s_dma_descriptor_table0
+                0x10000400      0x120 build/fsl_dma.o
+ .bss.s_DMAHandle
+                0x10000520       0x48 build/fsl_dma.o
+ .bss.s_Sys_Pll_Freq
+                0x10000568        0x4 build/fsl_clock.o
+ .bss.g_Ext_Clk_Freq
+                0x1000056c        0x4 build/fsl_clock.o
+                0x1000056c                g_Ext_Clk_Freq
+ .bss.g_Wdt_Osc_Freq
+                0x10000570        0x4 build/fsl_clock.o
+                0x10000570                g_Wdt_Osc_Freq
+ .bss.s_usartIsr
+                0x10000574        0x4 build/fsl_usart.o
+ .bss.s_usartHandle
+                0x10000578        0xc build/fsl_usart.o
+ .bss.s_debugConsole
+                0x10000584       0x14 build/fsl_debug_console.o
+ .bss.heap_end.5066
+                0x10000598        0x4 build/fsl_sbrk.o
+ .bss.s_i2cHandle
+                0x1000059c       0x10 build/fsl_i2c.o
+ .bss.s_i2cMasterIsr
+                0x100005ac        0x4 build/fsl_i2c.o
+ .bss.s_i2cSlaveIsr
+                0x100005b0        0x4 build/fsl_i2c.o
+ .bss.__malloc_sbrk_start
+                0x100005b4        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+                0x100005b4                __malloc_sbrk_start
+ .bss.__malloc_free_list
+                0x100005b8        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+                0x100005b8                __malloc_free_list
+ *(COMMON)
+ COMMON         0x100005bc        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+                0x100005bc                errno
+                0x100005c0                . = ALIGN (0x4)
+                0x100005c0                __bss_end__ = .
+                0x100005c0                __END_BSS = .
+
+.heap           0x100005c0      0x400 load address 0x000049c0
+                0x100005c0                . = ALIGN (0x8)
+                0x100005c0                __end__ = .
+                0x100005c0                PROVIDE (end, .)
+                0x100005c0                __HeapBase = .
+                0x100009c0                . = (. + HEAP_SIZE)
+ *fill*         0x100005c0      0x400 
+                0x100009c0                __HeapLimit = .
+                0x100009c0                __heap_limit = .
+
+.stack          0x100009c0      0x800 load address 0x00004dc0
+                0x100009c0                . = ALIGN (0x8)
+                0x100011c0                . = (. + STACK_SIZE)
+ *fill*         0x100009c0      0x800 
+                0x10001fe0                __StackTop = (ORIGIN (m_data) + 0x1fe0)
+                0x100017e0                __StackLimit = (__StackTop - STACK_SIZE)
+                0x10001fe0                PROVIDE (__stack, __StackTop)
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x1b /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/crt0.o
+ .ARM.attributes
+                0x00000065       0x32 build/i2c_dma_b2b_master.o
+ .ARM.attributes
+                0x00000097       0x32 build/board.o
+ .ARM.attributes
+                0x000000c9       0x32 build/clock_config.o
+ .ARM.attributes
+                0x000000fb       0x32 build/pin_mux.o
+ .ARM.attributes
+                0x0000012d       0x32 build/LiquidCrystal_I2C.o
+ .ARM.attributes
+                0x0000015f       0x32 build/system_LPC824.o
+ .ARM.attributes
+                0x00000191       0x32 build/fsl_dma.o
+ .ARM.attributes
+                0x000001c3       0x32 build/fsl_common.o
+ .ARM.attributes
+                0x000001f5       0x32 build/fsl_common_arm.o
+ .ARM.attributes
+                0x00000227       0x32 build/fsl_gpio.o
+ .ARM.attributes
+                0x00000259       0x32 build/fsl_power.o
+ .ARM.attributes
+                0x0000028b       0x32 build/fsl_clock.o
+ .ARM.attributes
+                0x000002bd       0x32 build/fsl_reset.o
+ .ARM.attributes
+                0x000002ef       0x32 build/fsl_swm.o
+ .ARM.attributes
+                0x00000321       0x32 build/fsl_syscon.o
+ .ARM.attributes
+                0x00000353       0x32 build/fsl_usart.o
+ .ARM.attributes
+                0x00000385       0x32 build/fsl_adapter_miniusart.o
+ .ARM.attributes
+                0x000003b7       0x32 build/fsl_assert.o
+ .ARM.attributes
+                0x000003e9       0x32 build/fsl_debug_console.o
+ .ARM.attributes
+                0x0000041b       0x32 build/fsl_sbrk.o
+ .ARM.attributes
+                0x0000044d       0x32 build/fsl_str.o
+ .ARM.attributes
+                0x0000047f       0x32 build/fsl_i2c.o
+ .ARM.attributes
+                0x000004b1       0x1b build/startup_LPC824.o
+ .ARM.attributes
+                0x000004cc       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x000004ea       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000508       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x00000526       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000544       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000562       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x0000058e       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+ .ARM.attributes
+                0x000005ba       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+ .ARM.attributes
+                0x000005e6       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+ .ARM.attributes
+                0x00000612       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x00000630       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x0000064e       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x0000067a       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x000006a6       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x000006d2       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x000006fe       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+ .ARM.attributes
+                0x0000072a       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x00000756       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000782       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+ .ARM.attributes
+                0x000007ae       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+ .ARM.attributes
+                0x000007da       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x00000806       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+ .ARM.attributes
+                0x00000832       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+ .ARM.attributes
+                0x0000085e       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-ctype_.o)
+ .ARM.attributes
+                0x0000088a       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+ .ARM.attributes
+                0x000008b6       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)
+ .ARM.attributes
+                0x000008e2       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtend.o
+ .ARM.attributes
+                0x0000090e       0x1e /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/crtn.o
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region m_data overflowed with stack and heap)
+OUTPUT(build/i2c_dma.elf elf32-littlearm)
+
+.comment        0x00000000       0x70
+ .comment       0x00000000       0x70 build/i2c_dma_b2b_master.o
+                                 0x71 (size before relaxing)
+ .comment       0x00000000       0x71 build/board.o
+ .comment       0x00000000       0x71 build/clock_config.o
+ .comment       0x00000000       0x71 build/pin_mux.o
+ .comment       0x00000000       0x71 build/LiquidCrystal_I2C.o
+ .comment       0x00000000       0x71 build/system_LPC824.o
+ .comment       0x00000000       0x71 build/fsl_dma.o
+ .comment       0x00000000       0x71 build/fsl_common.o
+ .comment       0x00000000       0x71 build/fsl_common_arm.o
+ .comment       0x00000000       0x71 build/fsl_gpio.o
+ .comment       0x00000000       0x71 build/fsl_power.o
+ .comment       0x00000000       0x71 build/fsl_clock.o
+ .comment       0x00000000       0x71 build/fsl_reset.o
+ .comment       0x00000000       0x71 build/fsl_swm.o
+ .comment       0x00000000       0x71 build/fsl_syscon.o
+ .comment       0x00000000       0x71 build/fsl_usart.o
+ .comment       0x00000000       0x71 build/fsl_adapter_miniusart.o
+ .comment       0x00000000       0x71 build/fsl_assert.o
+ .comment       0x00000000       0x71 build/fsl_debug_console.o
+ .comment       0x00000000       0x71 build/fsl_sbrk.o
+ .comment       0x00000000       0x71 build/fsl_str.o
+ .comment       0x00000000       0x71 build/fsl_i2c.o
+
+.debug_frame    0x00000000      0x390
+ .debug_frame   0x00000000       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divsi3.o)
+ .debug_frame   0x00000040       0x34 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_muldi3.o)
+ .debug_frame   0x00000074       0x50 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(bpabi.o)
+ .debug_frame   0x000000c4       0x3c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_divdi3.o)
+ .debug_frame   0x00000100       0x3c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/armv6-m/libgcc.a(_udivdi3.o)
+ .debug_frame   0x0000013c       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-errno.o)
+ .debug_frame   0x0000015c       0x28 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-exit.o)
+ .debug_frame   0x00000184       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-init.o)
+ .debug_frame   0x000001b0       0x40 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-malloc.o)
+ .debug_frame   0x000001f0       0x28 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memcpy.o)
+ .debug_frame   0x00000218       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-memset.o)
+ .debug_frame   0x00000238       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-freer.o)
+ .debug_frame   0x00000264       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-nano-mallocr.o)
+ .debug_frame   0x00000290       0x2c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-sbrkr.o)
+ .debug_frame   0x000002bc       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strlen.o)
+ .debug_frame   0x000002dc       0x4c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-strtoul.o)
+ .debug_frame   0x00000328       0x48 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libc_nano.a(lib_a-reent.o)
+ .debug_frame   0x00000370       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/lib/armv6-m/libnosys.a(_exit.o)

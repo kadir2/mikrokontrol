@@ -1,0 +1,230 @@
+ARM GAS  /tmp/ccz9p78U.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 4
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"exp2_2025.c"
+  14              		.text
+  15              		.section	.text.clock_init,"ax",%progbits
+  16              		.align	1
+  17              		.global	clock_init
+  18              		.syntax unified
+  19              		.code	16
+  20              		.thumb_func
+  22              	clock_init:
+  23              		@ args = 0, pretend = 0, frame = 8
+  24              		@ frame_needed = 0, uses_anonymous_args = 0
+  25 0000 8E23     		movs	r3, #142
+  26 0002 F7B5     		push	{r0, r1, r2, r4, r5, r6, r7, lr}
+  27 0004 0126     		movs	r6, #1
+  28              		@ sp needed
+  29 0006 0221     		movs	r1, #2
+  30 0008 0025     		movs	r5, #0
+  31 000a 1A4C     		ldr	r4, .L2
+  32 000c 9B00     		lsls	r3, r3, #2
+  33 000e E258     		ldr	r2, [r4, r3]
+  34 0010 6846     		mov	r0, sp
+  35 0012 B243     		bics	r2, r6
+  36 0014 E250     		str	r2, [r4, r3]
+  37 0016 E258     		ldr	r2, [r4, r3]
+  38 0018 174F     		ldr	r7, .L2+4
+  39 001a 8A43     		bics	r2, r1
+  40 001c E250     		str	r2, [r4, r3]
+  41 001e 174B     		ldr	r3, .L2+8
+  42 0020 0434     		adds	r4, r4, #4
+  43 0022 1D60     		str	r5, [r3]
+  44 0024 6B46     		mov	r3, sp
+  45 0026 1D71     		strb	r5, [r3, #4]
+  46 0028 154B     		ldr	r3, .L2+12
+  47 002a 0093     		str	r3, [sp]
+  48 002c FFF7FEFF 		bl	CLOCK_InitSystemPll
+  49 0030 C020     		movs	r0, #192
+  50 0032 8000     		lsls	r0, r0, #2
+  51 0034 FFF7FEFF 		bl	CLOCK_SetMainClkSrc
+  52 0038 FF22     		movs	r2, #255
+  53 003a 3D60     		str	r5, [r7]
+  54 003c 636F     		ldr	r3, [r4, #116]
+  55 003e 9343     		bics	r3, r2
+  56 0040 3343     		orrs	r3, r6
+  57 0042 6367     		str	r3, [r4, #116]
+  58 0044 FFF7FEFF 		bl	SystemCoreClockUpdate
+ARM GAS  /tmp/ccz9p78U.s 			page 2
+
+
+  59 0048 0323     		movs	r3, #3
+  60 004a 3B60     		str	r3, [r7]
+  61 004c 0D4B     		ldr	r3, .L2+16
+  62 004e 0E4A     		ldr	r2, .L2+20
+  63 0050 1D60     		str	r5, [r3]
+  64 0052 1E60     		str	r6, [r3]
+  65 0054 6423     		movs	r3, #100
+  66 0056 1360     		str	r3, [r2]
+  67 0058 E36F     		ldr	r3, [r4, #124]
+  68 005a 8035     		adds	r5, r5, #128
+  69 005c 2B43     		orrs	r3, r5
+  70 005e E367     		str	r3, [r4, #124]
+  71 0060 1A22     		movs	r2, #26
+  72 0062 2E21     		movs	r1, #46
+  73 0064 0948     		ldr	r0, .L2+24
+  74 0066 FFF7FEFF 		bl	SWM_SetMovablePinSelect
+  75 006a E36F     		ldr	r3, [r4, #124]
+  76 006c AB43     		bics	r3, r5
+  77 006e E367     		str	r3, [r4, #124]
+  78 0070 F7BD     		pop	{r0, r1, r2, r4, r5, r6, r7, pc}
+  79              	.L3:
+  80 0072 C046     		.align	2
+  81              	.L2:
+  82 0074 00800440 		.word	1074036736
+  83 0078 E0800440 		.word	1074036960
+  84 007c 40800440 		.word	1074036800
+  85 0080 001BB700 		.word	12000000
+  86 0084 E4800440 		.word	1074036964
+  87 0088 E8800440 		.word	1074036968
+  88 008c 00C00040 		.word	1073790976
+  90              		.section	.text.startup.main,"ax",%progbits
+  91              		.align	1
+  92              		.global	main
+  93              		.syntax unified
+  94              		.code	16
+  95              		.thumb_func
+  97              	main:
+  98              		@ args = 0, pretend = 0, frame = 24
+  99              		@ frame_needed = 0, uses_anonymous_args = 0
+ 100 0000 F0B5     		push	{r4, r5, r6, r7, lr}
+ 101 0002 89B0     		sub	sp, sp, #36
+ 102 0004 FFF7FEFF 		bl	InitPins
+ 103 0008 FFF7FEFF 		bl	clock_init
+ 104 000c 8023     		movs	r3, #128
+ 105 000e 2C4A     		ldr	r2, .L6
+ 106 0010 5B00     		lsls	r3, r3, #1
+ 107 0012 D16F     		ldr	r1, [r2, #124]
+ 108 0014 05A8     		add	r0, sp, #20
+ 109 0016 0B43     		orrs	r3, r1
+ 110 0018 D367     		str	r3, [r2, #124]
+ 111 001a FFF7FEFF 		bl	SCTIMER_GetDefaultConfig
+ 112 001e 0027     		movs	r7, #0
+ 113 0020 6B46     		mov	r3, sp
+ 114 0022 6A46     		mov	r2, sp
+ 115 0024 9F82     		strh	r7, [r3, #20]
+ 116 0026 DF75     		strb	r7, [r3, #23]
+ 117 0028 264B     		ldr	r3, .L6+4
+ARM GAS  /tmp/ccz9p78U.s 			page 3
+
+
+ 118 002a 274C     		ldr	r4, .L6+8
+ 119 002c 1383     		strh	r3, [r2, #24]
+ 120 002e F923     		movs	r3, #249
+ 121 0030 05A9     		add	r1, sp, #20
+ 122 0032 2000     		movs	r0, r4
+ 123 0034 0125     		movs	r5, #1
+ 124 0036 9376     		strb	r3, [r2, #26]
+ 125 0038 FFF7FEFF 		bl	SCTIMER_Init
+ 126 003c 8021     		movs	r1, #128
+ 127 003e 03AB     		add	r3, sp, #12
+ 128 0040 224A     		ldr	r2, .L6+12
+ 129 0042 0193     		str	r3, [sp, #4]
+ 130 0044 0095     		str	r5, [sp]
+ 131 0046 3B00     		movs	r3, r7
+ 132 0048 4901     		lsls	r1, r1, #5
+ 133 004a 2000     		movs	r0, r4
+ 134 004c FFF7FEFF 		bl	SCTIMER_CreateAndScheduleEvent
+ 135 0050 0221     		movs	r1, #2
+ 136 0052 2000     		movs	r0, r4
+ 137 0054 039A     		ldr	r2, [sp, #12]
+ 138 0056 FFF7FEFF 		bl	SCTIMER_SetupOutputToggleAction
+ 139 005a 2900     		movs	r1, r5
+ 140 005c 039B     		ldr	r3, [sp, #12]
+ 141 005e C126     		movs	r6, #193
+ 142 0060 9940     		lsls	r1, r1, r3
+ 143 0062 2289     		ldrh	r2, [r4, #8]
+ 144 0064 DB00     		lsls	r3, r3, #3
+ 145 0066 0A43     		orrs	r2, r1
+ 146 0068 92B2     		uxth	r2, r2
+ 147 006a 2281     		strh	r2, [r4, #8]
+ 148 006c B600     		lsls	r6, r6, #2
+ 149 006e 1B19     		adds	r3, r3, r4
+ 150 0070 9A59     		ldr	r2, [r3, r6]
+ 151 0072 1748     		ldr	r0, .L6+16
+ 152 0074 8021     		movs	r1, #128
+ 153 0076 0240     		ands	r2, r0
+ 154 0078 9A51     		str	r2, [r3, r6]
+ 155 007a 04AB     		add	r3, sp, #16
+ 156 007c 0193     		str	r3, [sp, #4]
+ 157 007e 0223     		movs	r3, #2
+ 158 0080 144A     		ldr	r2, .L6+20
+ 159 0082 0093     		str	r3, [sp]
+ 160 0084 4901     		lsls	r1, r1, #5
+ 161 0086 3B00     		movs	r3, r7
+ 162 0088 2000     		movs	r0, r4
+ 163 008a FFF7FEFF 		bl	SCTIMER_CreateAndScheduleEvent
+ 164 008e 049A     		ldr	r2, [sp, #16]
+ 165 0090 0F48     		ldr	r0, .L6+16
+ 166 0092 D300     		lsls	r3, r2, #3
+ 167 0094 1B19     		adds	r3, r3, r4
+ 168 0096 9959     		ldr	r1, [r3, r6]
+ 169 0098 0140     		ands	r1, r0
+ 170 009a 9951     		str	r1, [r3, r6]
+ 171 009c 2000     		movs	r0, r4
+ 172 009e 0421     		movs	r1, #4
+ 173 00a0 FFF7FEFF 		bl	SCTIMER_SetupOutputToggleAction
+ 174 00a4 049A     		ldr	r2, [sp, #16]
+ARM GAS  /tmp/ccz9p78U.s 			page 4
+
+
+ 175 00a6 A368     		ldr	r3, [r4, #8]
+ 176 00a8 9540     		lsls	r5, r5, r2
+ 177 00aa FF22     		movs	r2, #255
+ 178 00ac 2D04     		lsls	r5, r5, #16
+ 179 00ae 1204     		lsls	r2, r2, #16
+ 180 00b0 1540     		ands	r5, r2
+ 181 00b2 1D43     		orrs	r5, r3
+ 182 00b4 A560     		str	r5, [r4, #8]
+ 183 00b6 6368     		ldr	r3, [r4, #4]
+ 184 00b8 074A     		ldr	r2, .L6+24
+ 185 00ba 1340     		ands	r3, r2
+ 186 00bc 6360     		str	r3, [r4, #4]
+ 187              	.L5:
+ 188 00be FEE7     		b	.L5
+ 189              	.L7:
+ 190              		.align	2
+ 191              	.L6:
+ 192 00c0 04800440 		.word	1074036740
+ 193 00c4 00F9FFFF 		.word	-1792
+ 194 00c8 00400050 		.word	1342193664
+ 195 00cc 60EA0000 		.word	60000
+ 196 00d0 FFFF9FFF 		.word	-6291457
+ 197 00d4 30750000 		.word	30000
+ 198 00d8 FBFFFBFF 		.word	-262149
+ 200              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  /tmp/ccz9p78U.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 exp2_2025.c
+     /tmp/ccz9p78U.s:16     .text.clock_init:00000000 $t
+     /tmp/ccz9p78U.s:22     .text.clock_init:00000000 clock_init
+     /tmp/ccz9p78U.s:82     .text.clock_init:00000074 $d
+     /tmp/ccz9p78U.s:91     .text.startup.main:00000000 $t
+     /tmp/ccz9p78U.s:97     .text.startup.main:00000000 main
+     /tmp/ccz9p78U.s:192    .text.startup.main:000000c0 $d
+
+UNDEFINED SYMBOLS
+CLOCK_InitSystemPll
+CLOCK_SetMainClkSrc
+SystemCoreClockUpdate
+SWM_SetMovablePinSelect
+InitPins
+SCTIMER_GetDefaultConfig
+SCTIMER_Init
+SCTIMER_CreateAndScheduleEvent
+SCTIMER_SetupOutputToggleAction

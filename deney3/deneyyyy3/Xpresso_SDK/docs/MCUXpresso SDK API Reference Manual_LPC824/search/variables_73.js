@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['seed',['seed',['../a00011.html#a88920b83ff1317f511c1e9f4916b3b30',1,'crc_config_t']]],
+  ['slaveaddress',['slaveAddress',['../a00014.html#a97891bd050609c6dcd1276714277e480',1,'_i2c_master_transfer']]],
+  ['slavefsm',['slaveFsm',['../a00015.html#a18589a5de9b06b2eaf7d4260eac03a58',1,'_i2c_slave_handle']]],
+  ['src',['src',['../a00010.html#a5777806e347fa36340fc79e5928f5d83',1,'clock_sys_pll_t']]],
+  ['srcaddr',['srcAddr',['../a00012.html#a2a315d0141311dd82dd6ac1a3523671b',1,'dma_transfer_config_t']]],
+  ['srcendaddr',['srcEndAddr',['../a00012.html#aabb52c29097e7d9eedb34f5421740f04',1,'dma_descriptor_t']]],
+  ['srcinc',['srcInc',['../a00012.html#ab21f9a2d11b2ce02da230adfd32b789e',1,'dma_xfercfg_t']]],
+  ['srcstartaddr',['srcStartAddr',['../a00012.html#a50d258467783dad5f163860724cb4c32',1,'dma_channel_config_t']]],
+  ['sselnumber',['sselNumber',['../a00019.html#af889de97327eb44641d8acc1f509d074',1,'spi_master_config_t']]],
+  ['sselpolarity',['sselPolarity',['../a00019.html#ab514b4866ee539808abd92a75ca8be51',1,'spi_master_config_t::sselPolarity()'],['../a00019.html#a0d0bceaaae2e5bae690fb2c3289f48f6',1,'spi_slave_config_t::sselPolarity()']]],
+  ['state',['state',['../a00014.html#add7ec18bc8239c5c87ffcec2fbcf5dd8',1,'_i2c_master_handle::state()'],['../a00019.html#ae7933252a37be998d127217f34f6fd16',1,'_spi_master_handle::state()']]],
+  ['stopbitcount',['stopBitCount',['../a00020.html#aeb0b8a38f5d7e0def2aa1b079643682f',1,'usart_config_t']]],
+  ['subaddress',['subaddress',['../a00014.html#ae7facb612714785d4e143e57d47a5af3',1,'_i2c_master_transfer']]],
+  ['subaddresssize',['subaddressSize',['../a00014.html#aeec8dccf4a49f03ff9a40f5982a24796',1,'_i2c_master_transfer']]],
+  ['swtrig',['swtrig',['../a00012.html#a69253cda0502dcfa038c5d71a3cac593',1,'dma_xfercfg_t']]],
+  ['syncmode',['syncMode',['../a00020.html#ad5debb2aa90fc8fa732edd1ab4bdbbea',1,'usart_config_t']]]
+];

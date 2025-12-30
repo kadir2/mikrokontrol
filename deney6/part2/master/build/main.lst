@@ -1,0 +1,599 @@
+ARM GAS  /tmp/cctPc7I9.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 4
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"main.c"
+  14              		.text
+  15              		.section	.text.uart_putch,"ax",%progbits
+  16              		.align	1
+  17              		.global	uart_putch
+  18              		.syntax unified
+  19              		.code	16
+  20              		.thumb_func
+  22              	uart_putch:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 0, uses_anonymous_args = 0
+  25              		@ link register save eliminated.
+  26 0000 0422     		movs	r2, #4
+  27 0002 034B     		ldr	r3, .L5
+  28              	.L2:
+  29 0004 9968     		ldr	r1, [r3, #8]
+  30 0006 1142     		tst	r1, r2
+  31 0008 FCD0     		beq	.L2
+  32              		@ sp needed
+  33 000a D861     		str	r0, [r3, #28]
+  34 000c 7047     		bx	lr
+  35              	.L6:
+  36 000e C046     		.align	2
+  37              	.L5:
+  38 0010 00400640 		.word	1074151424
+  40              		.section	.text._read,"ax",%progbits
+  41              		.align	1
+  42              		.global	_read
+  43              		.syntax unified
+  44              		.code	16
+  45              		.thumb_func
+  47              	_read:
+  48              		@ args = 0, pretend = 0, frame = 0
+  49              		@ frame_needed = 0, uses_anonymous_args = 0
+  50              		@ link register save eliminated.
+  51 0000 0020     		movs	r0, #0
+  52              		@ sp needed
+  53 0002 7047     		bx	lr
+  55              		.section	.text._write,"ax",%progbits
+  56              		.align	1
+  57              		.global	_write
+  58              		.syntax unified
+  59              		.code	16
+  60              		.thumb_func
+  62              	_write:
+ARM GAS  /tmp/cctPc7I9.s 			page 2
+
+
+  63              		@ args = 0, pretend = 0, frame = 0
+  64              		@ frame_needed = 0, uses_anonymous_args = 0
+  65              		@ link register save eliminated.
+  66 0000 1000     		movs	r0, r2
+  67              		@ sp needed
+  68 0002 7047     		bx	lr
+  70              		.section	.text._close,"ax",%progbits
+  71              		.align	1
+  72              		.global	_close
+  73              		.syntax unified
+  74              		.code	16
+  75              		.thumb_func
+  77              	_close:
+  78              		@ args = 0, pretend = 0, frame = 0
+  79              		@ frame_needed = 0, uses_anonymous_args = 0
+  80              		@ link register save eliminated.
+  81 0000 0120     		movs	r0, #1
+  82              		@ sp needed
+  83 0002 4042     		rsbs	r0, r0, #0
+  84 0004 7047     		bx	lr
+  86              		.section	.text._lseek,"ax",%progbits
+  87              		.align	1
+  88              		.global	_lseek
+  89              		.syntax unified
+  90              		.code	16
+  91              		.thumb_func
+  93              	_lseek:
+  94              		@ args = 0, pretend = 0, frame = 0
+  95              		@ frame_needed = 0, uses_anonymous_args = 0
+  96              		@ link register save eliminated.
+  97 0000 0020     		movs	r0, #0
+  98              		@ sp needed
+  99 0002 7047     		bx	lr
+ 101              		.section	.text._fstat,"ax",%progbits
+ 102              		.align	1
+ 103              		.global	_fstat
+ 104              		.syntax unified
+ 105              		.code	16
+ 106              		.thumb_func
+ 108              	_fstat:
+ 109              		@ args = 0, pretend = 0, frame = 0
+ 110              		@ frame_needed = 0, uses_anonymous_args = 0
+ 111              		@ link register save eliminated.
+ 112 0000 0020     		movs	r0, #0
+ 113              		@ sp needed
+ 114 0002 7047     		bx	lr
+ 116              		.section	.text._isatty,"ax",%progbits
+ 117              		.align	1
+ 118              		.global	_isatty
+ 119              		.syntax unified
+ 120              		.code	16
+ 121              		.thumb_func
+ 123              	_isatty:
+ 124              		@ args = 0, pretend = 0, frame = 0
+ 125              		@ frame_needed = 0, uses_anonymous_args = 0
+ 126              		@ link register save eliminated.
+ 127 0000 0120     		movs	r0, #1
+ARM GAS  /tmp/cctPc7I9.s 			page 3
+
+
+ 128              		@ sp needed
+ 129 0002 7047     		bx	lr
+ 131              		.section	.text.SysTick_Handler,"ax",%progbits
+ 132              		.align	1
+ 133              		.global	SysTick_Handler
+ 134              		.syntax unified
+ 135              		.code	16
+ 136              		.thumb_func
+ 138              	SysTick_Handler:
+ 139              		@ args = 0, pretend = 0, frame = 0
+ 140              		@ frame_needed = 0, uses_anonymous_args = 0
+ 141              		@ link register save eliminated.
+ 142 0000 0122     		movs	r2, #1
+ 143              		@ sp needed
+ 144 0002 014B     		ldr	r3, .L14
+ 145 0004 1A60     		str	r2, [r3]
+ 146 0006 7047     		bx	lr
+ 147              	.L15:
+ 148              		.align	2
+ 149              	.L14:
+ 150 0008 00000000 		.word	SystickCounter
+ 152              		.section	.text.config_uart0,"ax",%progbits
+ 153              		.align	1
+ 154              		.global	config_uart0
+ 155              		.syntax unified
+ 156              		.code	16
+ 157              		.thumb_func
+ 159              	config_uart0:
+ 160              		@ args = 0, pretend = 0, frame = 0
+ 161              		@ frame_needed = 0, uses_anonymous_args = 0
+ 162              		@ link register save eliminated.
+ 163 0000 0B4B     		ldr	r3, .L17
+ 164              		@ sp needed
+ 165 0002 1A1D     		adds	r2, r3, #4
+ 166 0004 8023     		movs	r3, #128
+ 167 0006 D16F     		ldr	r1, [r2, #124]
+ 168 0008 DB01     		lsls	r3, r3, #7
+ 169 000a 0B43     		orrs	r3, r1
+ 170 000c D367     		str	r3, [r2, #124]
+ 171 000e 1923     		movs	r3, #25
+ 172 0010 084A     		ldr	r2, .L17+4
+ 173 0012 1360     		str	r3, [r2]
+ 174 0014 084A     		ldr	r2, .L17+8
+ 175 0016 E633     		adds	r3, r3, #230
+ 176 0018 1360     		str	r3, [r2]
+ 177 001a 4D22     		movs	r2, #77
+ 178 001c 044B     		ldr	r3, .L17
+ 179 001e F433     		adds	r3, r3, #244
+ 180 0020 1A60     		str	r2, [r3]
+ 181 0022 0022     		movs	r2, #0
+ 182 0024 054B     		ldr	r3, .L17+12
+ 183 0026 1A62     		str	r2, [r3, #32]
+ 184 0028 0532     		adds	r2, r2, #5
+ 185 002a 1A60     		str	r2, [r3]
+ 186 002c 7047     		bx	lr
+ 187              	.L18:
+ 188 002e C046     		.align	2
+ARM GAS  /tmp/cctPc7I9.s 			page 4
+
+
+ 189              	.L17:
+ 190 0030 00800440 		.word	1074036736
+ 191 0034 94800440 		.word	1074036884
+ 192 0038 F0800440 		.word	1074036976
+ 193 003c 00400640 		.word	1074151424
+ 195              		.section	.text.clock_init,"ax",%progbits
+ 196              		.align	1
+ 197              		.global	clock_init
+ 198              		.syntax unified
+ 199              		.code	16
+ 200              		.thumb_func
+ 202              	clock_init:
+ 203              		@ args = 0, pretend = 0, frame = 8
+ 204              		@ frame_needed = 0, uses_anonymous_args = 0
+ 205 0000 8E23     		movs	r3, #142
+ 206 0002 37B5     		push	{r0, r1, r2, r4, r5, lr}
+ 207 0004 0125     		movs	r5, #1
+ 208              		@ sp needed
+ 209 0006 0221     		movs	r1, #2
+ 210 0008 104C     		ldr	r4, .L20
+ 211 000a 9B00     		lsls	r3, r3, #2
+ 212 000c E258     		ldr	r2, [r4, r3]
+ 213 000e 6846     		mov	r0, sp
+ 214 0010 AA43     		bics	r2, r5
+ 215 0012 E250     		str	r2, [r4, r3]
+ 216 0014 E258     		ldr	r2, [r4, r3]
+ 217 0016 8A43     		bics	r2, r1
+ 218 0018 E250     		str	r2, [r4, r3]
+ 219 001a 0023     		movs	r3, #0
+ 220 001c 0C4A     		ldr	r2, .L20+4
+ 221 001e 1360     		str	r3, [r2]
+ 222 0020 6A46     		mov	r2, sp
+ 223 0022 1371     		strb	r3, [r2, #4]
+ 224 0024 0B4B     		ldr	r3, .L20+8
+ 225 0026 0093     		str	r3, [sp]
+ 226 0028 FFF7FEFF 		bl	CLOCK_InitSystemPll
+ 227 002c C020     		movs	r0, #192
+ 228 002e 8000     		lsls	r0, r0, #2
+ 229 0030 FFF7FEFF 		bl	CLOCK_SetMainClkSrc
+ 230 0034 0322     		movs	r2, #3
+ 231 0036 084B     		ldr	r3, .L20+12
+ 232 0038 1A60     		str	r2, [r3]
+ 233 003a A36F     		ldr	r3, [r4, #120]
+ 234 003c FC32     		adds	r2, r2, #252
+ 235 003e 9343     		bics	r3, r2
+ 236 0040 1D43     		orrs	r5, r3
+ 237 0042 A567     		str	r5, [r4, #120]
+ 238 0044 FFF7FEFF 		bl	SystemCoreClockUpdate
+ 239 0048 37BD     		pop	{r0, r1, r2, r4, r5, pc}
+ 240              	.L21:
+ 241 004a C046     		.align	2
+ 242              	.L20:
+ 243 004c 00800440 		.word	1074036736
+ 244 0050 40800440 		.word	1074036800
+ 245 0054 00879303 		.word	60000000
+ 246 0058 E0800440 		.word	1074036960
+ 248              		.section	.rodata.main.str1.1,"aMS",%progbits,1
+ARM GAS  /tmp/cctPc7I9.s 			page 5
+
+
+ 249              	.LC3:
+ 250 0000 0D0A2D2D 		.ascii	"\015\012--- PART II: HIL ACIK CEVRIM TESTI ---\015\012"
+ 250      2D205041 
+ 250      52542049 
+ 250      493A2048 
+ 250      494C2041 
+ 251 002a 00       		.ascii	"\000"
+ 252              	.LC8:
+ 253 002b 75287429 		.ascii	"u(t): %3d | y(t): %3d | ADC: %4d\015\012\000"
+ 253      3A202533 
+ 253      64207C20 
+ 253      79287429 
+ 253      3A202533 
+ 254              		.section	.text.startup.main,"ax",%progbits
+ 255              		.align	1
+ 256              		.global	main
+ 257              		.syntax unified
+ 258              		.code	16
+ 259              		.thumb_func
+ 261              	main:
+ 262              		@ args = 0, pretend = 0, frame = 48
+ 263              		@ frame_needed = 0, uses_anonymous_args = 0
+ 264 0000 F0B5     		push	{r4, r5, r6, r7, lr}
+ 265 0002 8FB0     		sub	sp, sp, #60
+ 266 0004 FFF7FEFF 		bl	clock_init
+ 267 0008 FFF7FEFF 		bl	config_uart0
+ 268 000c 6E4B     		ldr	r3, .L36
+ 269 000e 6F4A     		ldr	r2, .L36+4
+ 270 0010 6F48     		ldr	r0, .L36+8
+ 271 0012 1A60     		str	r2, [r3]
+ 272 0014 FFF7FEFF 		bl	xprintf
+ 273 0018 A021     		movs	r1, #160
+ 274 001a 8022     		movs	r2, #128
+ 275 001c 8023     		movs	r3, #128
+ 276 001e 0906     		lsls	r1, r1, #24
+ 277 0020 9201     		lsls	r2, r2, #6
+ 278 0022 8858     		ldr	r0, [r1, r2]
+ 279 0024 5B02     		lsls	r3, r3, #9
+ 280 0026 8026     		movs	r6, #128
+ 281 0028 0343     		orrs	r3, r0
+ 282 002a 8B50     		str	r3, [r1, r2]
+ 283 002c 8021     		movs	r1, #128
+ 284 002e 694C     		ldr	r4, .L36+12
+ 285 0030 0122     		movs	r2, #1
+ 286 0032 E36F     		ldr	r3, [r4, #124]
+ 287 0034 6848     		ldr	r0, .L36+16
+ 288 0036 3343     		orrs	r3, r6
+ 289 0038 E367     		str	r3, [r4, #124]
+ 290 003a C901     		lsls	r1, r1, #7
+ 291 003c 8027     		movs	r7, #128
+ 292 003e FFF7FEFF 		bl	SWM_SetFixedPinSelect
+ 293 0042 1B22     		movs	r2, #27
+ 294 0044 2121     		movs	r1, #33
+ 295 0046 6448     		ldr	r0, .L36+16
+ 296 0048 FFF7FEFF 		bl	SWM_SetMovablePinSelect
+ 297 004c 8E22     		movs	r2, #142
+ 298 004e 1021     		movs	r1, #16
+ARM GAS  /tmp/cctPc7I9.s 			page 6
+
+
+ 299 0050 E36F     		ldr	r3, [r4, #124]
+ 300 0052 7F04     		lsls	r7, r7, #17
+ 301 0054 B343     		bics	r3, r6
+ 302 0056 E367     		str	r3, [r4, #124]
+ 303 0058 E36F     		ldr	r3, [r4, #124]
+ 304 005a 604D     		ldr	r5, .L36+20
+ 305 005c 3B43     		orrs	r3, r7
+ 306 005e 9200     		lsls	r2, r2, #2
+ 307 0060 E367     		str	r3, [r4, #124]
+ 308 0062 AB58     		ldr	r3, [r5, r2]
+ 309 0064 5E4C     		ldr	r4, .L36+24
+ 310 0066 8B43     		bics	r3, r1
+ 311 0068 AB50     		str	r3, [r5, r2]
+ 312 006a 5E49     		ldr	r1, .L36+28
+ 313 006c 2000     		movs	r0, r4
+ 314 006e FFF7FEFF 		bl	ADC_DoSelfCalibration
+ 315 0072 06A8     		add	r0, sp, #24
+ 316 0074 FFF7FEFF 		bl	ADC_GetDefaultConfig
+ 317 0078 7F3E     		subs	r6, r6, #127
+ 318 007a 2000     		movs	r0, r4
+ 319 007c 06A9     		add	r1, sp, #24
+ 320 007e 0696     		str	r6, [sp, #24]
+ 321 0080 FFF7FEFF 		bl	ADC_Init
+ 322 0084 0223     		movs	r3, #2
+ 323 0086 2C21     		movs	r1, #44
+ 324 0088 0B93     		str	r3, [sp, #44]
+ 325 008a 0023     		movs	r3, #0
+ 326 008c 02AA     		add	r2, sp, #8
+ 327 008e 5218     		adds	r2, r2, r1
+ 328 0090 2000     		movs	r0, r4
+ 329 0092 0BA9     		add	r1, sp, #44
+ 330 0094 0C93     		str	r3, [sp, #48]
+ 331 0096 1670     		strb	r6, [r2]
+ 332 0098 FFF7FEFF 		bl	ADC_SetConvSeqAConfig
+ 333 009c 8023     		movs	r3, #128
+ 334 009e A268     		ldr	r2, [r4, #8]
+ 335 00a0 1B06     		lsls	r3, r3, #24
+ 336 00a2 1343     		orrs	r3, r2
+ 337 00a4 504D     		ldr	r5, .L36+32
+ 338 00a6 A360     		str	r3, [r4, #8]
+ 339 00a8 08A8     		add	r0, sp, #32
+ 340 00aa FFF7FEFF 		bl	SCTIMER_GetDefaultConfig
+ 341 00ae 08A9     		add	r1, sp, #32
+ 342 00b0 2800     		movs	r0, r5
+ 343 00b2 FFF7FEFF 		bl	SCTIMER_Init
+ 344 00b6 8123     		movs	r3, #129
+ 345 00b8 02AA     		add	r2, sp, #8
+ 346 00ba 5B00     		lsls	r3, r3, #1
+ 347 00bc 1381     		strh	r3, [r2, #8]
+ 348 00be D03B     		subs	r3, r3, #208
+ 349 00c0 9372     		strb	r3, [r2, #10]
+ 350 00c2 484A     		ldr	r2, .L36+28
+ 351 00c4 05AB     		add	r3, sp, #20
+ 352 00c6 0193     		str	r3, [sp, #4]
+ 353 00c8 0092     		str	r2, [sp]
+ 354 00ca 484B     		ldr	r3, .L36+36
+ 355 00cc 3200     		movs	r2, r6
+ARM GAS  /tmp/cctPc7I9.s 			page 7
+
+
+ 356 00ce 04A9     		add	r1, sp, #16
+ 357 00d0 2800     		movs	r0, r5
+ 358 00d2 FFF7FEFF 		bl	SCTIMER_SetupPwm
+ 359 00d6 0422     		movs	r2, #4
+ 360 00d8 AB88     		ldrh	r3, [r5, #4]
+ 361 00da 6421     		movs	r1, #100
+ 362 00dc 9343     		bics	r3, r2
+ 363 00de AB80     		strh	r3, [r5, #4]
+ 364 00e0 434B     		ldr	r3, .L36+40
+ 365 00e2 1868     		ldr	r0, [r3]
+ 366 00e4 FFF7FEFF 		bl	__aeabi_uidiv
+ 367 00e8 0138     		subs	r0, r0, #1
+ 368 00ea B842     		cmp	r0, r7
+ 369 00ec 0DD2     		bcs	.L23
+ 370 00ee C021     		movs	r1, #192
+ 371 00f0 404A     		ldr	r2, .L36+44
+ 372 00f2 0906     		lsls	r1, r1, #24
+ 373 00f4 5060     		str	r0, [r2, #4]
+ 374 00f6 4048     		ldr	r0, .L36+48
+ 375 00f8 036A     		ldr	r3, [r0, #32]
+ 376 00fa 1B02     		lsls	r3, r3, #8
+ 377 00fc 1B0A     		lsrs	r3, r3, #8
+ 378 00fe 0B43     		orrs	r3, r1
+ 379 0100 0362     		str	r3, [r0, #32]
+ 380 0102 0023     		movs	r3, #0
+ 381 0104 9360     		str	r3, [r2, #8]
+ 382 0106 0733     		adds	r3, r3, #7
+ 383 0108 1360     		str	r3, [r2]
+ 384              	.L23:
+ 385 010a 0027     		movs	r7, #0
+ 386 010c 3D00     		movs	r5, r7
+ 387              	.L24:
+ 388 010e 3B4A     		ldr	r2, .L36+52
+ 389              	.L25:
+ 390 0110 1368     		ldr	r3, [r2]
+ 391 0112 002B     		cmp	r3, #0
+ 392 0114 FCD0     		beq	.L25
+ 393 0116 0023     		movs	r3, #0
+ 394 0118 0135     		adds	r5, r5, #1
+ 395 011a 1360     		str	r3, [r2]
+ 396 011c C92D     		cmp	r5, #201
+ 397 011e 09D1     		bne	.L26
+ 398 0120 0122     		movs	r2, #1
+ 399 0122 A021     		movs	r1, #160
+ 400 0124 8020     		movs	r0, #128
+ 401 0126 5740     		eors	r7, r2
+ 402 0128 8C22     		movs	r2, #140
+ 403 012a 1D00     		movs	r5, r3
+ 404 012c 0906     		lsls	r1, r1, #24
+ 405 012e 9201     		lsls	r2, r2, #6
+ 406 0130 4002     		lsls	r0, r0, #9
+ 407 0132 8850     		str	r0, [r1, r2]
+ 408              	.L26:
+ 409 0134 002F     		cmp	r7, #0
+ 410 0136 44D1     		bne	.L30
+ 411 0138 FE23     		movs	r3, #254
+ 412 013a 9B05     		lsls	r3, r3, #22
+ARM GAS  /tmp/cctPc7I9.s 			page 8
+
+
+ 413              	.L35:
+ 414 013c 0293     		str	r3, [sp, #8]
+ 415 013e 3049     		ldr	r1, .L36+56
+ 416 0140 0298     		ldr	r0, [sp, #8]
+ 417 0142 FFF7FEFF 		bl	__aeabi_fmul
+ 418 0146 2F49     		ldr	r1, .L36+60
+ 419 0148 FFF7FEFF 		bl	__aeabi_fadd
+ 420 014c FFF7FEFF 		bl	__aeabi_f2uiz
+ 421 0150 059B     		ldr	r3, [sp, #20]
+ 422 0152 C2B2     		uxtb	r2, r0
+ 423 0154 0221     		movs	r1, #2
+ 424 0156 2448     		ldr	r0, .L36+32
+ 425 0158 FFF7FEFF 		bl	SCTIMER_UpdatePwmDutycycle
+ 426 015c 8023     		movs	r3, #128
+ 427 015e A268     		ldr	r2, [r4, #8]
+ 428 0160 DB04     		lsls	r3, r3, #19
+ 429 0162 1343     		orrs	r3, r2
+ 430 0164 A360     		str	r3, [r4, #8]
+ 431              	.L28:
+ 432 0166 284E     		ldr	r6, .L36+64
+ 433 0168 0121     		movs	r1, #1
+ 434 016a 3200     		movs	r2, r6
+ 435 016c 1C48     		ldr	r0, .L36+24
+ 436 016e FFF7FEFF 		bl	ADC_GetChannelConversionResult
+ 437 0172 0028     		cmp	r0, #0
+ 438 0174 F7D0     		beq	.L28
+ 439 0176 0122     		movs	r2, #1
+ 440 0178 244B     		ldr	r3, .L36+68
+ 441 017a 6B43     		muls	r3, r5
+ 442 017c D341     		rors	r3, r3, r2
+ 443 017e 244A     		ldr	r2, .L36+72
+ 444 0180 9342     		cmp	r3, r2
+ 445 0182 C4D8     		bhi	.L24
+ 446 0184 3368     		ldr	r3, [r6]
+ 447 0186 1800     		movs	r0, r3
+ 448 0188 0393     		str	r3, [sp, #12]
+ 449 018a FFF7FEFF 		bl	__aeabi_ui2f
+ 450 018e 8A21     		movs	r1, #138
+ 451 0190 C905     		lsls	r1, r1, #23
+ 452 0192 FFF7FEFF 		bl	__aeabi_fsub
+ 453 0196 1F49     		ldr	r1, .L36+76
+ 454 0198 FFF7FEFF 		bl	__aeabi_fdiv
+ 455 019c 1E49     		ldr	r1, .L36+80
+ 456 019e FFF7FEFF 		bl	__aeabi_fmul
+ 457 01a2 FFF7FEFF 		bl	__aeabi_f2iz
+ 458 01a6 1C49     		ldr	r1, .L36+80
+ 459 01a8 0600     		movs	r6, r0
+ 460 01aa 0298     		ldr	r0, [sp, #8]
+ 461 01ac FFF7FEFF 		bl	__aeabi_fmul
+ 462 01b0 FFF7FEFF 		bl	__aeabi_f2iz
+ 463 01b4 3200     		movs	r2, r6
+ 464 01b6 0100     		movs	r1, r0
+ 465 01b8 039B     		ldr	r3, [sp, #12]
+ 466 01ba 1848     		ldr	r0, .L36+84
+ 467 01bc FFF7FEFF 		bl	xprintf
+ 468 01c0 A5E7     		b	.L24
+ 469              	.L30:
+ARM GAS  /tmp/cctPc7I9.s 			page 9
+
+
+ 470 01c2 174B     		ldr	r3, .L36+88
+ 471 01c4 BAE7     		b	.L35
+ 472              	.L37:
+ 473 01c6 C046     		.align	2
+ 474              	.L36:
+ 475 01c8 00000000 		.word	xfunc_output
+ 476 01cc 00000000 		.word	uart_putch
+ 477 01d0 00000000 		.word	.LC3
+ 478 01d4 04800440 		.word	1074036740
+ 479 01d8 00C00040 		.word	1073790976
+ 480 01dc 00800440 		.word	1074036736
+ 481 01e0 00C00140 		.word	1073856512
+ 482 01e4 80C3C901 		.word	30000000
+ 483 01e8 00400050 		.word	1342193664
+ 484 01ec A0860100 		.word	100000
+ 485 01f0 00000000 		.word	SystemCoreClock
+ 486 01f4 10E000E0 		.word	-536813552
+ 487 01f8 00ED00E0 		.word	-536810240
+ 488 01fc 00000000 		.word	SystickCounter
+ 489 0200 00009642 		.word	1117126656
+ 490 0204 00001643 		.word	1125515264
+ 491 0208 00000000 		.word	g_adcResultInfoStruct
+ 492 020c CDCCCCCC 		.word	-858993459
+ 493 0210 99999919 		.word	429496729
+ 494 0214 00E07F44 		.word	1149231104
+ 495 0218 0000C842 		.word	1120403456
+ 496 021c 2B000000 		.word	.LC8
+ 497 0220 000080BF 		.word	-1082130432
+ 499              		.global	g_adcResultInfoStruct
+ 500              		.section	.bss.g_adcResultInfoStruct,"aw",%nobits
+ 501              		.align	2
+ 504              	g_adcResultInfoStruct:
+ 505 0000 00000000 		.space	16
+ 505      00000000 
+ 505      00000000 
+ 505      00000000 
+ 506              		.global	SystickCounter
+ 507              		.section	.bss.SystickCounter,"aw",%nobits
+ 508              		.align	2
+ 511              	SystickCounter:
+ 512 0000 00000000 		.space	4
+ 513              		.global	__aeabi_f2iz
+ 514              		.global	__aeabi_fdiv
+ 515              		.global	__aeabi_fsub
+ 516              		.global	__aeabi_ui2f
+ 517              		.global	__aeabi_f2uiz
+ 518              		.global	__aeabi_fadd
+ 519              		.global	__aeabi_fmul
+ 520              		.global	__aeabi_uidiv
+ 521              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  /tmp/cctPc7I9.s 			page 10
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 main.c
+     /tmp/cctPc7I9.s:16     .text.uart_putch:00000000 $t
+     /tmp/cctPc7I9.s:22     .text.uart_putch:00000000 uart_putch
+     /tmp/cctPc7I9.s:38     .text.uart_putch:00000010 $d
+     /tmp/cctPc7I9.s:41     .text._read:00000000 $t
+     /tmp/cctPc7I9.s:47     .text._read:00000000 _read
+     /tmp/cctPc7I9.s:56     .text._write:00000000 $t
+     /tmp/cctPc7I9.s:62     .text._write:00000000 _write
+     /tmp/cctPc7I9.s:71     .text._close:00000000 $t
+     /tmp/cctPc7I9.s:77     .text._close:00000000 _close
+     /tmp/cctPc7I9.s:87     .text._lseek:00000000 $t
+     /tmp/cctPc7I9.s:93     .text._lseek:00000000 _lseek
+     /tmp/cctPc7I9.s:102    .text._fstat:00000000 $t
+     /tmp/cctPc7I9.s:108    .text._fstat:00000000 _fstat
+     /tmp/cctPc7I9.s:117    .text._isatty:00000000 $t
+     /tmp/cctPc7I9.s:123    .text._isatty:00000000 _isatty
+     /tmp/cctPc7I9.s:132    .text.SysTick_Handler:00000000 $t
+     /tmp/cctPc7I9.s:138    .text.SysTick_Handler:00000000 SysTick_Handler
+     /tmp/cctPc7I9.s:150    .text.SysTick_Handler:00000008 $d
+     /tmp/cctPc7I9.s:511    .bss.SystickCounter:00000000 SystickCounter
+     /tmp/cctPc7I9.s:153    .text.config_uart0:00000000 $t
+     /tmp/cctPc7I9.s:159    .text.config_uart0:00000000 config_uart0
+     /tmp/cctPc7I9.s:190    .text.config_uart0:00000030 $d
+     /tmp/cctPc7I9.s:196    .text.clock_init:00000000 $t
+     /tmp/cctPc7I9.s:202    .text.clock_init:00000000 clock_init
+     /tmp/cctPc7I9.s:243    .text.clock_init:0000004c $d
+     /tmp/cctPc7I9.s:255    .text.startup.main:00000000 $t
+     /tmp/cctPc7I9.s:261    .text.startup.main:00000000 main
+     /tmp/cctPc7I9.s:475    .text.startup.main:000001c8 $d
+     /tmp/cctPc7I9.s:504    .bss.g_adcResultInfoStruct:00000000 g_adcResultInfoStruct
+     /tmp/cctPc7I9.s:501    .bss.g_adcResultInfoStruct:00000000 $d
+     /tmp/cctPc7I9.s:508    .bss.SystickCounter:00000000 $d
+
+UNDEFINED SYMBOLS
+CLOCK_InitSystemPll
+CLOCK_SetMainClkSrc
+SystemCoreClockUpdate
+xprintf
+SWM_SetFixedPinSelect
+SWM_SetMovablePinSelect
+ADC_DoSelfCalibration
+ADC_GetDefaultConfig
+ADC_Init
+ADC_SetConvSeqAConfig
+SCTIMER_GetDefaultConfig
+SCTIMER_Init
+SCTIMER_SetupPwm
+__aeabi_uidiv
+__aeabi_fmul
+__aeabi_fadd
+__aeabi_f2uiz
+SCTIMER_UpdatePwmDutycycle
+ADC_GetChannelConversionResult
+__aeabi_ui2f
+__aeabi_fsub
+__aeabi_fdiv
+ARM GAS  /tmp/cctPc7I9.s 			page 11
+
+
+__aeabi_f2iz
+xfunc_output
+SystemCoreClock

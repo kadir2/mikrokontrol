@@ -1,0 +1,17 @@
+include_guard()
+message("driver_swm component is included.")
+
+target_sources(${MCUX_SDK_PROJECT_NAME} PRIVATE
+    ${CMAKE_CURRENT_LIST_DIR}/fsl_swm.c
+)
+
+
+target_include_directories(${MCUX_SDK_PROJECT_NAME} PUBLIC
+    ${CMAKE_CURRENT_LIST_DIR}/.
+)
+
+
+include(driver_common_LPC824)
+
+include(driver_swm_connections_LPC824)
+

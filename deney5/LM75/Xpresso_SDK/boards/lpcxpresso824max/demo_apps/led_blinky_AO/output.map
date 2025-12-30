@@ -1,0 +1,661 @@
+Archive member included because of file (symbol)
+
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+                              build/fsl_clock.o (__gnu_thumb1_case_uqi)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+                              build/led_blinky.o (__aeabi_uidiv)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+                              build/fsl_clock.o (__aeabi_uldivmod)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o) (__gnu_uldivmod_helper)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o) (__divdi3)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o) (__udivdi3)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o) (__clzdi2)
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o) (__clzsi2)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+m_interrupts     0x00000000         0x00000200         xr
+m_crp            0x000002fc         0x00000004         xr
+m_text           0x00000300         0x00007d00         xr
+m_data           0x10000000         0x00001fe0         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/led_blinky.o
+LOAD build/board.o
+LOAD build/clock_config.o
+LOAD build/pin_mux.o
+LOAD build/system_LPC824.o
+LOAD build/fsl_gpio.o
+LOAD build/fsl_clock.o
+LOAD build/fsl_reset.o
+LOAD build/startup_LPC824.o
+LOAD /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a
+                0x00000400                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x400
+                0x00000800                STACK_SIZE = DEFINED (__stack_size__)?__stack_size__:0x800
+
+.interrupts     0x00000000       0xc0
+                0x00000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 build/startup_LPC824.o
+                0x00000000                __Vectors
+                0x000000c0                . = ALIGN (0x4)
+
+.crp            0x000002fc        0x4
+                0x000002fc                . = ALIGN (0x4)
+ *(.crp)
+ .crp           0x000002fc        0x4 build/startup_LPC824.o
+                0x00000300                . = ALIGN (0x4)
+
+.text           0x00000300      0xe00
+                0x00000300                . = ALIGN (0x4)
+ *(.text)
+ .text          0x00000300        0x0 build/led_blinky.o
+ .text          0x00000300        0x0 build/board.o
+ .text          0x00000300        0x0 build/clock_config.o
+ .text          0x00000300        0x0 build/pin_mux.o
+ .text          0x00000300        0x0 build/system_LPC824.o
+ .text          0x00000300        0x0 build/fsl_gpio.o
+ .text          0x00000300        0x0 build/fsl_clock.o
+ .text          0x00000300        0x0 build/fsl_reset.o
+ .text          0x00000300      0x164 build/startup_LPC824.o
+                0x00000300                Reset_Handler
+                0x00000334                Reserved39_DriverIRQHandler
+                0x00000334                ADC0_OVR_DriverIRQHandler
+                0x00000334                DMA0_DriverIRQHandler
+                0x00000334                SPI1_DriverIRQHandler
+                0x00000334                USART2_DriverIRQHandler
+                0x00000334                I2C3_DriverIRQHandler
+                0x00000334                USART0_DriverIRQHandler
+                0x00000334                PIN_INT3_DriverIRQHandler
+                0x00000334                PIN_INT2_DriverIRQHandler
+                0x00000334                I2C2_DriverIRQHandler
+                0x00000334                PIN_INT0_DriverIRQHandler
+                0x00000334                DefaultISR
+                0x00000334                WKT_DriverIRQHandler
+                0x00000334                MRT0_DriverIRQHandler
+                0x00000334                PIN_INT4_DriverIRQHandler
+                0x00000334                PIN_INT5_DriverIRQHandler
+                0x00000334                ADC0_THCMP_DriverIRQHandler
+                0x00000334                PIN_INT7_DriverIRQHandler
+                0x00000334                Reserved22_DriverIRQHandler
+                0x00000334                FLASH_DriverIRQHandler
+                0x00000334                ADC0_SEQB_DriverIRQHandler
+                0x00000334                PIN_INT6_DriverIRQHandler
+                0x00000334                Reserved18_DriverIRQHandler
+                0x00000334                WDT_DriverIRQHandler
+                0x00000334                PIN_INT1_DriverIRQHandler
+                0x00000334                USART1_DriverIRQHandler
+                0x00000334                BOD_DriverIRQHandler
+                0x00000334                I2C1_DriverIRQHandler
+                0x00000334                CMP_DriverIRQHandler
+                0x00000334                ADC0_SEQA_DriverIRQHandler
+                0x00000334                SPI0_DriverIRQHandler
+                0x00000334                I2C0_DriverIRQHandler
+                0x00000334                SCT0_DriverIRQHandler
+                0x00000338                NMI_Handler
+                0x0000033c                HardFault_Handler
+                0x00000340                SVC_Handler
+                0x00000344                PendSV_Handler
+                0x0000034c                SPI0_IRQHandler
+                0x00000350                SPI1_IRQHandler
+                0x00000354                Reserved18_IRQHandler
+                0x00000358                USART0_IRQHandler
+                0x0000035c                USART1_IRQHandler
+                0x00000360                USART2_IRQHandler
+                0x00000364                Reserved22_IRQHandler
+                0x00000368                I2C1_IRQHandler
+                0x0000036c                I2C0_IRQHandler
+                0x00000370                SCT0_IRQHandler
+                0x00000374                MRT0_IRQHandler
+                0x00000378                CMP_IRQHandler
+                0x0000037c                WDT_IRQHandler
+                0x00000380                BOD_IRQHandler
+                0x00000384                FLASH_IRQHandler
+                0x00000388                WKT_IRQHandler
+                0x0000038c                ADC0_SEQA_IRQHandler
+                0x00000390                ADC0_SEQB_IRQHandler
+                0x00000394                ADC0_THCMP_IRQHandler
+                0x00000398                ADC0_OVR_IRQHandler
+                0x0000039c                DMA0_IRQHandler
+                0x000003a0                I2C2_IRQHandler
+                0x000003a4                I2C3_IRQHandler
+                0x000003a8                Reserved39_IRQHandler
+                0x000003ac                PIN_INT0_IRQHandler
+                0x000003b0                PIN_INT1_IRQHandler
+                0x000003b4                PIN_INT2_IRQHandler
+                0x000003b8                PIN_INT3_IRQHandler
+                0x000003bc                PIN_INT4_IRQHandler
+                0x000003c0                PIN_INT5_IRQHandler
+                0x000003c4                PIN_INT6_IRQHandler
+                0x000003c8                PIN_INT7_IRQHandler
+ .text          0x00000464       0x14 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+                0x00000464                __gnu_thumb1_case_uqi
+ .text          0x00000478      0x114 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+                0x00000478                __udivsi3
+                0x00000478                __aeabi_uidiv
+                0x0000056c                __aeabi_uidivmod
+ .text          0x0000058c        0x4 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+                0x0000058c                __aeabi_ldiv0
+                0x0000058c                __aeabi_idiv0
+ .text          0x00000590       0x3c /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+                0x00000590                __aeabi_uldivmod
+ .text          0x000005cc       0x84 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+                0x000005cc                __gnu_ldivmod_helper
+                0x00000610                __gnu_uldivmod_helper
+ .text          0x00000650      0x178 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+                0x00000650                __divdi3
+ .text          0x000007c8      0x120 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+                0x000007c8                __udivdi3
+ .text          0x000008e8       0x28 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+                0x000008e8                __clzdi2
+ .text          0x00000910       0x48 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+                0x00000910                __clzsi2
+ *(.text*)
+ .text.SysTick_Handler
+                0x00000958       0x14 build/led_blinky.o
+                0x00000958                SysTick_Handler
+ .text.SysTick_DelayTicks
+                0x0000096c       0x10 build/led_blinky.o
+                0x0000096c                SysTick_DelayTicks
+ .text.startup.main
+                0x0000097c       0x70 build/led_blinky.o
+                0x0000097c                main
+ .text.BOARD_InitDebugConsole
+                0x000009ec       0x38 build/board.o
+                0x000009ec                BOARD_InitDebugConsole
+ .text.BOARD_BootClockIRC12M
+                0x00000a24       0x64 build/clock_config.o
+                0x00000a24                BOARD_BootClockIRC12M
+ .text.BOARD_InitBootClocks
+                0x00000a88        0x8 build/clock_config.o
+                0x00000a88                BOARD_InitBootClocks
+ .text.BOARD_BootClockPll24M
+                0x00000a90       0x64 build/clock_config.o
+                0x00000a90                BOARD_BootClockPll24M
+ .text.BOARD_InitPins
+                0x00000af4       0x3c build/pin_mux.o
+                0x00000af4                BOARD_InitPins
+ .text.BOARD_InitBootPins
+                0x00000b30        0x8 build/pin_mux.o
+                0x00000b30                BOARD_InitBootPins
+ .text.SystemCoreClockUpdate
+                0x00000b38       0x90 build/system_LPC824.o
+                0x00000b38                SystemCoreClockUpdate
+ .text.SystemInitHook
+                0x00000bc8        0x2 build/system_LPC824.o
+                0x00000bc8                SystemInitHook
+ *fill*         0x00000bca        0x2 
+ .text.SystemInit
+                0x00000bcc       0x24 build/system_LPC824.o
+                0x00000bcc                SystemInit
+ .text.GPIO_PortInit
+                0x00000bf0       0x18 build/fsl_gpio.o
+                0x00000bf0                GPIO_PortInit
+ .text.GPIO_PinInit
+                0x00000c08       0x58 build/fsl_gpio.o
+                0x00000c08                GPIO_PinInit
+ .text.CLOCK_UpdateClkSrc
+                0x00000c60       0x14 build/fsl_clock.o
+ .text.CLOCK_GetIrcFreq
+                0x00000c74        0x8 build/fsl_clock.o
+                0x00000c74                CLOCK_GetIrcFreq
+ .text.CLOCK_GetSysOscFreq
+                0x00000c7c       0x1c build/fsl_clock.o
+                0x00000c7c                CLOCK_GetSysOscFreq
+ .text.CLOCK_GetSystemPLLInClockRate
+                0x00000c98       0x38 build/fsl_clock.o
+                0x00000c98                CLOCK_GetSystemPLLInClockRate
+ .text.CLOCK_GetMainClkFreq
+                0x00000cd0       0x44 build/fsl_clock.o
+                0x00000cd0                CLOCK_GetMainClkFreq
+ .text.CLOCK_GetClockOutClkFreq
+                0x00000d14       0x50 build/fsl_clock.o
+                0x00000d14                CLOCK_GetClockOutClkFreq
+ .text.CLOCK_GetUartClkFreq
+                0x00000d64       0x38 build/fsl_clock.o
+                0x00000d64                CLOCK_GetUartClkFreq
+ .text.CLOCK_GetUart0ClkFreq
+                0x00000d9c        0x8 build/fsl_clock.o
+                0x00000d9c                CLOCK_GetUart0ClkFreq
+ .text.CLOCK_GetUart1ClkFreq
+                0x00000da4        0x8 build/fsl_clock.o
+                0x00000da4                CLOCK_GetUart1ClkFreq
+ .text.CLOCK_GetUart2ClkFreq
+                0x00000dac        0x8 build/fsl_clock.o
+                0x00000dac                CLOCK_GetUart2ClkFreq
+ .text.CLOCK_GetFreq
+                0x00000db4       0x5c build/fsl_clock.o
+                0x00000db4                CLOCK_GetFreq
+ .text.CLOCK_InitSystemPll
+                0x00000e10       0xa0 build/fsl_clock.o
+                0x00000e10                CLOCK_InitSystemPll
+ .text.CLOCK_InitExtClkin
+                0x00000eb0       0x30 build/fsl_clock.o
+                0x00000eb0                CLOCK_InitExtClkin
+ .text.CLOCK_InitXtalin
+                0x00000ee0       0x58 build/fsl_clock.o
+                0x00000ee0                CLOCK_InitXtalin
+ .text.CLOCK_InitSysOsc
+                0x00000f38       0x74 build/fsl_clock.o
+                0x00000f38                CLOCK_InitSysOsc
+ .text.CLOCK_InitWdtOsc
+                0x00000fac       0x44 build/fsl_clock.o
+                0x00000fac                CLOCK_InitWdtOsc
+ .text.CLOCK_SetMainClkSrc
+                0x00000ff0       0x34 build/fsl_clock.o
+                0x00000ff0                CLOCK_SetMainClkSrc
+ .text.CLOCK_SetUARTFRGClkFreq
+                0x00001024       0x5c build/fsl_clock.o
+                0x00001024                CLOCK_SetUARTFRGClkFreq
+ .text.CLOCK_UpdateClkOUTsrc
+                0x00001080       0x10 build/fsl_clock.o
+                0x00001080                CLOCK_UpdateClkOUTsrc
+ .text.RESET_PeripheralReset
+                0x00001090       0x1c build/fsl_reset.o
+                0x00001090                RESET_PeripheralReset
+ *fill*         0x000010ac        0x4 
+ .text.RESET_PeripheralReset.__stub
+                0x000010b0       0x10 linker stubs
+ *(.rodata)
+ *(.rodata*)
+ .rodata.ExtClockIn
+                0x000010c0        0x4 build/board.o
+                0x000010c0                ExtClockIn
+ .rodata.CSWTCH.7
+                0x000010c4       0x3c build/system_LPC824.o
+ *(.glue_7)
+ .glue_7        0x00000000        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x00000000        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x00001100                . = ALIGN (0x4)
+
+.vfp11_veneer   0x00001100        0x0
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x00001100        0x0
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.iplt           0x00001100        0x0
+ .iplt          0x00000000        0x0 build/led_blinky.o
+
+.ARM.extab      0x00001100        0x0
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ .ARM.extab     0x00001100        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .ARM.extab     0x00001100        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+
+.ARM            0x00001100        0x8
+                0x00001100                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x00001100        0x8 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .ARM.exidx     0x00001108        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+                                  0x8 (size before relaxing)
+                0x00001108                __exidx_end = .
+
+.rel.dyn        0x00001108        0x0
+ .rel.iplt      0x00000000        0x0 build/led_blinky.o
+
+.ctors          0x00001108        0x0
+                0x00001108                __CTOR_LIST__ = .
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+                0x00001108                __CTOR_END__ = .
+
+.dtors          0x00001108        0x0
+                0x00001108                __DTOR_LIST__ = .
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+                0x00001108                __DTOR_END__ = .
+
+.preinit_array  0x00001108        0x0
+                0x00001108                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array*)
+                0x00001108                PROVIDE (__preinit_array_end, .)
+
+.init_array     0x00001108        0x0
+                0x00001108                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*))
+ *(.init_array*)
+                0x00001108                PROVIDE (__init_array_end, .)
+
+.fini_array     0x00001108        0x0
+                0x00001108                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*))
+ *(.fini_array*)
+                0x00001108                PROVIDE (__fini_array_end, .)
+                0x00001108                __etext = .
+                0x00001108                __DATA_ROM = .
+
+.data           0x10000000        0x4 load address 0x00001108
+                0x10000000                . = ALIGN (0x4)
+                0x10000000                __DATA_RAM = .
+                0x10000000                __data_start__ = .
+ *(.ramfunc*)
+ *(.data)
+ .data          0x10000000        0x0 build/led_blinky.o
+ .data          0x10000000        0x0 build/board.o
+ .data          0x10000000        0x0 build/clock_config.o
+ .data          0x10000000        0x0 build/pin_mux.o
+ .data          0x10000000        0x0 build/system_LPC824.o
+ .data          0x10000000        0x0 build/fsl_gpio.o
+ .data          0x10000000        0x0 build/fsl_clock.o
+ .data          0x10000000        0x0 build/fsl_reset.o
+ .data          0x10000000        0x0 build/startup_LPC824.o
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+ .data          0x10000000        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+ *(.data*)
+ .data.SystemCoreClock
+                0x10000000        0x4 build/system_LPC824.o
+                0x10000000                SystemCoreClock
+ *(.jcr*)
+                0x10000004                . = ALIGN (0x4)
+                0x10000004                __data_end__ = .
+                0x0000110c                __DATA_END = (__DATA_ROM + (__data_end__ - __data_start__))
+                0x00008000                text_end = (ORIGIN (m_text) + 0x7d00)
+                0x00000001                ASSERT ((__DATA_END <= text_end), region m_text overflowed with text and data)
+
+.igot.plt       0x10000004        0x0 load address 0x0000110c
+ .igot.plt      0x00000000        0x0 build/led_blinky.o
+
+.bss            0x10000004       0x10 load address 0x0000110c
+                0x10000004                . = ALIGN (0x4)
+                0x10000004                __START_BSS = .
+                0x10000004                __bss_start__ = .
+ *(.bss)
+ .bss           0x10000004        0x0 build/led_blinky.o
+ .bss           0x10000004        0x0 build/board.o
+ .bss           0x10000004        0x0 build/clock_config.o
+ .bss           0x10000004        0x0 build/pin_mux.o
+ .bss           0x10000004        0x0 build/system_LPC824.o
+ .bss           0x10000004        0x0 build/fsl_gpio.o
+ .bss           0x10000004        0x0 build/fsl_clock.o
+ .bss           0x10000004        0x0 build/fsl_reset.o
+ .bss           0x10000004        0x0 build/startup_LPC824.o
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+ .bss           0x10000004        0x0 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+ *(.bss*)
+ .bss.g_systickCounter
+                0x10000004        0x4 build/led_blinky.o
+                0x10000004                g_systickCounter
+ .bss.s_Sys_Pll_Freq
+                0x10000008        0x4 build/fsl_clock.o
+ .bss.g_Ext_Clk_Freq
+                0x1000000c        0x4 build/fsl_clock.o
+                0x1000000c                g_Ext_Clk_Freq
+ .bss.g_Wdt_Osc_Freq
+                0x10000010        0x4 build/fsl_clock.o
+                0x10000010                g_Wdt_Osc_Freq
+ *(COMMON)
+                0x10000014                . = ALIGN (0x4)
+                0x10000014                __bss_end__ = .
+                0x10000014                __END_BSS = .
+
+.heap           0x10000014      0x404 load address 0x0000111c
+                0x10000018                . = ALIGN (0x8)
+ *fill*         0x10000014        0x4 
+                0x10000018                __end__ = .
+                0x10000018                PROVIDE (end, .)
+                0x10000018                __HeapBase = .
+                0x10000418                . = (. + HEAP_SIZE)
+ *fill*         0x10000018      0x400 
+                0x10000418                __HeapLimit = .
+                0x10000418                __heap_limit = .
+
+.stack          0x10000418      0x800 load address 0x00001520
+                0x10000418                . = ALIGN (0x8)
+                0x10000c18                . = (. + STACK_SIZE)
+ *fill*         0x10000418      0x800 
+                0x10001fe0                __StackTop = (ORIGIN (m_data) + 0x1fe0)
+                0x100017e0                __StackLimit = (__StackTop - STACK_SIZE)
+                0x10001fe0                PROVIDE (__stack, __StackTop)
+
+.ARM.attributes
+                0x00000000       0x2f
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x32 build/led_blinky.o
+ .ARM.attributes
+                0x00000032       0x32 build/board.o
+ .ARM.attributes
+                0x00000064       0x32 build/clock_config.o
+ .ARM.attributes
+                0x00000096       0x32 build/pin_mux.o
+ .ARM.attributes
+                0x000000c8       0x32 build/system_LPC824.o
+ .ARM.attributes
+                0x000000fa       0x32 build/fsl_gpio.o
+ .ARM.attributes
+                0x0000012c       0x32 build/fsl_clock.o
+ .ARM.attributes
+                0x0000015e       0x32 build/fsl_reset.o
+ .ARM.attributes
+                0x00000190       0x1b build/startup_LPC824.o
+ .ARM.attributes
+                0x000001ab       0x16 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x000001c1       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000001d9       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000001f1       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000209       0x30 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+ .ARM.attributes
+                0x00000239       0x30 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .ARM.attributes
+                0x00000269       0x30 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+ .ARM.attributes
+                0x00000299       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000002b1       0x18 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region m_data overflowed with stack and heap)
+OUTPUT(build/blink_nxp824.elf elf32-littlearm)
+
+.comment        0x00000000       0x70
+ .comment       0x00000000       0x70 build/led_blinky.o
+                                 0x71 (size before relaxing)
+ .comment       0x00000000       0x71 build/board.o
+ .comment       0x00000000       0x71 build/clock_config.o
+ .comment       0x00000000       0x71 build/pin_mux.o
+ .comment       0x00000000       0x71 build/system_LPC824.o
+ .comment       0x00000000       0x71 build/fsl_gpio.o
+ .comment       0x00000000       0x71 build/fsl_clock.o
+ .comment       0x00000000       0x71 build/fsl_reset.o
+
+.debug_frame    0x00000000      0x138
+ .debug_frame   0x00000000       0x20 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000020       0x28 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00000048       0x68 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+ .debug_frame   0x000000b0       0x48 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+ .debug_frame   0x000000f8       0x40 /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+
+Cross Reference Table
+
+Symbol                                            File
+ADC0_OVR_DriverIRQHandler                         build/startup_LPC824.o
+ADC0_OVR_IRQHandler                               build/startup_LPC824.o
+ADC0_SEQA_DriverIRQHandler                        build/startup_LPC824.o
+ADC0_SEQA_IRQHandler                              build/startup_LPC824.o
+ADC0_SEQB_DriverIRQHandler                        build/startup_LPC824.o
+ADC0_SEQB_IRQHandler                              build/startup_LPC824.o
+ADC0_THCMP_DriverIRQHandler                       build/startup_LPC824.o
+ADC0_THCMP_IRQHandler                             build/startup_LPC824.o
+BOARD_BootClockIRC12M                             build/clock_config.o
+BOARD_BootClockPll24M                             build/clock_config.o
+BOARD_InitBootClocks                              build/clock_config.o
+                                                  build/led_blinky.o
+BOARD_InitBootPins                                build/pin_mux.o
+                                                  build/led_blinky.o
+BOARD_InitDebugConsole                            build/board.o
+BOARD_InitPins                                    build/pin_mux.o
+BOD_DriverIRQHandler                              build/startup_LPC824.o
+BOD_IRQHandler                                    build/startup_LPC824.o
+CLOCK_GetClockOutClkFreq                          build/fsl_clock.o
+CLOCK_GetFreq                                     build/fsl_clock.o
+CLOCK_GetIrcFreq                                  build/fsl_clock.o
+CLOCK_GetMainClkFreq                              build/fsl_clock.o
+                                                  build/board.o
+CLOCK_GetSysOscFreq                               build/fsl_clock.o
+CLOCK_GetSystemPLLInClockRate                     build/fsl_clock.o
+CLOCK_GetUart0ClkFreq                             build/fsl_clock.o
+CLOCK_GetUart1ClkFreq                             build/fsl_clock.o
+CLOCK_GetUart2ClkFreq                             build/fsl_clock.o
+CLOCK_GetUartClkFreq                              build/fsl_clock.o
+CLOCK_InitExtClkin                                build/fsl_clock.o
+CLOCK_InitSysOsc                                  build/fsl_clock.o
+CLOCK_InitSystemPll                               build/fsl_clock.o
+                                                  build/clock_config.o
+CLOCK_InitWdtOsc                                  build/fsl_clock.o
+CLOCK_InitXtalin                                  build/fsl_clock.o
+CLOCK_SetMainClkSrc                               build/fsl_clock.o
+                                                  build/clock_config.o
+CLOCK_SetUARTFRGClkFreq                           build/fsl_clock.o
+CLOCK_UpdateClkOUTsrc                             build/fsl_clock.o
+CMP_DriverIRQHandler                              build/startup_LPC824.o
+CMP_IRQHandler                                    build/startup_LPC824.o
+DMA0_DriverIRQHandler                             build/startup_LPC824.o
+DMA0_IRQHandler                                   build/startup_LPC824.o
+DbgConsole_Init                                   build/board.o
+DefaultISR                                        build/startup_LPC824.o
+ExtClockIn                                        build/board.o
+FLASH_DriverIRQHandler                            build/startup_LPC824.o
+FLASH_IRQHandler                                  build/startup_LPC824.o
+GPIO_PinInit                                      build/fsl_gpio.o
+                                                  build/pin_mux.o
+GPIO_PortInit                                     build/fsl_gpio.o
+                                                  build/led_blinky.o
+HardFault_Handler                                 build/startup_LPC824.o
+I2C0_DriverIRQHandler                             build/startup_LPC824.o
+I2C0_IRQHandler                                   build/startup_LPC824.o
+I2C1_DriverIRQHandler                             build/startup_LPC824.o
+I2C1_IRQHandler                                   build/startup_LPC824.o
+I2C2_DriverIRQHandler                             build/startup_LPC824.o
+I2C2_IRQHandler                                   build/startup_LPC824.o
+I2C3_DriverIRQHandler                             build/startup_LPC824.o
+I2C3_IRQHandler                                   build/startup_LPC824.o
+MRT0_DriverIRQHandler                             build/startup_LPC824.o
+MRT0_IRQHandler                                   build/startup_LPC824.o
+NMI_Handler                                       build/startup_LPC824.o
+PIN_INT0_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT0_IRQHandler                               build/startup_LPC824.o
+PIN_INT1_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT1_IRQHandler                               build/startup_LPC824.o
+PIN_INT2_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT2_IRQHandler                               build/startup_LPC824.o
+PIN_INT3_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT3_IRQHandler                               build/startup_LPC824.o
+PIN_INT4_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT4_IRQHandler                               build/startup_LPC824.o
+PIN_INT5_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT5_IRQHandler                               build/startup_LPC824.o
+PIN_INT6_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT6_IRQHandler                               build/startup_LPC824.o
+PIN_INT7_DriverIRQHandler                         build/startup_LPC824.o
+PIN_INT7_IRQHandler                               build/startup_LPC824.o
+PendSV_Handler                                    build/startup_LPC824.o
+RESET_PeripheralReset                             build/fsl_reset.o
+                                                  build/fsl_gpio.o
+                                                  build/board.o
+Reserved18_DriverIRQHandler                       build/startup_LPC824.o
+Reserved18_IRQHandler                             build/startup_LPC824.o
+Reserved22_DriverIRQHandler                       build/startup_LPC824.o
+Reserved22_IRQHandler                             build/startup_LPC824.o
+Reserved39_DriverIRQHandler                       build/startup_LPC824.o
+Reserved39_IRQHandler                             build/startup_LPC824.o
+Reset_Handler                                     build/startup_LPC824.o
+SCT0_DriverIRQHandler                             build/startup_LPC824.o
+SCT0_IRQHandler                                   build/startup_LPC824.o
+SDK_DelayAtLeastUs                                build/fsl_clock.o
+SPI0_DriverIRQHandler                             build/startup_LPC824.o
+SPI0_IRQHandler                                   build/startup_LPC824.o
+SPI1_DriverIRQHandler                             build/startup_LPC824.o
+SPI1_IRQHandler                                   build/startup_LPC824.o
+SVC_Handler                                       build/startup_LPC824.o
+SysTick_DelayTicks                                build/led_blinky.o
+SysTick_Handler                                   build/led_blinky.o
+SystemCoreClock                                   build/system_LPC824.o
+                                                  build/clock_config.o
+                                                  build/led_blinky.o
+SystemCoreClockUpdate                             build/system_LPC824.o
+SystemInit                                        build/system_LPC824.o
+                                                  build/startup_LPC824.o
+SystemInitHook                                    build/system_LPC824.o
+USART0_DriverIRQHandler                           build/startup_LPC824.o
+USART0_IRQHandler                                 build/startup_LPC824.o
+USART1_DriverIRQHandler                           build/startup_LPC824.o
+USART1_IRQHandler                                 build/startup_LPC824.o
+USART2_DriverIRQHandler                           build/startup_LPC824.o
+USART2_IRQHandler                                 build/startup_LPC824.o
+WDT_DriverIRQHandler                              build/startup_LPC824.o
+WDT_IRQHandler                                    build/startup_LPC824.o
+WKT_DriverIRQHandler                              build/startup_LPC824.o
+WKT_IRQHandler                                    build/startup_LPC824.o
+__StackTop                                        build/startup_LPC824.o
+__Vectors                                         build/startup_LPC824.o
+                                                  build/system_LPC824.o
+__aeabi_idiv0                                     /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+__aeabi_ldiv0                                     /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_dvmd_tls.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+__aeabi_uidiv                                     /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+                                                  build/fsl_clock.o
+                                                  build/system_LPC824.o
+                                                  build/led_blinky.o
+__aeabi_uidivmod                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+__aeabi_uldivmod                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+                                                  build/fsl_clock.o
+__clzdi2                                          /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+__clzsi2                                          /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzsi2.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_clzdi2.o)
+__data_end__                                      build/startup_LPC824.o
+__data_start__                                    build/startup_LPC824.o
+__divdi3                                          /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_divdi3.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+__etext                                           build/startup_LPC824.o
+__gnu_ldivmod_helper                              /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+__gnu_thumb1_case_uqi                             /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_thumb1_case_uqi.o)
+                                                  build/fsl_clock.o
+__gnu_uldivmod_helper                             /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_aeabi_uldivmod.o)
+__udivdi3                                         /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivdi3.o)
+                                                  /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(bpabi.o)
+__udivsi3                                         /home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2//lib/gcc/arm-none-eabi/4.9.3//libgcc.a(_udivsi3.o)
+_start                                            build/startup_LPC824.o
+g_Ext_Clk_Freq                                    build/fsl_clock.o
+g_Wdt_Osc_Freq                                    build/fsl_clock.o
+g_systickCounter                                  build/led_blinky.o
+main                                              build/led_blinky.o

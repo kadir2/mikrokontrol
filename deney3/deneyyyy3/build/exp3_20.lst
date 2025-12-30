@@ -1,0 +1,691 @@
+ARM GAS  /tmp/ccxXnfuW.s 			page 1
+
+
+   1              		.cpu cortex-m0plus
+   2              		.arch armv6s-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 4
+  11              		.eabi_attribute 34, 0
+  12              		.eabi_attribute 18, 4
+  13              		.file	"exp3_2025.c"
+  14              		.text
+  15              		.section	.text.pint_intr_callback,"ax",%progbits
+  16              		.align	1
+  17              		.global	pint_intr_callback
+  18              		.syntax unified
+  19              		.code	16
+  20              		.thumb_func
+  22              	pint_intr_callback:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 0, uses_anonymous_args = 0
+  25              		@ link register save eliminated.
+  26 0000 0028     		cmp	r0, #0
+  27 0002 04D1     		bne	.L2
+  28 0004 094B     		ldr	r3, .L5
+  29 0006 1A68     		ldr	r2, [r3]
+  30 0008 094B     		ldr	r3, .L5+4
+  31 000a 1A60     		str	r2, [r3]
+  32              	.L1:
+  33              		@ sp needed
+  34 000c 7047     		bx	lr
+  35              	.L2:
+  36 000e 0128     		cmp	r0, #1
+  37 0010 04D1     		bne	.L4
+  38 0012 064B     		ldr	r3, .L5
+  39 0014 1A68     		ldr	r2, [r3]
+  40 0016 064B     		ldr	r3, .L5+4
+  41 0018 1A61     		str	r2, [r3, #16]
+  42 001a F7E7     		b	.L1
+  43              	.L4:
+  44 001c 0228     		cmp	r0, #2
+  45 001e F5D1     		bne	.L1
+  46 0020 024B     		ldr	r3, .L5
+  47 0022 1A68     		ldr	r2, [r3]
+  48 0024 024B     		ldr	r3, .L5+4
+  49 0026 1A62     		str	r2, [r3, #32]
+  50 0028 F0E7     		b	.L1
+  51              	.L6:
+  52 002a C046     		.align	2
+  53              	.L5:
+  54 002c 00000000 		.word	SystemCoreClock
+  55 0030 00400040 		.word	1073758208
+  57              		.section	.text._read,"ax",%progbits
+  58              		.align	1
+  59              		.global	_read
+ARM GAS  /tmp/ccxXnfuW.s 			page 2
+
+
+  60              		.syntax unified
+  61              		.code	16
+  62              		.thumb_func
+  64              	_read:
+  65              		@ args = 0, pretend = 0, frame = 0
+  66              		@ frame_needed = 0, uses_anonymous_args = 0
+  67              		@ link register save eliminated.
+  68 0000 0020     		movs	r0, #0
+  69              		@ sp needed
+  70 0002 7047     		bx	lr
+  72              		.section	.text._write,"ax",%progbits
+  73              		.align	1
+  74              		.global	_write
+  75              		.syntax unified
+  76              		.code	16
+  77              		.thumb_func
+  79              	_write:
+  80              		@ args = 0, pretend = 0, frame = 0
+  81              		@ frame_needed = 0, uses_anonymous_args = 0
+  82              		@ link register save eliminated.
+  83 0000 1000     		movs	r0, r2
+  84              		@ sp needed
+  85 0002 7047     		bx	lr
+  87              		.section	.text._close,"ax",%progbits
+  88              		.align	1
+  89              		.global	_close
+  90              		.syntax unified
+  91              		.code	16
+  92              		.thumb_func
+  94              	_close:
+  95              		@ args = 0, pretend = 0, frame = 0
+  96              		@ frame_needed = 0, uses_anonymous_args = 0
+  97              		@ link register save eliminated.
+  98 0000 0120     		movs	r0, #1
+  99              		@ sp needed
+ 100 0002 4042     		rsbs	r0, r0, #0
+ 101 0004 7047     		bx	lr
+ 103              		.section	.text._lseek,"ax",%progbits
+ 104              		.align	1
+ 105              		.global	_lseek
+ 106              		.syntax unified
+ 107              		.code	16
+ 108              		.thumb_func
+ 110              	_lseek:
+ 111              		@ args = 0, pretend = 0, frame = 0
+ 112              		@ frame_needed = 0, uses_anonymous_args = 0
+ 113              		@ link register save eliminated.
+ 114 0000 0020     		movs	r0, #0
+ 115              		@ sp needed
+ 116 0002 7047     		bx	lr
+ 118              		.section	.text._fstat,"ax",%progbits
+ 119              		.align	1
+ 120              		.global	_fstat
+ 121              		.syntax unified
+ 122              		.code	16
+ 123              		.thumb_func
+ 125              	_fstat:
+ARM GAS  /tmp/ccxXnfuW.s 			page 3
+
+
+ 126              		@ args = 0, pretend = 0, frame = 0
+ 127              		@ frame_needed = 0, uses_anonymous_args = 0
+ 128              		@ link register save eliminated.
+ 129 0000 0020     		movs	r0, #0
+ 130              		@ sp needed
+ 131 0002 7047     		bx	lr
+ 133              		.section	.text._isatty,"ax",%progbits
+ 134              		.align	1
+ 135              		.global	_isatty
+ 136              		.syntax unified
+ 137              		.code	16
+ 138              		.thumb_func
+ 140              	_isatty:
+ 141              		@ args = 0, pretend = 0, frame = 0
+ 142              		@ frame_needed = 0, uses_anonymous_args = 0
+ 143              		@ link register save eliminated.
+ 144 0000 0120     		movs	r0, #1
+ 145              		@ sp needed
+ 146 0002 7047     		bx	lr
+ 148              		.section	.text.SysTick_Handler,"ax",%progbits
+ 149              		.align	1
+ 150              		.global	SysTick_Handler
+ 151              		.syntax unified
+ 152              		.code	16
+ 153              		.thumb_func
+ 155              	SysTick_Handler:
+ 156              		@ args = 0, pretend = 0, frame = 0
+ 157              		@ frame_needed = 0, uses_anonymous_args = 0
+ 158              		@ link register save eliminated.
+ 159 0000 034B     		ldr	r3, .L18
+ 160 0002 1A68     		ldr	r2, [r3]
+ 161 0004 002A     		cmp	r2, #0
+ 162 0006 02D0     		beq	.L13
+ 163 0008 1A68     		ldr	r2, [r3]
+ 164 000a 013A     		subs	r2, r2, #1
+ 165 000c 1A60     		str	r2, [r3]
+ 166              	.L13:
+ 167              		@ sp needed
+ 168 000e 7047     		bx	lr
+ 169              	.L19:
+ 170              		.align	2
+ 171              	.L18:
+ 172 0010 00000000 		.word	g_systickCounter
+ 174              		.section	.text.Delay_ms,"ax",%progbits
+ 175              		.align	1
+ 176              		.global	Delay_ms
+ 177              		.syntax unified
+ 178              		.code	16
+ 179              		.thumb_func
+ 181              	Delay_ms:
+ 182              		@ args = 0, pretend = 0, frame = 0
+ 183              		@ frame_needed = 0, uses_anonymous_args = 0
+ 184              		@ link register save eliminated.
+ 185 0000 034B     		ldr	r3, .L23
+ 186 0002 1860     		str	r0, [r3]
+ 187              	.L21:
+ 188 0004 1A68     		ldr	r2, [r3]
+ARM GAS  /tmp/ccxXnfuW.s 			page 4
+
+
+ 189 0006 002A     		cmp	r2, #0
+ 190 0008 00D1     		bne	.L22
+ 191              		@ sp needed
+ 192 000a 7047     		bx	lr
+ 193              	.L22:
+ 194              		.syntax divided
+ 195              	@ 50 "exp3_2025.c" 1
+ 196 000c C046     		NOP
+ 197              	@ 0 "" 2
+ 198              		.thumb
+ 199              		.syntax unified
+ 200 000e F9E7     		b	.L21
+ 201              	.L24:
+ 202              		.align	2
+ 203              	.L23:
+ 204 0010 00000000 		.word	g_systickCounter
+ 206              		.section	.text.FlashLED,"ax",%progbits
+ 207              		.align	1
+ 208              		.global	FlashLED
+ 209              		.syntax unified
+ 210              		.code	16
+ 211              		.thumb_func
+ 213              	FlashLED:
+ 214              		@ args = 0, pretend = 0, frame = 0
+ 215              		@ frame_needed = 0, uses_anonymous_args = 0
+ 216 0000 70B5     		push	{r4, r5, r6, lr}
+ 217 0002 A025     		movs	r5, #160
+ 218              		@ sp needed
+ 219 0004 0123     		movs	r3, #1
+ 220 0006 2D06     		lsls	r5, r5, #24
+ 221 0008 2B54     		strb	r3, [r5, r0]
+ 222 000a 0400     		movs	r4, r0
+ 223 000c FA20     		movs	r0, #250
+ 224 000e 9840     		lsls	r0, r0, r3
+ 225 0010 FFF7FEFF 		bl	Delay_ms
+ 226 0014 0023     		movs	r3, #0
+ 227 0016 2B55     		strb	r3, [r5, r4]
+ 228 0018 70BD     		pop	{r4, r5, r6, pc}
+ 230              		.section	.text.UnlockSequence,"ax",%progbits
+ 231              		.align	1
+ 232              		.global	UnlockSequence
+ 233              		.syntax unified
+ 234              		.code	16
+ 235              		.thumb_func
+ 237              	UnlockSequence:
+ 238              		@ args = 0, pretend = 0, frame = 0
+ 239              		@ frame_needed = 0, uses_anonymous_args = 0
+ 240 0000 70B5     		push	{r4, r5, r6, lr}
+ 241 0002 A024     		movs	r4, #160
+ 242              		@ sp needed
+ 243 0004 0026     		movs	r6, #0
+ 244 0006 FA20     		movs	r0, #250
+ 245 0008 2406     		lsls	r4, r4, #24
+ 246 000a E676     		strb	r6, [r4, #27]
+ 247 000c 4000     		lsls	r0, r0, #1
+ 248 000e FFF7FEFF 		bl	Delay_ms
+ 249 0012 0125     		movs	r5, #1
+ARM GAS  /tmp/ccxXnfuW.s 			page 5
+
+
+ 250 0014 FA20     		movs	r0, #250
+ 251 0016 E576     		strb	r5, [r4, #27]
+ 252 0018 4000     		lsls	r0, r0, #1
+ 253 001a FFF7FEFF 		bl	Delay_ms
+ 254 001e FA20     		movs	r0, #250
+ 255 0020 E676     		strb	r6, [r4, #27]
+ 256 0022 4000     		lsls	r0, r0, #1
+ 257 0024 FFF7FEFF 		bl	Delay_ms
+ 258 0028 FA20     		movs	r0, #250
+ 259 002a E576     		strb	r5, [r4, #27]
+ 260 002c 4000     		lsls	r0, r0, #1
+ 261 002e FFF7FEFF 		bl	Delay_ms
+ 262 0032 70BD     		pop	{r4, r5, r6, pc}
+ 264              		.section	.text.FSM_Update,"ax",%progbits
+ 265              		.align	1
+ 266              		.global	FSM_Update
+ 267              		.syntax unified
+ 268              		.code	16
+ 269              		.thumb_func
+ 271              	FSM_Update:
+ 272              		@ args = 0, pretend = 0, frame = 0
+ 273              		@ frame_needed = 0, uses_anonymous_args = 0
+ 274 0000 10B5     		push	{r4, lr}
+ 275 0002 184B     		ldr	r3, .L48
+ 276 0004 0200     		movs	r2, r0
+ 277 0006 1978     		ldrb	r1, [r3]
+ 278 0008 C8B2     		uxtb	r0, r1
+ 279 000a 0429     		cmp	r1, #4
+ 280 000c 19D8     		bhi	.L28
+ 281 000e FFF7FEFF 		bl	__gnu_thumb1_case_uqi
+ 282              	.L30:
+ 283 0012 16       		.byte	(.L40-.L30)/2
+ 284 0013 03       		.byte	(.L33-.L30)/2
+ 285 0014 0B       		.byte	(.L32-.L30)/2
+ 286 0015 10       		.byte	(.L31-.L30)/2
+ 287 0016 1B       		.byte	(.L29-.L30)/2
+ 288 0017 00       		.p2align 1
+ 289              	.L33:
+ 290 0018 012A     		cmp	r2, #1
+ 291 001a 12D1     		bne	.L28
+ 292 001c 0132     		adds	r2, r2, #1
+ 293              	.L43:
+ 294 001e 0E20     		movs	r0, #14
+ 295 0020 1A70     		strb	r2, [r3]
+ 296              	.L44:
+ 297 0022 FFF7FEFF 		bl	FlashLED
+ 298              	.L27:
+ 299              		@ sp needed
+ 300 0026 10BD     		pop	{r4, pc}
+ 301              	.L32:
+ 302 0028 032A     		cmp	r2, #3
+ 303 002a F5D1     		bne	.L33
+ 304 002c 1620     		movs	r0, #22
+ 305 002e 1A70     		strb	r2, [r3]
+ 306 0030 F7E7     		b	.L44
+ 307              	.L31:
+ 308 0032 022A     		cmp	r2, #2
+ARM GAS  /tmp/ccxXnfuW.s 			page 6
+
+
+ 309 0034 03D1     		bne	.L40
+ 310 0036 0232     		adds	r2, r2, #2
+ 311 0038 0F20     		movs	r0, #15
+ 312 003a 1A70     		strb	r2, [r3]
+ 313 003c F1E7     		b	.L44
+ 314              	.L40:
+ 315 003e 012A     		cmp	r2, #1
+ 316 0040 EDD0     		beq	.L43
+ 317              	.L28:
+ 318 0042 0022     		movs	r2, #0
+ 319 0044 1A70     		strb	r2, [r3]
+ 320 0046 EEE7     		b	.L27
+ 321              	.L29:
+ 322 0048 0021     		movs	r1, #0
+ 323 004a 1970     		strb	r1, [r3]
+ 324 004c 012A     		cmp	r2, #1
+ 325 004e EAD1     		bne	.L27
+ 326 0050 0E20     		movs	r0, #14
+ 327 0052 FFF7FEFF 		bl	FlashLED
+ 328 0056 C820     		movs	r0, #200
+ 329 0058 FFF7FEFF 		bl	Delay_ms
+ 330 005c FFF7FEFF 		bl	UnlockSequence
+ 331 0060 E1E7     		b	.L27
+ 332              	.L49:
+ 333 0062 C046     		.align	2
+ 334              	.L48:
+ 335 0064 00000000 		.word	current_state
+ 337              		.section	.text.MRT_IRQHandler,"ax",%progbits
+ 338              		.align	1
+ 339              		.global	MRT_IRQHandler
+ 340              		.syntax unified
+ 341              		.code	16
+ 342              		.thumb_func
+ 344              	MRT_IRQHandler:
+ 345              		@ args = 0, pretend = 0, frame = 0
+ 346              		@ frame_needed = 0, uses_anonymous_args = 0
+ 347 0000 0120     		movs	r0, #1
+ 348 0002 10B5     		push	{r4, lr}
+ 349 0004 134C     		ldr	r4, .L60
+ 350 0006 E368     		ldr	r3, [r4, #12]
+ 351 0008 0342     		tst	r3, r0
+ 352 000a 07D0     		beq	.L52
+ 353 000c A023     		movs	r3, #160
+ 354 000e E060     		str	r0, [r4, #12]
+ 355 0010 1B06     		lsls	r3, r3, #24
+ 356 0012 DB7C     		ldrb	r3, [r3, #19]
+ 357 0014 002B     		cmp	r3, #0
+ 358 0016 01D1     		bne	.L52
+ 359 0018 FFF7FEFF 		bl	FSM_Update
+ 360              	.L52:
+ 361 001c 0123     		movs	r3, #1
+ 362 001e E269     		ldr	r2, [r4, #28]
+ 363 0020 1A42     		tst	r2, r3
+ 364 0022 08D0     		beq	.L55
+ 365 0024 E361     		str	r3, [r4, #28]
+ 366 0026 A023     		movs	r3, #160
+ 367 0028 1B06     		lsls	r3, r3, #24
+ARM GAS  /tmp/ccxXnfuW.s 			page 7
+
+
+ 368 002a 1B7D     		ldrb	r3, [r3, #20]
+ 369 002c 002B     		cmp	r3, #0
+ 370 002e 02D1     		bne	.L55
+ 371 0030 0220     		movs	r0, #2
+ 372 0032 FFF7FEFF 		bl	FSM_Update
+ 373              	.L55:
+ 374 0036 0123     		movs	r3, #1
+ 375 0038 E26A     		ldr	r2, [r4, #44]
+ 376 003a 1A42     		tst	r2, r3
+ 377 003c 08D0     		beq	.L50
+ 378 003e E362     		str	r3, [r4, #44]
+ 379 0040 A023     		movs	r3, #160
+ 380 0042 1B06     		lsls	r3, r3, #24
+ 381 0044 5B7D     		ldrb	r3, [r3, #21]
+ 382 0046 002B     		cmp	r3, #0
+ 383 0048 02D1     		bne	.L50
+ 384 004a 0320     		movs	r0, #3
+ 385 004c FFF7FEFF 		bl	FSM_Update
+ 386              	.L50:
+ 387              		@ sp needed
+ 388 0050 10BD     		pop	{r4, pc}
+ 389              	.L61:
+ 390 0052 C046     		.align	2
+ 391              	.L60:
+ 392 0054 00400040 		.word	1073758208
+ 394              		.section	.text.MRT0_IRQHandler,"ax",%progbits
+ 395              		.align	1
+ 396              		.global	MRT0_IRQHandler
+ 397              		.syntax unified
+ 398              		.code	16
+ 399              		.thumb_func
+ 401              	MRT0_IRQHandler:
+ 402              		@ args = 0, pretend = 0, frame = 0
+ 403              		@ frame_needed = 0, uses_anonymous_args = 0
+ 404 0000 10B5     		push	{r4, lr}
+ 405 0002 FFF7FEFF 		bl	MRT_IRQHandler
+ 406              		@ sp needed
+ 407 0006 10BD     		pop	{r4, pc}
+ 409              		.section	.text.startup.main,"ax",%progbits
+ 410              		.align	1
+ 411              		.global	main
+ 412              		.syntax unified
+ 413              		.code	16
+ 414              		.thumb_func
+ 416              	main:
+ 417              		@ Volatile: function does not return.
+ 418              		@ args = 0, pretend = 0, frame = 8
+ 419              		@ frame_needed = 0, uses_anonymous_args = 0
+ 420 0000 0322     		movs	r2, #3
+ 421 0002 5A4B     		ldr	r3, .L66
+ 422 0004 73B5     		push	{r0, r1, r4, r5, r6, lr}
+ 423 0006 1A60     		str	r2, [r3]
+ 424 0008 FFF7FEFF 		bl	SystemCoreClockUpdate
+ 425 000c FA21     		movs	r1, #250
+ 426 000e 584B     		ldr	r3, .L66+4
+ 427 0010 8900     		lsls	r1, r1, #2
+ 428 0012 1868     		ldr	r0, [r3]
+ARM GAS  /tmp/ccxXnfuW.s 			page 8
+
+
+ 429 0014 FFF7FEFF 		bl	__aeabi_uidiv
+ 430 0018 8023     		movs	r3, #128
+ 431 001a 0138     		subs	r0, r0, #1
+ 432 001c 554E     		ldr	r6, .L66+8
+ 433 001e 5B04     		lsls	r3, r3, #17
+ 434 0020 9842     		cmp	r0, r3
+ 435 0022 0CD2     		bcs	.L64
+ 436 0024 C021     		movs	r1, #192
+ 437 0026 544A     		ldr	r2, .L66+12
+ 438 0028 0906     		lsls	r1, r1, #24
+ 439 002a 5060     		str	r0, [r2, #4]
+ 440 002c 336A     		ldr	r3, [r6, #32]
+ 441 002e 1B02     		lsls	r3, r3, #8
+ 442 0030 1B0A     		lsrs	r3, r3, #8
+ 443 0032 0B43     		orrs	r3, r1
+ 444 0034 3362     		str	r3, [r6, #32]
+ 445 0036 0023     		movs	r3, #0
+ 446 0038 9360     		str	r3, [r2, #8]
+ 447 003a 0733     		adds	r3, r3, #7
+ 448 003c 1360     		str	r3, [r2]
+ 449              	.L64:
+ 450 003e 4022     		movs	r2, #64
+ 451 0040 4E4B     		ldr	r3, .L66+16
+ 452 0042 8025     		movs	r5, #128
+ 453 0044 D96F     		ldr	r1, [r3, #124]
+ 454 0046 ED00     		lsls	r5, r5, #3
+ 455 0048 0A43     		orrs	r2, r1
+ 456 004a 8021     		movs	r1, #128
+ 457 004c DA67     		str	r2, [r3, #124]
+ 458 004e DA6F     		ldr	r2, [r3, #124]
+ 459 0050 4B48     		ldr	r0, .L66+20
+ 460 0052 0A43     		orrs	r2, r1
+ 461 0054 DA67     		str	r2, [r3, #124]
+ 462 0056 DA6F     		ldr	r2, [r3, #124]
+ 463 0058 2A43     		orrs	r2, r5
+ 464 005a DA67     		str	r2, [r3, #124]
+ 465 005c 8022     		movs	r2, #128
+ 466 005e DC6F     		ldr	r4, [r3, #124]
+ 467 0060 D202     		lsls	r2, r2, #11
+ 468 0062 2243     		orrs	r2, r4
+ 469 0064 1324     		movs	r4, #19
+ 470 0066 DA67     		str	r2, [r3, #124]
+ 471 0068 464A     		ldr	r2, .L66+24
+ 472 006a D467     		str	r4, [r2, #124]
+ 473 006c BE22     		movs	r2, #190
+ 474 006e 0134     		adds	r4, r4, #1
+ 475 0070 5200     		lsls	r2, r2, #1
+ 476 0072 8450     		str	r4, [r0, r2]
+ 477 0074 0432     		adds	r2, r2, #4
+ 478 0076 0134     		adds	r4, r4, #1
+ 479 0078 8450     		str	r4, [r0, r2]
+ 480 007a DA6F     		ldr	r2, [r3, #124]
+ 481 007c 4248     		ldr	r0, .L66+28
+ 482 007e 8A43     		bics	r2, r1
+ 483 0080 DA67     		str	r2, [r3, #124]
+ 484 0082 FFF7FEFF 		bl	PINT_Init
+ 485 0086 414C     		ldr	r4, .L66+32
+ARM GAS  /tmp/ccxXnfuW.s 			page 9
+
+
+ 486 0088 0222     		movs	r2, #2
+ 487 008a 2300     		movs	r3, r4
+ 488 008c 0021     		movs	r1, #0
+ 489 008e 3E48     		ldr	r0, .L66+28
+ 490 0090 FFF7FEFF 		bl	PINT_PinInterruptConfig
+ 491 0094 2300     		movs	r3, r4
+ 492 0096 0222     		movs	r2, #2
+ 493 0098 0121     		movs	r1, #1
+ 494 009a 3B48     		ldr	r0, .L66+28
+ 495 009c FFF7FEFF 		bl	PINT_PinInterruptConfig
+ 496 00a0 0222     		movs	r2, #2
+ 497 00a2 2300     		movs	r3, r4
+ 498 00a4 1100     		movs	r1, r2
+ 499 00a6 3A4C     		ldr	r4, .L66+36
+ 500 00a8 3748     		ldr	r0, .L66+28
+ 501 00aa FFF7FEFF 		bl	PINT_PinInterruptConfig
+ 502 00ae 3648     		ldr	r0, .L66+28
+ 503 00b0 FFF7FEFF 		bl	PINT_EnableCallback
+ 504 00b4 2000     		movs	r0, r4
+ 505 00b6 01A9     		add	r1, sp, #4
+ 506 00b8 FFF7FEFF 		bl	MRT_Init
+ 507 00bc 0621     		movs	r1, #6
+ 508 00be 0223     		movs	r3, #2
+ 509 00c0 A268     		ldr	r2, [r4, #8]
+ 510 00c2 3448     		ldr	r0, .L66+40
+ 511 00c4 8A43     		bics	r2, r1
+ 512 00c6 1A43     		orrs	r2, r3
+ 513 00c8 A260     		str	r2, [r4, #8]
+ 514 00ca A269     		ldr	r2, [r4, #24]
+ 515 00cc 8A43     		bics	r2, r1
+ 516 00ce 1A43     		orrs	r2, r3
+ 517 00d0 A261     		str	r2, [r4, #24]
+ 518 00d2 A26A     		ldr	r2, [r4, #40]
+ 519 00d4 8A43     		bics	r2, r1
+ 520 00d6 1343     		orrs	r3, r2
+ 521 00d8 0122     		movs	r2, #1
+ 522 00da A362     		str	r3, [r4, #40]
+ 523 00dc A368     		ldr	r3, [r4, #8]
+ 524 00de 8021     		movs	r1, #128
+ 525 00e0 1343     		orrs	r3, r2
+ 526 00e2 A360     		str	r3, [r4, #8]
+ 527 00e4 A369     		ldr	r3, [r4, #24]
+ 528 00e6 8901     		lsls	r1, r1, #6
+ 529 00e8 1343     		orrs	r3, r2
+ 530 00ea A361     		str	r3, [r4, #24]
+ 531 00ec A36A     		ldr	r3, [r4, #40]
+ 532 00ee 1343     		orrs	r3, r2
+ 533 00f0 A362     		str	r3, [r4, #40]
+ 534 00f2 A023     		movs	r3, #160
+ 535 00f4 1B06     		lsls	r3, r3, #24
+ 536 00f6 5C58     		ldr	r4, [r3, r1]
+ 537 00f8 2043     		orrs	r0, r4
+ 538 00fa 5850     		str	r0, [r3, r1]
+ 539 00fc 5858     		ldr	r0, [r3, r1]
+ 540 00fe 264C     		ldr	r4, .L66+44
+ 541 0100 2040     		ands	r0, r4
+ 542 0102 5850     		str	r0, [r3, r1]
+ARM GAS  /tmp/ccxXnfuW.s 			page 10
+
+
+ 543 0104 0021     		movs	r1, #0
+ 544 0106 C220     		movs	r0, #194
+ 545 0108 9973     		strb	r1, [r3, #14]
+ 546 010a D973     		strb	r1, [r3, #15]
+ 547 010c 9975     		strb	r1, [r3, #22]
+ 548 010e DA76     		strb	r2, [r3, #27]
+ 549 0110 8022     		movs	r2, #128
+ 550 0112 336A     		ldr	r3, [r6, #32]
+ 551 0114 8000     		lsls	r0, r0, #2
+ 552 0116 1B02     		lsls	r3, r3, #8
+ 553 0118 1B0A     		lsrs	r3, r3, #8
+ 554 011a 3362     		str	r3, [r6, #32]
+ 555 011c 1F4B     		ldr	r3, .L66+48
+ 556 011e 204C     		ldr	r4, .L66+52
+ 557 0120 1958     		ldr	r1, [r3, r0]
+ 558 0122 1204     		lsls	r2, r2, #16
+ 559 0124 2140     		ands	r1, r4
+ 560 0126 0A43     		orrs	r2, r1
+ 561 0128 1A50     		str	r2, [r3, r0]
+ 562 012a C622     		movs	r2, #198
+ 563 012c FF21     		movs	r1, #255
+ 564 012e 9200     		lsls	r2, r2, #2
+ 565 0130 9858     		ldr	r0, [r3, r2]
+ 566 0132 8843     		bics	r0, r1
+ 567 0134 3F39     		subs	r1, r1, #63
+ 568 0136 0143     		orrs	r1, r0
+ 569 0138 9950     		str	r1, [r3, r2]
+ 570 013a 9858     		ldr	r0, [r3, r2]
+ 571 013c 1949     		ldr	r1, .L66+56
+ 572 013e 0840     		ands	r0, r1
+ 573 0140 C021     		movs	r1, #192
+ 574 0142 0902     		lsls	r1, r1, #8
+ 575 0144 0143     		orrs	r1, r0
+ 576 0146 9950     		str	r1, [r3, r2]
+ 577 0148 C021     		movs	r1, #192
+ 578 014a 9858     		ldr	r0, [r3, r2]
+ 579 014c 0904     		lsls	r1, r1, #16
+ 580 014e 2040     		ands	r0, r4
+ 581 0150 0143     		orrs	r1, r0
+ 582 0152 9950     		str	r1, [r3, r2]
+ 583 0154 1D60     		str	r5, [r3]
+ 584 0156 8022     		movs	r2, #128
+ 585 0158 5204     		lsls	r2, r2, #17
+ 586 015a 1A60     		str	r2, [r3]
+ 587 015c 8022     		movs	r2, #128
+ 588 015e 9204     		lsls	r2, r2, #18
+ 589 0160 1A60     		str	r2, [r3]
+ 590 0162 8022     		movs	r2, #128
+ 591 0164 D204     		lsls	r2, r2, #19
+ 592 0166 1A60     		str	r2, [r3]
+ 593              	.L65:
+ 594              		.syntax divided
+ 595              	@ 254 "exp3_2025.c" 1
+ 596 0168 30BF     		wfi
+ 597              	@ 0 "" 2
+ 598              		.thumb
+ 599              		.syntax unified
+ARM GAS  /tmp/ccxXnfuW.s 			page 11
+
+
+ 600 016a FDE7     		b	.L65
+ 601              	.L67:
+ 602              		.align	2
+ 603              	.L66:
+ 604 016c E0800440 		.word	1074036960
+ 605 0170 00000000 		.word	SystemCoreClock
+ 606 0174 00ED00E0 		.word	-536810240
+ 607 0178 10E000E0 		.word	-536813552
+ 608 017c 04800440 		.word	1074036740
+ 609 0180 00800440 		.word	1074036736
+ 610 0184 FC800440 		.word	1074036988
+ 611 0188 004000A0 		.word	-1610596352
+ 612 018c 00000000 		.word	pint_intr_callback
+ 613 0190 00400040 		.word	1073758208
+ 614 0194 00C04008 		.word	138461184
+ 615 0198 FFFFC7FF 		.word	-3670017
+ 616 019c 00E100E0 		.word	-536813312
+ 617 01a0 FFFF00FF 		.word	-16711681
+ 618 01a4 FF00FFFF 		.word	-65281
+ 620              		.global	current_state
+ 621              		.section	.bss.current_state,"aw",%nobits
+ 624              	current_state:
+ 625 0000 00       		.space	1
+ 626              		.global	g_systickCounter
+ 627              		.section	.bss.g_systickCounter,"aw",%nobits
+ 628              		.align	2
+ 631              	g_systickCounter:
+ 632 0000 00000000 		.space	4
+ 633              		.global	__aeabi_uidiv
+ 634              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  /tmp/ccxXnfuW.s 			page 12
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 exp3_2025.c
+     /tmp/ccxXnfuW.s:16     .text.pint_intr_callback:00000000 $t
+     /tmp/ccxXnfuW.s:22     .text.pint_intr_callback:00000000 pint_intr_callback
+     /tmp/ccxXnfuW.s:54     .text.pint_intr_callback:0000002c $d
+     /tmp/ccxXnfuW.s:58     .text._read:00000000 $t
+     /tmp/ccxXnfuW.s:64     .text._read:00000000 _read
+     /tmp/ccxXnfuW.s:73     .text._write:00000000 $t
+     /tmp/ccxXnfuW.s:79     .text._write:00000000 _write
+     /tmp/ccxXnfuW.s:88     .text._close:00000000 $t
+     /tmp/ccxXnfuW.s:94     .text._close:00000000 _close
+     /tmp/ccxXnfuW.s:104    .text._lseek:00000000 $t
+     /tmp/ccxXnfuW.s:110    .text._lseek:00000000 _lseek
+     /tmp/ccxXnfuW.s:119    .text._fstat:00000000 $t
+     /tmp/ccxXnfuW.s:125    .text._fstat:00000000 _fstat
+     /tmp/ccxXnfuW.s:134    .text._isatty:00000000 $t
+     /tmp/ccxXnfuW.s:140    .text._isatty:00000000 _isatty
+     /tmp/ccxXnfuW.s:149    .text.SysTick_Handler:00000000 $t
+     /tmp/ccxXnfuW.s:155    .text.SysTick_Handler:00000000 SysTick_Handler
+     /tmp/ccxXnfuW.s:172    .text.SysTick_Handler:00000010 $d
+     /tmp/ccxXnfuW.s:631    .bss.g_systickCounter:00000000 g_systickCounter
+     /tmp/ccxXnfuW.s:175    .text.Delay_ms:00000000 $t
+     /tmp/ccxXnfuW.s:181    .text.Delay_ms:00000000 Delay_ms
+     /tmp/ccxXnfuW.s:204    .text.Delay_ms:00000010 $d
+     /tmp/ccxXnfuW.s:207    .text.FlashLED:00000000 $t
+     /tmp/ccxXnfuW.s:213    .text.FlashLED:00000000 FlashLED
+     /tmp/ccxXnfuW.s:231    .text.UnlockSequence:00000000 $t
+     /tmp/ccxXnfuW.s:237    .text.UnlockSequence:00000000 UnlockSequence
+     /tmp/ccxXnfuW.s:265    .text.FSM_Update:00000000 $t
+     /tmp/ccxXnfuW.s:271    .text.FSM_Update:00000000 FSM_Update
+     /tmp/ccxXnfuW.s:283    .text.FSM_Update:00000012 $d
+     /tmp/ccxXnfuW.s:335    .text.FSM_Update:00000064 $d
+     /tmp/ccxXnfuW.s:624    .bss.current_state:00000000 current_state
+     /tmp/ccxXnfuW.s:338    .text.MRT_IRQHandler:00000000 $t
+     /tmp/ccxXnfuW.s:344    .text.MRT_IRQHandler:00000000 MRT_IRQHandler
+     /tmp/ccxXnfuW.s:392    .text.MRT_IRQHandler:00000054 $d
+     /tmp/ccxXnfuW.s:395    .text.MRT0_IRQHandler:00000000 $t
+     /tmp/ccxXnfuW.s:401    .text.MRT0_IRQHandler:00000000 MRT0_IRQHandler
+     /tmp/ccxXnfuW.s:410    .text.startup.main:00000000 $t
+     /tmp/ccxXnfuW.s:416    .text.startup.main:00000000 main
+     /tmp/ccxXnfuW.s:604    .text.startup.main:0000016c $d
+     /tmp/ccxXnfuW.s:625    .bss.current_state:00000000 $d
+     /tmp/ccxXnfuW.s:628    .bss.g_systickCounter:00000000 $d
+     /tmp/ccxXnfuW.s:288    .text.FSM_Update:00000017 $d
+     /tmp/ccxXnfuW.s:288    .text.FSM_Update:00000018 $t
+
+UNDEFINED SYMBOLS
+SystemCoreClock
+__gnu_thumb1_case_uqi
+SystemCoreClockUpdate
+__aeabi_uidiv
+PINT_Init
+PINT_PinInterruptConfig
+PINT_EnableCallback
+MRT_Init

@@ -1,0 +1,27 @@
+Scanning dependencies of target led_blinky.elf
+[  9%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/boards/lpcxpresso824max/demo_apps/led_blinky/led_blinky.c.obj
+[  9%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/boards/lpcxpresso824max/demo_apps/led_blinky/board.c.obj
+[ 14%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/boards/lpcxpresso824max/demo_apps/led_blinky/pin_mux.c.obj
+[ 19%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/boards/lpcxpresso824max/demo_apps/led_blinky/clock_config.c.obj
+[ 23%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/utilities/debug_console_lite/fsl_debug_console.c.obj
+[ 28%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/components/uart/fsl_adapter_miniusart.c.obj
+[ 33%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_common_arm.c.obj
+[ 38%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_common.c.obj
+[ 42%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_reset.c.obj
+[ 47%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/utilities/str/fsl_str.c.obj
+[ 52%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_clock.c.obj
+[ 57%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_usart.c.obj
+[ 66%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_gpio.c.obj
+[ 71%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_power.c.obj
+[ 66%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/utilities/debug_console_lite/fsl_assert.c.obj
+[ 76%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_syscon.c.obj
+[ 80%] Building ASM object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/gcc/startup_LPC824.S.obj
+[ 90%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/system_LPC824.c.obj
+[ 90%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/utilities/fsl_sbrk.c.obj
+[ 95%] Building C object CMakeFiles/led_blinky.elf.dir/home/onat/work/Ders/KON309E_Microcontroller/NXP284/Xpresso_SDK/devices/LPC824/drivers/fsl_swm.c.obj
+[100%] Linking C executable release/led_blinky.elf
+/home/onat/elektronik/ARM/Compiler/gcc-arm-none-eabi-4_9-2015q2/bin/../lib/gcc/arm-none-eabi/4.9.3/../../../../arm-none-eabi/bin/ld: warning: cannot find entry symbol Reset_Handler; defaulting to 00000300
+Error running link command: Permission denied
+make[2]: *** [CMakeFiles/led_blinky.elf.dir/build.make:361: release/led_blinky.elf] Error 2
+make[1]: *** [CMakeFiles/Makefile2:76: CMakeFiles/led_blinky.elf.dir/all] Error 2
+make: *** [Makefile:84: all] Error 2

@@ -1,0 +1,41 @@
+
+main.hex:     file format ihex
+
+
+Disassembly of section .sec1:
+
+00000000 <.sec1>:
+   0:	2000      	movs	r0, #0
+   2:	1000      	asrs	r0, r0, #32
+   4:	00c1      	lsls	r1, r0, #3
+	...
+
+Disassembly of section .sec2:
+
+000000c0 <.sec2>:
+  c0:	4a07      	ldr	r2, [pc, #28]	; (0xe0)
+  c2:	4b08      	ldr	r3, [pc, #32]	; (0xe4)
+  c4:	6013      	str	r3, [r2, #0]
+  c6:	4a05      	ldr	r2, [pc, #20]	; (0xdc)
+  c8:	2300      	movs	r3, #0
+  ca:	2401      	movs	r4, #1
+  cc:	7313      	strb	r3, [r2, #12]
+  ce:	f000 f80b 	bl	0xe8
+  d2:	7314      	strb	r4, [r2, #12]
+  d4:	f000 f808 	bl	0xe8
+  d8:	e7f8      	b.n	0xcc
+  da:	46c0      	nop			; (mov r8, r8)
+  dc:	0000      	movs	r0, r0
+  de:	a000      	add	r0, pc, #0	; (adr r0, 0xe0)
+  e0:	2000      	movs	r0, #0
+  e2:	a000      	add	r0, pc, #0	; (adr r0, 0xe4)
+  e4:	1000      	asrs	r0, r0, #32
+  e6:	0000      	movs	r0, r0
+  e8:	4f02      	ldr	r7, [pc, #8]	; (0xf4)
+  ea:	46c0      	nop			; (mov r8, r8)
+  ec:	46c0      	nop			; (mov r8, r8)
+  ee:	3f01      	subs	r7, #1
+  f0:	d1fb      	bne.n	0xea
+  f2:	46f7      	mov	pc, lr
+  f4:	a120      	add	r1, pc, #128	; (adr r1, 0x178)
+  f6:	0007      	movs	r7, r0
